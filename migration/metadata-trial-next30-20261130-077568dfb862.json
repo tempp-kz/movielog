@@ -1,0 +1,5648 @@
+{
+  "batch_id": "metadata-trial-next30-20261130-077568dfb862",
+  "dataset_id": "movielog-next30-20261130-077568dfb862",
+  "base_commit": "e3c2d9865217fa0dd949b21e8961e47048c3322f",
+  "source_base_commit": "e3c2d9865217fa0dd949b21e8961e47048c3322f",
+  "applied_at": "2026-12-02T03:04:52.880477+09:00",
+  "target_count": 30,
+  "confirmed_count": 30,
+  "answer_sha256": "99a1c850147965ab01b3ded3c928705c9afdb0229e76bb4a5baede8329967e59",
+  "candidate_sha256": "87391ec271b409f73f50857f5a5f6308e9f4398371c71f542e12ee20012b9508",
+  "target_sha256": "a724564fe9968fba265a6c80da0a2cc064d35b9f73371325a14dfa1a29f1275c",
+  "application_location": "assistant_working_repository",
+  "windows_and_github_application": "pending",
+  "outcomes": [
+    {
+      "file": "content/reviews/リング0　バースデイ_2007-10-21.md",
+      "title": "リング0　バースデイ",
+      "review_date": "2007-10-21 00:00:55",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2000,
+        "directors": [
+          "鶴田法男"
+        ],
+        "cast": [
+          "仲間由紀恵",
+          "田辺誠一",
+          "麻生久美子"
+        ],
+        "genres": [
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "りんぐ0ばーすでい",
+        "release_year": 2000,
+        "directors": [
+          "鶴田法男"
+        ],
+        "cast": [
+          "仲間由紀恵",
+          "田辺誠一",
+          "麻生久美子"
+        ],
+        "genres": [
+          "ホラー"
+        ],
+        "synopsis": "劇団に入った山村貞子の周囲で不可解な出来事が起こり、団員たちは次第に貞子を疑い始める。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "貞子が主人公で、貞子の周りで色々起こるんですよ。それでみんな貞子のせいだっていうんですが、後半物凄く自業自得感万延、みんな嫌な奴で早く死ねよと思ったりとかなんだか見てて凄く変な感じですね。かといって貞子に感情移入するようなつくりでもないような気もする。貞子(仲間由紀恵)が微妙に棒読み(舞台の上で特に)なのもあるんですが、貞子が主役なのに主役の迫力があまりないのがこう、箸にも棒にもかからない感じの現況なんだろうか。死んだシーンとかコキコキいうシーンは面白かったし最後のシーンもあっという間で面白くはあったんだけど全体的に微妙。なんで分裂とかどっから銃とかとりあえず色々ハテナな部分があるんですが全然解決してませんがな。\n",
+        "title": "リング0 バースデイ",
+        "short_review": "自業自得じゃね？"
+      },
+      "article_sha256_before": "b24d6000f0f73e62211eff987316faef4522b107a3b05fa6dd0f620aa96e50ae",
+      "article_sha256_after": "8b0768675bd37b4baed6af28ca987d669db0275b40c99f3272873b4e0fece43b",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "りんぐ0ばーすでい",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-87552054bc9ff9e9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2000-01-22",
+              "year": "2000",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-87552054bc9ff9e9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "鶴田法男",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-87552054bc9ff9e9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "仲間由紀恵\n田辺誠一\n麻生久美子",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-87552054bc9ff9e9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "劇団に入った山村貞子の周囲で不可解な出来事が起こり、団員たちは次第に貞子を疑い始める。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "貞子が主人公で、貞子の周りで色々起こるんですよ。それでみんな貞子のせいだっていうんですが、後半物凄く自業自得感万延、みんな嫌な奴で早く死ねよと思ったりとかなんだか見てて凄く変な感じですね。かといって貞子に感情移入するようなつくりでもないような気もする。貞子(仲間由紀恵)が微妙に棒読み(舞台の上で特に)なのもあるんですが、貞子が主役なのに主役の迫力があまりないのがこう、箸にも棒にもかからない感じの現況なんだろうか。死んだシーンとかコキコキいうシーンは面白かったし最後のシーンもあっという間で面白くはあったんだけど全体的に微妙。なんで分裂とかどっから銃とかとりあえず色々ハテナな部分があるんですが全然解決してませんがな。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "リング0 バースデイ",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "自業自得じゃね？",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/パンズ・ラビリンス_2007-10-20.md",
+      "title": "パンズ・ラビリンス",
+      "review_date": "2007-10-20 12:00:33",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "ギレルモ・デル・トロ"
+        ],
+        "cast": [
+          "イバナ・バケロ",
+          "セルジ・ロペス",
+          "マリベル・ベルドゥ"
+        ],
+        "genres": [
+          "ダークファンタジー",
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ぱんずらびりんす",
+        "release_year": 2007,
+        "directors": [
+          "ギレルモ・デル・トロ"
+        ],
+        "cast": [
+          "イバナ・バケロ",
+          "セルジ・ロペス",
+          "マリベル・ベルドゥ"
+        ],
+        "genres": [
+          "ダークファンタジー",
+          "ドラマ"
+        ],
+        "synopsis": "母とともに軍人の継父のもとへ来た少女オフェリアは、迷宮で出会った牧神から三つの試練を課される。",
+        "rating": 3.9,
+        "rating_display": "3.9点",
+        "body": "ぶっちゃけていって結構グロいです。物語の世界に引き込まれる少女の周りの辛い現実が、実にシビア且つ淡々と描かれている。12禁でいいんだろうというような残酷描写ですね。いや泥田坊とか子供が見たら夜夢に出るでしょ、これ。御伽噺の登場人物もどこかグロテスク(なところは萌え)で、御伽噺の中ですら明るく楽しくなくて、オフェリアは常にヨゴレで過酷。ファンタジーっぽいプラスの面がまるで無いというのはある意味斬新だが、世界観的にはアリスinナイトメア(ゲーム)だな。そんなわけで御伽噺の中もハードで、現実はもっとハード。現実パートの怖さというのはグロ描写以上にその淡々としたところじゃなかろうか。オフェリアにとって本当にどうしようもない現実、せめて御伽噺の中で希望を探そうというリアリティ。この映画で一番感じるのは孤独感のような気がする。母を気遣いつつ物語の話を喋っても誰も信じてくれなさそうな隔絶した雰囲気。なんか頑なに閉じこもってる。私はこれはハッピーエンドだと思いますがストーリー的には色々解釈できて面白い。現実部分も全部あわせてデルトロの御伽噺なんだろうなあ。音楽も美術造形も非常に秀逸です。\n",
+        "title": "パンズ・ラビリンス",
+        "short_review": "暗いわぁ。"
+      },
+      "article_sha256_before": "3d69eb439afaeeb56cf895ea3eed43a184d1afe938327a294fa364e948300d9f",
+      "article_sha256_after": "d5c10d50d5d5fa8f904cdc3ad40b951c1d5e327a631efd96a6abd543cca922d2",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ぱんずらびりんす",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-6d48b7fddf78c0b1-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-10-06",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-6d48b7fddf78c0b1-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ギレルモ・デル・トロ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-6d48b7fddf78c0b1-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "イバナ・バケロ\nセルジ・ロペス\nマリベル・ベルドゥ",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ダークファンタジー\nドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-6d48b7fddf78c0b1-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "母とともに軍人の継父のもとへ来た少女オフェリアは、迷宮で出会った牧神から三つの試練を課される。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.9",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.9",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ぶっちゃけていって結構グロいです。物語の世界に引き込まれる少女の周りの辛い現実が、実にシビア且つ淡々と描かれている。12禁でいいんだろうというような残酷描写ですね。いや泥田坊とか子供が見たら夜夢に出るでしょ、これ。御伽噺の登場人物もどこかグロテスク(なところは萌え)で、御伽噺の中ですら明るく楽しくなくて、オフェリアは常にヨゴレで過酷。ファンタジーっぽいプラスの面がまるで無いというのはある意味斬新だが、世界観的にはアリスinナイトメア(ゲーム)だな。そんなわけで御伽噺の中もハードで、現実はもっとハード。現実パートの怖さというのはグロ描写以上にその淡々としたところじゃなかろうか。オフェリアにとって本当にどうしようもない現実、せめて御伽噺の中で希望を探そうというリアリティ。この映画で一番感じるのは孤独感のような気がする。母を気遣いつつ物語の話を喋っても誰も信じてくれなさそうな隔絶した雰囲気。なんか頑なに閉じこもってる。私はこれはハッピーエンドだと思いますがストーリー的には色々解釈できて面白い。現実部分も全部あわせてデルトロの御伽噺なんだろうなあ。音楽も美術造形も非常に秀逸です。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "パンズ・ラビリンス",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "暗いわぁ。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/リング2_2007-10-20.md",
+      "title": "リング2",
+      "review_date": "2007-10-20 00:00:38",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1999,
+        "directors": [
+          "中田秀夫"
+        ],
+        "cast": [
+          "中谷美紀",
+          "大高力也",
+          "佐藤仁美"
+        ],
+        "genres": [
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "りんぐ2",
+        "release_year": 1999,
+        "directors": [
+          "中田秀夫"
+        ],
+        "cast": [
+          "中谷美紀",
+          "大高力也",
+          "佐藤仁美"
+        ],
+        "genres": [
+          "ホラー"
+        ],
+        "synopsis": "高野舞は恋人の死の手がかりを求めて呪いのビデオを調べ、その呪いを生き延びた少年に近づく。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "ホラーじゃなくてサスペンスになっている。だから悪いというわけではないし物事を色々追っていく過程はそれなりに面白いのですが、最後の実験のくだりになるとなんだか唐突にトンデモ臭い上に結局何も解決しないじゃないか。せっかく機材とかもってきたのに研究の理屈が物凄いこじつけ臭い。そんなわけでちっとも怖くない、というより怖いシーン自体がないなあ。貞子が出でてくることは出てくるんですが、なんだか凄く焼き増し的というか他の作品で散々みたし。鏡がちかちか入れ替わる映像はそれなりに面白かったんだけど怖くないし。そうか、新しいところが何一つないのか。そんなわけで見たことも忘れそうです先生。\n",
+        "title": "リング2",
+        "short_review": "やけに豪華キャスト。"
+      },
+      "article_sha256_before": "e0f3b5a5571b24767506589258fa5a79a56aacf0d3f8a9e6c39cd964e6784441",
+      "article_sha256_after": "63729bbdafa18bb3cd1246b16b331c4ce6ba45f1f694f2ea7bd792ee2a36d62e",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "りんぐ2",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-74fd53cb3a8b047d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1999-01-23",
+              "year": "1999",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-74fd53cb3a8b047d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "中田秀夫",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-74fd53cb3a8b047d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "中谷美紀\n大高力也\n佐藤仁美",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-74fd53cb3a8b047d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "高野舞は恋人の死の手がかりを求めて呪いのビデオを調べ、その呪いを生き延びた少年に近づく。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラーじゃなくてサスペンスになっている。だから悪いというわけではないし物事を色々追っていく過程はそれなりに面白いのですが、最後の実験のくだりになるとなんだか唐突にトンデモ臭い上に結局何も解決しないじゃないか。せっかく機材とかもってきたのに研究の理屈が物凄いこじつけ臭い。そんなわけでちっとも怖くない、というより怖いシーン自体がないなあ。貞子が出でてくることは出てくるんですが、なんだか凄く焼き増し的というか他の作品で散々みたし。鏡がちかちか入れ替わる映像はそれなりに面白かったんだけど怖くないし。そうか、新しいところが何一つないのか。そんなわけで見たことも忘れそうです先生。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "リング2",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "やけに豪華キャスト。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ぼくの伯父さんの休暇_2007-10-19.md",
+      "title": "ぼくの伯父さんの休暇",
+      "review_date": "2007-10-19 00:00:35",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1963,
+        "directors": [
+          "ジャック・タチ"
+        ],
+        "cast": [
+          "ジャック・タチ",
+          "ナタリー・パスコー"
+        ],
+        "genres": [
+          "コメディ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ぼくのおじさんのきゅうか",
+        "release_year": 1963,
+        "directors": [
+          "ジャック・タチ"
+        ],
+        "cast": [
+          "ジャック・タチ",
+          "ナタリー・パスコー"
+        ],
+        "genres": [
+          "コメディ"
+        ],
+        "synopsis": "海辺のホテルに休暇でやって来たユロ氏が、悪気のない振る舞いで宿泊客たちを次々と騒動に巻き込む。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "バカンスに変な人がまぎれておこるドタバタを描いた作品なんだけど、どうも退屈。色々小さな事故が起こるんですよ、馬がぶつかって扉があかなくなっちゃったりとか。でもほんとに５分ごとに完結しちゃうような事の連続で、なんだか飽きる。ドリフのショートコントの感じに近いかもしれないが、廻りがドッと笑ったり落ちがついたりせずにどんどん流れてくんですね。単発ギャグ系なのでその後どうなったかとかはあんまり気になったりはしないんですがどうもこう、しっくりこないというかしまりがないというか。もっと歯切れのよさがほしい。アイス屋の何かがタレるとかペンキ缶が流れてくとかそれなりに軽く笑えたところはあるのだけれどもなんかこう、どっちかっていうとイラっとした。\n",
+        "title": "ぼくの伯父さんの休暇",
+        "short_review": "うーん・・。"
+      },
+      "article_sha256_before": "ae0d58d8a07635db2ad5b41d58d7b43c0752156c4de0f42684c35ef70489659c",
+      "article_sha256_after": "e9fc8a898dde7ecff3a4c3a51d2af99573c164f2710f069668dea3461dd85fbb",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ぼくのおじさんのきゅうか",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-936eeb0b567d2cd7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1963-08-03",
+              "year": "1963",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-936eeb0b567d2cd7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジャック・タチ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-936eeb0b567d2cd7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジャック・タチ\nナタリー・パスコー",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "コメディ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-936eeb0b567d2cd7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "海辺のホテルに休暇でやって来たユロ氏が、悪気のない振る舞いで宿泊客たちを次々と騒動に巻き込む。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "バカンスに変な人がまぎれておこるドタバタを描いた作品なんだけど、どうも退屈。色々小さな事故が起こるんですよ、馬がぶつかって扉があかなくなっちゃったりとか。でもほんとに５分ごとに完結しちゃうような事の連続で、なんだか飽きる。ドリフのショートコントの感じに近いかもしれないが、廻りがドッと笑ったり落ちがついたりせずにどんどん流れてくんですね。単発ギャグ系なのでその後どうなったかとかはあんまり気になったりはしないんですがどうもこう、しっくりこないというかしまりがないというか。もっと歯切れのよさがほしい。アイス屋の何かがタレるとかペンキ缶が流れてくとかそれなりに軽く笑えたところはあるのだけれどもなんかこう、どっちかっていうとイラっとした。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ぼくの伯父さんの休暇",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "うーん・・。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/自虐の詩_2007-10-18.md",
+      "title": "自虐の詩",
+      "review_date": "2007-10-18 12:00:34",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "堤幸彦"
+        ],
+        "cast": [
+          "中谷美紀",
+          "阿部寛",
+          "西田敏行"
+        ],
+        "genres": [
+          "ドラマ",
+          "コメディ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "じぎゃくのうた",
+        "release_year": 2007,
+        "directors": [
+          "堤幸彦"
+        ],
+        "cast": [
+          "中谷美紀",
+          "阿部寛",
+          "西田敏行"
+        ],
+        "genres": [
+          "ドラマ",
+          "コメディ"
+        ],
+        "synopsis": "大阪の食堂で働く幸江は、気に入らないことがあるとちゃぶ台を返すイサオと暮らしている。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "最初はちゃぶ台をひっくり返す映画かと思っていたら、後半になるにつれどんどんコメディ路線からシリアス路線へ。シリアスといっても普通に見ると笑えるのに\n積み重なってくると笑えなくなる系統で、そもそも不器用さや貧乏路線を笑う種類なのでこう、気軽に笑えないのですね、まあこの辺の笑えないのは個人的なものかもしれないけれど、どうもこの手の笑いは苦手です。最後は聊か感動的にはなるのですが、とってつけたような感じがぬぐえなかった、結局のところ貧乏で不器用で結果馬鹿っぽいのは変わってないのだもの。幸江の求める幸せのビジョンが最後まで特になく、エンドもただ流されるだけに見えてしまったせいでもある。どちらかというとノリの映画なわけだが細かいところの説得力のなさが積み重なってそう感じたのかもしれない。イサオも幸江も特徴的な人物ではあるのだし、せっかくだからもっと特化してもらいたかった(イマイチ最後まで二人の距離感が計れなかった部分も大)。とはいえ中谷美紀は物凄く貧乏臭くていい味を出している。中谷美紀といえば嫌われ松子から連続してこんな役だが、松子に比べるとより貧相さ加減は出ているもののインパクトが少し薄い、時期が悪かったのかもしれない。\n",
+        "title": "自虐の詩",
+        "short_review": "なんだか半端。"
+      },
+      "article_sha256_before": "c61d9f81bfcdd3892f3ce1c31406cbe4ba96e3f8474dc5a5b60508145cfd3b8d",
+      "article_sha256_after": "38246201b84f9598a89233abc3e0acda5166c58a4c90f581b71c5aa5fb1d5cc5",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "じぎゃくのうた",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-5dd3714d01adcc1a-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-10-27",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-5dd3714d01adcc1a-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "堤幸彦",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-5dd3714d01adcc1a-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "中谷美紀\n阿部寛\n西田敏行",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドラマ\nコメディ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-5dd3714d01adcc1a-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "大阪の食堂で働く幸江は、気に入らないことがあるとちゃぶ台を返すイサオと暮らしている。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "最初はちゃぶ台をひっくり返す映画かと思っていたら、後半になるにつれどんどんコメディ路線からシリアス路線へ。シリアスといっても普通に見ると笑えるのに\n積み重なってくると笑えなくなる系統で、そもそも不器用さや貧乏路線を笑う種類なのでこう、気軽に笑えないのですね、まあこの辺の笑えないのは個人的なものかもしれないけれど、どうもこの手の笑いは苦手です。最後は聊か感動的にはなるのですが、とってつけたような感じがぬぐえなかった、結局のところ貧乏で不器用で結果馬鹿っぽいのは変わってないのだもの。幸江の求める幸せのビジョンが最後まで特になく、エンドもただ流されるだけに見えてしまったせいでもある。どちらかというとノリの映画なわけだが細かいところの説得力のなさが積み重なってそう感じたのかもしれない。イサオも幸江も特徴的な人物ではあるのだし、せっかくだからもっと特化してもらいたかった(イマイチ最後まで二人の距離感が計れなかった部分も大)。とはいえ中谷美紀は物凄く貧乏臭くていい味を出している。中谷美紀といえば嫌われ松子から連続してこんな役だが、松子に比べるとより貧相さ加減は出ているもののインパクトが少し薄い、時期が悪かったのかもしれない。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "自虐の詩",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんだか半端。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/バック・トゥ・ザ・フューチャーPART3_2007-10-18.md",
+      "title": "バック・トゥ・ザ・フューチャーPART3",
+      "review_date": "2007-10-18 00:00:57",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1990,
+        "directors": [
+          "ロバート・ゼメキス"
+        ],
+        "cast": [
+          "マイケル・J・フォックス",
+          "クリストファー・ロイド",
+          "メアリー・スティーンバージェン"
+        ],
+        "genres": [
+          "SF",
+          "冒険",
+          "西部劇"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ばっくとぅざふゅーちゃーぱーと3",
+        "release_year": 1990,
+        "directors": [
+          "ロバート・ゼメキス"
+        ],
+        "cast": [
+          "マイケル・J・フォックス",
+          "クリストファー・ロイド",
+          "メアリー・スティーンバージェン"
+        ],
+        "genres": [
+          "SF",
+          "冒険",
+          "西部劇"
+        ],
+        "synopsis": "西部開拓時代へ飛んだドクの危機を知ったマーティは、彼を助けるため1885年へ向かう。",
+        "rating": 3.4,
+        "rating_display": "3.4点",
+        "body": "過去に戻った（？）マーティが、過去をかえないように！とかいいつつ製氷機作ったりとか言動と行動が一致してないのがちょっと残念、コメディになってて過去を元に戻そうとかいうサスペンス的な部分(？)がないのもちょっと残念。でもまあそれはそれで面白いのだけれど、登場人物がドクとしかあんまり繋がりがないのも少し残念であったりする。それにしてもドクが輝いてますね、何が面白いって倒れ方が最高だ。マイケル・Ｊ・フォックスも３０にはみえない。ゼメキスはやっぱり子供向けの作品が楽しくていいなあ、どうやったらあんな絶妙なカットになるんだろう。\n",
+        "title": "バック・トゥ・ザ・フューチャーPART3",
+        "short_review": "こじ付け過多。"
+      },
+      "article_sha256_before": "4ebe16e3f86b61d9a3e2f0647ea5b63b3a4c4baeb0b22669c45112be9a249db1",
+      "article_sha256_after": "2141bcb1c46bc8e7ffbd55fa685fa74f18ca287dbe315db5d89c2aa283252e85",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ばっくとぅざふゅーちゃーぱーと3",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-bd4ec3f808c92e73-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1990-07-06",
+              "year": "1990",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-bd4ec3f808c92e73-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ロバート・ゼメキス",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-bd4ec3f808c92e73-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "マイケル・J・フォックス\nクリストファー・ロイド\nメアリー・スティーンバージェン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "SF\n冒険\n西部劇",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-bd4ec3f808c92e73-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "西部開拓時代へ飛んだドクの危機を知ったマーティは、彼を助けるため1885年へ向かう。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.4",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.4",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "過去に戻った（？）マーティが、過去をかえないように！とかいいつつ製氷機作ったりとか言動と行動が一致してないのがちょっと残念、コメディになってて過去を元に戻そうとかいうサスペンス的な部分(？)がないのもちょっと残念。でもまあそれはそれで面白いのだけれど、登場人物がドクとしかあんまり繋がりがないのも少し残念であったりする。それにしてもドクが輝いてますね、何が面白いって倒れ方が最高だ。マイケル・Ｊ・フォックスも３０にはみえない。ゼメキスはやっぱり子供向けの作品が楽しくていいなあ、どうやったらあんな絶妙なカットになるんだろう。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "バック・トゥ・ザ・フューチャーPART3",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "こじ付け過多。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/めがね_2007-10-17.md",
+      "title": "めがね",
+      "review_date": "2007-10-17 12:00:01",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "荻上直子"
+        ],
+        "cast": [
+          "小林聡美",
+          "市川実日子",
+          "加瀬亮",
+          "光石研",
+          "もたいまさこ"
+        ],
+        "genres": [
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "めがね",
+        "release_year": 2007,
+        "directors": [
+          "荻上直子"
+        ],
+        "cast": [
+          "小林聡美",
+          "市川実日子",
+          "加瀬亮",
+          "光石研",
+          "もたいまさこ"
+        ],
+        "genres": [
+          "ドラマ"
+        ],
+        "synopsis": "海辺の宿にやって来たタエコは、そこで出会った人々が思い思いに過ごす時間に少しずつなじんでいく。",
+        "rating": 3.4,
+        "rating_display": "3.4点",
+        "body": "どこかからスーツケースを持ってやってきたタエコの視点で眺める映画で、ユルユル系。それぞれの登場人物がどんな人なのかという説明も一切無く、ストーリーはなにも展開しなくてずっと海辺で黄昏れてる話です。登場人物間で物語が進行したりも一切無い。対立要素が何もないんですよ、たとえば都会で疲れたからとか嫌なことがあったから黄昏るとかいうマイナス面も全然描かれていない、多分それは観客の個人的なマイナスに重ね合わせてくださいという趣旨のような気がするのだが、映画の中でもあるように「ここにいる素質がある」かどうかというある意味興行的にどうなのか、という部分で好みが分かれる作品。何という体験系ｗ。タエコと一緒に映画を見て黄昏れればいいかんじな気分になれるけど、そうでなければ超絶眠い映画だろう、何せ見終わった後も登場人物について何一つわからないのですから。これで映画が成立するのかと驚嘆するほどだ。私はなんだか妙に和んで面白かった。海は綺麗だし雰囲気は上等なのだが、かもめ食堂のような指向性もないです。\n",
+        "title": "めがね",
+        "short_review": "実際変な映画です。"
+      },
+      "article_sha256_before": "e098171863ea596325fd147d4d3cbc7f4b005b065c8d45ff982b038ab4a3e955",
+      "article_sha256_after": "dede4a7785a72713c35cf888413652b1707805de05f09e9439350bf6549b89f4",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "めがね",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-af977ce5dd9135f6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-09-22",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-af977ce5dd9135f6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "荻上直子",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-af977ce5dd9135f6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "小林聡美\n市川実日子\n加瀬亮\n光石研\nもたいまさこ",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-af977ce5dd9135f6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "海辺の宿にやって来たタエコは、そこで出会った人々が思い思いに過ごす時間に少しずつなじんでいく。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.4",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.4",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "どこかからスーツケースを持ってやってきたタエコの視点で眺める映画で、ユルユル系。それぞれの登場人物がどんな人なのかという説明も一切無く、ストーリーはなにも展開しなくてずっと海辺で黄昏れてる話です。登場人物間で物語が進行したりも一切無い。対立要素が何もないんですよ、たとえば都会で疲れたからとか嫌なことがあったから黄昏るとかいうマイナス面も全然描かれていない、多分それは観客の個人的なマイナスに重ね合わせてくださいという趣旨のような気がするのだが、映画の中でもあるように「ここにいる素質がある」かどうかというある意味興行的にどうなのか、という部分で好みが分かれる作品。何という体験系ｗ。タエコと一緒に映画を見て黄昏れればいいかんじな気分になれるけど、そうでなければ超絶眠い映画だろう、何せ見終わった後も登場人物について何一つわからないのですから。これで映画が成立するのかと驚嘆するほどだ。私はなんだか妙に和んで面白かった。海は綺麗だし雰囲気は上等なのだが、かもめ食堂のような指向性もないです。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "めがね",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "実際変な映画です。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ザ・デプス_2007-10-17.md",
+      "title": "ザ・デプス",
+      "review_date": "2007-10-17 00:00:01",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1989,
+        "directors": [
+          "ショーン・S・カニンガム"
+        ],
+        "cast": [
+          "タウリーン・ブロック",
+          "グレッグ・エヴィガン",
+          "ミゲル・フェラー"
+        ],
+        "genres": [
+          "SF",
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ざでぷす",
+        "release_year": 1989,
+        "directors": [
+          "ショーン・S・カニンガム"
+        ],
+        "cast": [
+          "タウリーン・ブロック",
+          "グレッグ・エヴィガン",
+          "ミゲル・フェラー"
+        ],
+        "genres": [
+          "SF",
+          "ホラー"
+        ],
+        "synopsis": "海底の施設で働く調査チームが近くの洞窟を調べ始めると、正体の分からない生物が一行を襲う。",
+        "rating": 3.4,
+        "rating_display": "3.4点",
+        "body": "ぶっちゃけていっちゃいますと、なんかモンスターがでてきます、いやそんなにでかくないですが。それに襲われちゃったりするんだけど、ぶっちゃけそいつらは全然怖くないし、たいして面白くないです。何が面白いかというと人が死ぬ原因というか、色々な物事の原因が人災なんですよ。モンスターにやられるやつより圧倒的に人災で死ぬほうが多い気がする。それでも人間模様が特に壊れたりしないあたりがもう一声ほしいのだけど、とりあえず逃げられない状態で死ぬかも知れないけど協力しないといけないねっていうのに渋る奴らとかが萌え。とりあえずB級なんでホラー期待してみるとすげーつまんないと思うが、ザ・コアとか好きな人は結構うけるかもしれない。とりあえず血の色がやけに明るいのとわりと、死に様が凝ってる部分は好感触、話はつまらないけど。\n",
+        "title": "ザ・デプス",
+        "short_review": "テラB級。"
+      },
+      "article_sha256_before": "64cdbf7dbb2258c60e77918b099715ac6b83be5c7163cd628755122700ffb2eb",
+      "article_sha256_after": "c39b735b7956809257f831ccc369e76e1bb488169024a0760483762e2538a11e",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ざでぷす",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-e12228e1c1fdfda2-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1989-05-13",
+              "year": "1989",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-e12228e1c1fdfda2-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ショーン・S・カニンガム",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-e12228e1c1fdfda2-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "タウリーン・ブロック\nグレッグ・エヴィガン\nミゲル・フェラー",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "SF\nホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-e12228e1c1fdfda2-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "海底の施設で働く調査チームが近くの洞窟を調べ始めると、正体の分からない生物が一行を襲う。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.4",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.4",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ぶっちゃけていっちゃいますと、なんかモンスターがでてきます、いやそんなにでかくないですが。それに襲われちゃったりするんだけど、ぶっちゃけそいつらは全然怖くないし、たいして面白くないです。何が面白いかというと人が死ぬ原因というか、色々な物事の原因が人災なんですよ。モンスターにやられるやつより圧倒的に人災で死ぬほうが多い気がする。それでも人間模様が特に壊れたりしないあたりがもう一声ほしいのだけど、とりあえず逃げられない状態で死ぬかも知れないけど協力しないといけないねっていうのに渋る奴らとかが萌え。とりあえずB級なんでホラー期待してみるとすげーつまんないと思うが、ザ・コアとか好きな人は結構うけるかもしれない。とりあえず血の色がやけに明るいのとわりと、死に様が凝ってる部分は好感触、話はつまらないけど。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ザ・デプス",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "テラB級。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ALWAYS 続・三丁目の夕日_2007-10-16.md",
+      "title": "ALWAYS 続・三丁目の夕日",
+      "review_date": "2007-10-16 12:00:10",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "山崎貴"
+        ],
+        "cast": [
+          "吉岡秀隆",
+          "堤真一",
+          "小雪",
+          "堀北真希"
+        ],
+        "genres": [
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "おーるうぇいずぞくさんちょうめのゆうひ",
+        "release_year": 2007,
+        "directors": [
+          "山崎貴"
+        ],
+        "cast": [
+          "吉岡秀隆",
+          "堤真一",
+          "小雪",
+          "堀北真希"
+        ],
+        "genres": [
+          "ドラマ"
+        ],
+        "synopsis": "昭和の東京で、淳之介と暮らす茶川は生活を立て直そうと、再び芥川賞を目指して小説を書き始める。",
+        "rating": 3.8,
+        "rating_display": "3.8点",
+        "body": "そもそもが群像劇なので続き物、というかんじでもないが、前作を見ないと人間関係が把握しきれない作りになっている。ストーリーは今回は茶川をメインに回っているものの親戚の子が預けられたり、犬を拾ったりと小さな物語の積み重ねで構成されているので、普通のドラマ仕立てとは趣が少し異なります。前作と違うのはコメディ重視になっているところか。舞台劇的な喜劇性を前面に押してる。ちょっとオーバーアクションで堤真一は特に凄いうまい。こういうのがうまい間合いとれる役者って実はあまりいないんじゃなかろうか。ただそういう部分は面白いのにせっかくの昭和30年代ぽさが薄れてきてあんまりレトロじゃない部分が勿体ない、というかあまり懐かしさを感じないのが残念ではある。普通のホームコメディになっていて場面は30年代なのに考え方とかが現代よりになっている。前作にあふれていた昔の人の素朴な驚きとか感動があまりない。と駄目出しはしてみたものの相変わらず映画自体はベタベタに感動的な話で感動もの好きにはお勧め。しかしオープニングのCGとか金のかけ方は間違ってる気がするなあ。\n",
+        "title": "ALWAYS 続・三丁目の夕日"
+      },
+      "article_sha256_before": "0020299ece338c305c91d965dbd3f6dc9e77ad3f269f2024aeae79a21f94eada",
+      "article_sha256_after": "e2ba816cd1fd8e9a6d63622f9f72bbf43875df22c52b1b4c5294032ed3a7a4b7",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "おーるうぇいずぞくさんちょうめのゆうひ",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-06c135a46e781cdd-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-11-03",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-06c135a46e781cdd-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "山崎貴",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-06c135a46e781cdd-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "吉岡秀隆\n堤真一\n小雪\n堀北真希",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-06c135a46e781cdd-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "昭和の東京で、淳之介と暮らす茶川は生活を立て直そうと、再び芥川賞を目指して小説を書き始める。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "そもそもが群像劇なので続き物、というかんじでもないが、前作を見ないと人間関係が把握しきれない作りになっている。ストーリーは今回は茶川をメインに回っているものの親戚の子が預けられたり、犬を拾ったりと小さな物語の積み重ねで構成されているので、普通のドラマ仕立てとは趣が少し異なります。前作と違うのはコメディ重視になっているところか。舞台劇的な喜劇性を前面に押してる。ちょっとオーバーアクションで堤真一は特に凄いうまい。こういうのがうまい間合いとれる役者って実はあまりいないんじゃなかろうか。ただそういう部分は面白いのにせっかくの昭和30年代ぽさが薄れてきてあんまりレトロじゃない部分が勿体ない、というかあまり懐かしさを感じないのが残念ではある。普通のホームコメディになっていて場面は30年代なのに考え方とかが現代よりになっている。前作にあふれていた昔の人の素朴な驚きとか感動があまりない。と駄目出しはしてみたものの相変わらず映画自体はベタベタに感動的な話で感動もの好きにはお勧め。しかしオープニングのCGとか金のかけ方は間違ってる気がするなあ。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ALWAYS 続・三丁目の夕日",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/バック・トゥ・ザ・フューチャーPART2_2007-10-16.md",
+      "title": "バック・トゥ・ザ・フューチャーPART2",
+      "review_date": "2007-10-16 00:00:32",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1989,
+        "directors": [
+          "ロバート・ゼメキス"
+        ],
+        "cast": [
+          "マイケル・J・フォックス",
+          "クリストファー・ロイド",
+          "トーマス・F・ウィルソン"
+        ],
+        "genres": [
+          "SF",
+          "冒険"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ばっくとぅざふゅーちゃーぱーと2",
+        "release_year": 1989,
+        "directors": [
+          "ロバート・ゼメキス"
+        ],
+        "cast": [
+          "マイケル・J・フォックス",
+          "クリストファー・ロイド",
+          "トーマス・F・ウィルソン"
+        ],
+        "genres": [
+          "SF",
+          "冒険"
+        ],
+        "synopsis": "未来の息子がトラブルに巻き込まれると聞いたマーティは、ドクとジェニファーとともに2015年へ向かう。",
+        "rating": 4.1,
+        "rating_display": "4.1点",
+        "body": "続編を出そうっていうことになって2・3と製作したんだと思うんですけど、1の最後のシーンから始まって3の予告で終わる素晴らしさ。普通2っていうとツナギっぽい作品多いのに、これは面白い上に3に期待を膨らませるという稀有な作品です。1と同じようなノリで今度は未来で、1の55年も未来の2015年も基本的な部分で同じなんですよね、同じように子供が遊んでたり、でもその持ってるおもちゃが空を飛べる奴。この基本が同じ部分がまたうまいわ。世代がかわってもやってる事同じってすごくありえそうだもの。でもこれも20年弱前の作品と思うといい近未来間でとても萌え。それで展開が1とほとんど同じなんで、この辺はつまらないと思う人と同じだこそ面白いと思う人に分かれるんだろうなあ。そういえば1でもそうだったけど、同じ役者が大人になった自分を演じてるんですよ、ロレインとかはちょっと無理あったんですが(いや他の人もあるけどね)なんか面白かった。ビフがちょっとかわいそうだよね、まあやなやつだけどビフの未来が・・・。\n",
+        "title": "バック・トゥ・ザ・フューチャーPART2",
+        "short_review": "こんな3が見たくなる2も珍しい。"
+      },
+      "article_sha256_before": "2d74934417fa96faf8208c75ac65b46e2f6433c1473503b0f455fd08ec355a55",
+      "article_sha256_after": "5221fe9c99cacb5d42e828f18b84593e4058172e41a1ddeedd055d643fe7202a",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ばっくとぅざふゅーちゃーぱーと2",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-3f8bf869b9796532-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1989-12-09",
+              "year": "1989",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-3f8bf869b9796532-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ロバート・ゼメキス",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-3f8bf869b9796532-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "マイケル・J・フォックス\nクリストファー・ロイド\nトーマス・F・ウィルソン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "SF\n冒険",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-3f8bf869b9796532-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "未来の息子がトラブルに巻き込まれると聞いたマーティは、ドクとジェニファーとともに2015年へ向かう。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "4.1",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "4.1",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "続編を出そうっていうことになって2・3と製作したんだと思うんですけど、1の最後のシーンから始まって3の予告で終わる素晴らしさ。普通2っていうとツナギっぽい作品多いのに、これは面白い上に3に期待を膨らませるという稀有な作品です。1と同じようなノリで今度は未来で、1の55年も未来の2015年も基本的な部分で同じなんですよね、同じように子供が遊んでたり、でもその持ってるおもちゃが空を飛べる奴。この基本が同じ部分がまたうまいわ。世代がかわってもやってる事同じってすごくありえそうだもの。でもこれも20年弱前の作品と思うといい近未来間でとても萌え。それで展開が1とほとんど同じなんで、この辺はつまらないと思う人と同じだこそ面白いと思う人に分かれるんだろうなあ。そういえば1でもそうだったけど、同じ役者が大人になった自分を演じてるんですよ、ロレインとかはちょっと無理あったんですが(いや他の人もあるけどね)なんか面白かった。ビフがちょっとかわいそうだよね、まあやなやつだけどビフの未来が・・・。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "バック・トゥ・ザ・フューチャーPART2",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "こんな3が見たくなる2も珍しい。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/バック・トゥ・ザ・フューチャー_2007-10-15.md",
+      "title": "バック・トゥ・ザ・フューチャー",
+      "review_date": "2007-10-15 12:00:24",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1985,
+        "directors": [
+          "ロバート・ゼメキス"
+        ],
+        "cast": [
+          "マイケル・J・フォックス",
+          "クリストファー・ロイド",
+          "リー・トンプソン"
+        ],
+        "genres": [
+          "SF",
+          "冒険"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ばっくとぅざふゅーちゃー",
+        "release_year": 1985,
+        "directors": [
+          "ロバート・ゼメキス"
+        ],
+        "cast": [
+          "マイケル・J・フォックス",
+          "クリストファー・ロイド",
+          "リー・トンプソン"
+        ],
+        "genres": [
+          "SF",
+          "冒険"
+        ],
+        "synopsis": "車型のタイムマシンで1955年に飛んだ高校生マーティは、若き日の両親の出会いを妨げてしまう。",
+        "rating": 4.2,
+        "rating_display": "4.2点",
+        "body": "ストーリー自体は凄く単純で特にトリック的なところもないのに、最初から最後まで面白い。登場人物のちょっとした表情が生き生きしてるからなのかも。過去に戻って初めて会ったときのドクとか最後の必死なドクとか物凄く情けない父とか凄く楽しい。なんで楽しいのかっていうと主人公のマーティが普通の男の子だからで、多分自分が過去に戻っても喫茶店にいったらダイエットコークとか頼んでしまうだろうし、そういう日常がそのまま再現されてるからだ。過去といっても30年前でそんなに過去っていうわけでもなく、でも微妙にダサい服装や子供のおもちゃなんかでてきて、\"凄く過去\"っていう感じではないけれども間違いなく\"現在\"じゃないっていう感じがする。その割りに最初の85年の風景は今から見ても30年前っていう感じがしないの、85年だって今から見ると20年以上前なんだけど。なにをどうやって撮っているのか凄く謎だ。終わり方も素晴らしいです。\n",
+        "title": "バック・トゥ・ザ・フューチャー",
+        "short_review": "20年前以上ですよ。"
+      },
+      "article_sha256_before": "7f992356e8cdd16f47b5cb41811e881d37a8bf93763107675abfb6b410d0d1e1",
+      "article_sha256_after": "e13ff611e179e3109d20f86aa8f63dd760548a4446fcf8460901f0b1f456019f",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ばっくとぅざふゅーちゃー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-96c3009dab30fe7e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1985-12-07",
+              "year": "1985",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-96c3009dab30fe7e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ロバート・ゼメキス",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-96c3009dab30fe7e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "マイケル・J・フォックス\nクリストファー・ロイド\nリー・トンプソン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "SF\n冒険",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-96c3009dab30fe7e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "車型のタイムマシンで1955年に飛んだ高校生マーティは、若き日の両親の出会いを妨げてしまう。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "4.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "4.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ストーリー自体は凄く単純で特にトリック的なところもないのに、最初から最後まで面白い。登場人物のちょっとした表情が生き生きしてるからなのかも。過去に戻って初めて会ったときのドクとか最後の必死なドクとか物凄く情けない父とか凄く楽しい。なんで楽しいのかっていうと主人公のマーティが普通の男の子だからで、多分自分が過去に戻っても喫茶店にいったらダイエットコークとか頼んでしまうだろうし、そういう日常がそのまま再現されてるからだ。過去といっても30年前でそんなに過去っていうわけでもなく、でも微妙にダサい服装や子供のおもちゃなんかでてきて、\"凄く過去\"っていう感じではないけれども間違いなく\"現在\"じゃないっていう感じがする。その割りに最初の85年の風景は今から見ても30年前っていう感じがしないの、85年だって今から見ると20年以上前なんだけど。なにをどうやって撮っているのか凄く謎だ。終わり方も素晴らしいです。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "バック・トゥ・ザ・フューチャー",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "20年前以上ですよ。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/赤い靴_2007-10-15.md",
+      "title": "赤い靴",
+      "review_date": "2007-10-15 00:00:22",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1950,
+        "directors": [
+          "マイケル・パウエル",
+          "エメリック・プレスバーガー"
+        ],
+        "cast": [
+          "モイラ・シアラー",
+          "アントン・ウォルブルック",
+          "マリウス・ゴーリング"
+        ],
+        "genres": [
+          "ドラマ",
+          "バレエ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "あかいくつ",
+        "release_year": 1950,
+        "directors": [
+          "マイケル・パウエル",
+          "エメリック・プレスバーガー"
+        ],
+        "cast": [
+          "モイラ・シアラー",
+          "アントン・ウォルブルック",
+          "マリウス・ゴーリング"
+        ],
+        "genres": [
+          "ドラマ",
+          "バレエ"
+        ],
+        "synopsis": "バレエ団に入った若い踊り手のヴィッキーは、新作『赤い靴』の主役に抜擢され、舞台で頭角を現す。",
+        "rating": 3.4,
+        "rating_display": "3.4点",
+        "body": "赤い靴という舞台がヒットの切欠になるんですが、それが一番最後のシーンまで繋がっているというのが素晴らしい。バレエ映画といえるほど舞台のシーンが多く、けれど撮り方が実に映画、という変わった作品。舞台の上のバレエシーン(これはこれで素晴らしい)を音楽は一続きのまま舞台変更のシーン抜きで合成で次々と場面が変わっていくという撮り方をしていて、これがまた幻想的な感じで不思議な効果を生んでいる。新聞紙と踊っていたらいつのまにか人間になっていたりとか、普通のバレエでは表現できない感じ、視点も観客席からではなく舞台の袖や上の方からのアングルも多く、当時としてはかなり斬新だったんじゃないだろうか（現代から比べてみると荒いカメラワークだけれども面白い。でも昔の映画であるしバレエ苦手な人は中盤は退屈かもしれない。とりあえずバレリーナは凄い体力だとヲモタ。\n",
+        "title": "赤い靴",
+        "short_review": "最後すごい。"
+      },
+      "article_sha256_before": "c812ef1f274741382bb6c14bcdd3a5b6528d461b1d662983777a3d3ff65840ad",
+      "article_sha256_after": "e4b9784e4b96753b37cdaca1e4600afd32997fe617481142204b979f59aa4b89",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "あかいくつ",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-9251aa3745179bf3-source-2"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1950-03-01",
+              "year": "1950",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-9251aa3745179bf3-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "マイケル・パウエル\nエメリック・プレスバーガー",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-9251aa3745179bf3-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "モイラ・シアラー\nアントン・ウォルブルック\nマリウス・ゴーリング",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドラマ\nバレエ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-9251aa3745179bf3-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "バレエ団に入った若い踊り手のヴィッキーは、新作『赤い靴』の主役に抜擢され、舞台で頭角を現す。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.4",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.4",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "赤い靴という舞台がヒットの切欠になるんですが、それが一番最後のシーンまで繋がっているというのが素晴らしい。バレエ映画といえるほど舞台のシーンが多く、けれど撮り方が実に映画、という変わった作品。舞台の上のバレエシーン(これはこれで素晴らしい)を音楽は一続きのまま舞台変更のシーン抜きで合成で次々と場面が変わっていくという撮り方をしていて、これがまた幻想的な感じで不思議な効果を生んでいる。新聞紙と踊っていたらいつのまにか人間になっていたりとか、普通のバレエでは表現できない感じ、視点も観客席からではなく舞台の袖や上の方からのアングルも多く、当時としてはかなり斬新だったんじゃないだろうか（現代から比べてみると荒いカメラワークだけれども面白い。でも昔の映画であるしバレエ苦手な人は中盤は退屈かもしれない。とりあえずバレリーナは凄い体力だとヲモタ。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "赤い靴",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "最後すごい。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/憑　TSUKI_2007-10-14.md",
+      "title": "憑　TSUKI",
+      "review_date": "2007-10-14 12:00:59",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2004,
+        "directors": [
+          "ビリー・チュン"
+        ],
+        "cast": [
+          "サム・リー",
+          "小沢真珠",
+          "ジュリアン・チョン"
+        ],
+        "genres": [
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "つき",
+        "release_year": 2004,
+        "directors": [
+          "ビリー・チュン"
+        ],
+        "cast": [
+          "サム・リー",
+          "小沢真珠",
+          "ジュリアン・チョン"
+        ],
+        "genres": [
+          "ホラー"
+        ],
+        "synopsis": "心霊番組の取材班が悪霊に取り憑かれたという人物の家族から連絡を受け、悪魔祓いの現場に向かう。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "全体的になんだか普通の悪魔憑きの話なんだけれど、蛇口から噴水のように真っ赤なのが吹き出たりと色々安っぽい。一番安っぽいのは人が轢き殺されるシーンで、重要なシーンなんだけれども動きがドリフっぽく逆にシュールに笑えちゃったりする。そもそも別に怖くないのだけど(一番怖いのは小沢真珠の顔か？素で真夜中に見ると怖いかも)アジア人でエクソシストしても神父はともかく悪霊のついたアジア人って案外違和感ないなあと思った。どっちかっていうと滑稽にみえるが、顔はところどころ怖いかもしれないね（仮。とりあえず人が轢かれるシーンみてからなんか脳内のお笑いスイッチが入った(お笑いとしても別に面白くないけど)んですが、とりたててこれといった所のない印象の薄い作品。\n",
+        "title": "憑 TSUKI",
+        "short_review": "なんか普通。"
+      },
+      "article_sha256_before": "3915bb6d7c288cc5b3af0f380f59c71a5db6bf3607f0349d9c42adc595f55a2c",
+      "article_sha256_after": "7960686dc2a8c5917360ce3ee9e0c45b2dac3e4adf090bedbd308c859651991e",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "つき",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-a15599dcfa11610d-source-2"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2004-11-05",
+              "year": "2004",
+              "region": "日本",
+              "kind": "ビデオスルー",
+              "video_through": true
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-a15599dcfa11610d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ビリー・チュン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-a15599dcfa11610d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "サム・リー\n小沢真珠\nジュリアン・チョン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-a15599dcfa11610d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "心霊番組の取材班が悪霊に取り憑かれたという人物の家族から連絡を受け、悪魔祓いの現場に向かう。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "全体的になんだか普通の悪魔憑きの話なんだけれど、蛇口から噴水のように真っ赤なのが吹き出たりと色々安っぽい。一番安っぽいのは人が轢き殺されるシーンで、重要なシーンなんだけれども動きがドリフっぽく逆にシュールに笑えちゃったりする。そもそも別に怖くないのだけど(一番怖いのは小沢真珠の顔か？素で真夜中に見ると怖いかも)アジア人でエクソシストしても神父はともかく悪霊のついたアジア人って案外違和感ないなあと思った。どっちかっていうと滑稽にみえるが、顔はところどころ怖いかもしれないね（仮。とりあえず人が轢かれるシーンみてからなんか脳内のお笑いスイッチが入った(お笑いとしても別に面白くないけど)んですが、とりたててこれといった所のない印象の薄い作品。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "憑 TSUKI",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんか普通。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/オー・ブラザー！_2007-10-14.md",
+      "title": "オー・ブラザー！",
+      "review_date": "2007-10-14 00:00:45",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2001,
+        "directors": [
+          "ジョエル・コーエン"
+        ],
+        "cast": [
+          "ジョージ・クルーニー",
+          "ジョン・タトゥーロ",
+          "ティム・ブレイク・ネルソン"
+        ],
+        "genres": [
+          "コメディ",
+          "冒険"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "おーぶらざー",
+        "release_year": 2001,
+        "directors": [
+          "ジョエル・コーエン"
+        ],
+        "cast": [
+          "ジョージ・クルーニー",
+          "ジョン・タトゥーロ",
+          "ティム・ブレイク・ネルソン"
+        ],
+        "genres": [
+          "コメディ",
+          "冒険"
+        ],
+        "synopsis": "大恐慌期のミシシッピで、鎖でつながれた三人の囚人が脱獄し、埋められた金を捜す旅に出る。",
+        "rating": 3.8,
+        "rating_display": "3.8点",
+        "body": "物事に隠れたものを描くのが物凄くうまいと思う。最初に出てきた老人はホメロスなんだろうね、そして最後にポマードがたくさん流れていく。色々鏤められた伏線の回収の仕方が凄くお洒落で1930年代という時代の空気を(それが正確かよくわからないが)非常に滑稽に叙情的に描き出した良作、というかどこかファンタジーな埃っぽさを感じるのは画面が常時セピアがかっているせいか。とはいえ伏線は回収されるんですが、登場人物とあまり関わりがなかったりするんですよね。作中での登場人物は最初から最後までマイルールな人たちばかりで、自分勝手な人も多いあたりも好き嫌いが別れそう。牛とか蛙とか結構かわいそうだし。ただ一番いいのは音楽だ。劇中で色々な人が歌うんですがそれがほんとに素晴らしい。そんなわけでカントリー好きな人にはお勧めかも。\n",
+        "title": "オー・ブラザー！",
+        "short_review": "比喩がうまい。"
+      },
+      "article_sha256_before": "2706850fcee039a78c3948dac64bc237dbc2493233738a677108c5c7fb3ead31",
+      "article_sha256_after": "6c47fbf85a65af211b0d65908f8ff50795ab182e39aab4da4a82e6fe7c6d5ff5",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "おーぶらざー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-f62c843e3a4d337d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2001-10-20",
+              "year": "2001",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-f62c843e3a4d337d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジョエル・コーエン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-f62c843e3a4d337d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジョージ・クルーニー\nジョン・タトゥーロ\nティム・ブレイク・ネルソン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "コメディ\n冒険",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-f62c843e3a4d337d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "大恐慌期のミシシッピで、鎖でつながれた三人の囚人が脱獄し、埋められた金を捜す旅に出る。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "物事に隠れたものを描くのが物凄くうまいと思う。最初に出てきた老人はホメロスなんだろうね、そして最後にポマードがたくさん流れていく。色々鏤められた伏線の回収の仕方が凄くお洒落で1930年代という時代の空気を(それが正確かよくわからないが)非常に滑稽に叙情的に描き出した良作、というかどこかファンタジーな埃っぽさを感じるのは画面が常時セピアがかっているせいか。とはいえ伏線は回収されるんですが、登場人物とあまり関わりがなかったりするんですよね。作中での登場人物は最初から最後までマイルールな人たちばかりで、自分勝手な人も多いあたりも好き嫌いが別れそう。牛とか蛙とか結構かわいそうだし。ただ一番いいのは音楽だ。劇中で色々な人が歌うんですがそれがほんとに素晴らしい。そんなわけでカントリー好きな人にはお勧めかも。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "オー・ブラザー！",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "比喩がうまい。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/クローズド・ノート_2007-10-13.md",
+      "title": "クローズド・ノート",
+      "review_date": "2007-10-13 12:00:56",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "行定勲"
+        ],
+        "cast": [
+          "沢尻エリカ",
+          "伊勢谷友介",
+          "竹内結子"
+        ],
+        "genres": [
+          "恋愛",
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "くろーずどのーと",
+        "release_year": 2007,
+        "directors": [
+          "行定勲"
+        ],
+        "cast": [
+          "沢尻エリカ",
+          "伊勢谷友介",
+          "竹内結子"
+        ],
+        "genres": [
+          "恋愛",
+          "ドラマ"
+        ],
+        "synopsis": "大学生の香恵は、引っ越した部屋に残されていたノートを開き、そこに綴られた前の住人の日々を読み始める。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "オープニングシーンからわりと魅せる作りにはなっているし、カメラアングルから醸し出す雰囲気もなかなかよい、とか映画的にはわりといい作品なんだ。ただ沢尻がどうとかじゃなくて、主人公に感情移入できるかで好みわかれると思う。香恵の極主観的（なんだかやけに自分本位にみえる）なポジションによって映画が進行し、それにのりきれれば感動できると思うのだけど、客観的に見ると結構痛々しい部分が多い。そもそもストーリー展開から考え合わせると香恵は伊吹の生活を日記を通して追体験してメッセージを伝える控えめなポジションにあって、基本的に爽やかで切ない映画だと思うんだ。けれど清純さ(？)を前面に押し出して妙にあくが強い。そう考え合わせるとストーリー上あまり話が展開しないのに香恵がやけに張り切ってる。そこに妙なアンバランス感を感じる。そういえば友人の話とかその友人彼氏の話とか尻切れな部分も多いし、永作とかいい配置で出ているのだけれどもどことなく中途半端だったりとなんだか勿体無い部分も多い。微妙に長い気がするのもなんだか。\n",
+        "title": "クローズド・ノート",
+        "short_review": "映画としては悪くない。"
+      },
+      "article_sha256_before": "6ff054e5319fdc930da83fd92ef79ebe12405ac093079d3a9f4188cb68003ba2",
+      "article_sha256_after": "21891b98c81f7cb202a42dc1d49580df34f316efd201e542e5f497015a69a13d",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "くろーずどのーと",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-5a47c69019648fc8-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-09-29",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-5a47c69019648fc8-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "行定勲",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-5a47c69019648fc8-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "沢尻エリカ\n伊勢谷友介\n竹内結子",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "恋愛\nドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-5a47c69019648fc8-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "大学生の香恵は、引っ越した部屋に残されていたノートを開き、そこに綴られた前の住人の日々を読み始める。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "オープニングシーンからわりと魅せる作りにはなっているし、カメラアングルから醸し出す雰囲気もなかなかよい、とか映画的にはわりといい作品なんだ。ただ沢尻がどうとかじゃなくて、主人公に感情移入できるかで好みわかれると思う。香恵の極主観的（なんだかやけに自分本位にみえる）なポジションによって映画が進行し、それにのりきれれば感動できると思うのだけど、客観的に見ると結構痛々しい部分が多い。そもそもストーリー展開から考え合わせると香恵は伊吹の生活を日記を通して追体験してメッセージを伝える控えめなポジションにあって、基本的に爽やかで切ない映画だと思うんだ。けれど清純さ(？)を前面に押し出して妙にあくが強い。そう考え合わせるとストーリー上あまり話が展開しないのに香恵がやけに張り切ってる。そこに妙なアンバランス感を感じる。そういえば友人の話とかその友人彼氏の話とか尻切れな部分も多いし、永作とかいい配置で出ているのだけれどもどことなく中途半端だったりとなんだか勿体無い部分も多い。微妙に長い気がするのもなんだか。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "クローズド・ノート",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "映画としては悪くない。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ガメラ対大魔獣ジャイガー_2007-10-13.md",
+      "title": "ガメラ対大魔獣ジャイガー",
+      "review_date": "2007-10-13 00:00:02",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1970,
+        "directors": [
+          "湯浅憲明"
+        ],
+        "cast": [
+          "高桑勉",
+          "ケリー・バリス",
+          "炎三四郎"
+        ],
+        "genres": [
+          "特撮",
+          "怪獣"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "がめらたいだいまじゅうじゃいがー",
+        "release_year": 1970,
+        "directors": [
+          "湯浅憲明"
+        ],
+        "cast": [
+          "高桑勉",
+          "ケリー・バリス",
+          "炎三四郎"
+        ],
+        "genres": [
+          "特撮",
+          "怪獣"
+        ],
+        "synopsis": "万博で展示するため島から石像を運び出すと、眠っていた怪獣ジャイガーが目を覚まし、日本へ向かう。",
+        "rating": 3.9,
+        "rating_display": "3.9点",
+        "body": "鼻水が刺さったり頭が白くなったりひっくり返ったまま何日も放置されたりと弄られっ放しのガメラですが、それ以上に敵のジャイガーが萌え！です。いやーこのやる気のない目つきも素敵なうえにすげえ弱そうなんですよ、これが！それでぴょんと飛んで届かずに落ちてったりトランシーバーから逃げ回ったりと、めちゃかわゆい、いや技的には結構強いんだけどねジャイガー。怪獣たちも面白いんですが普通の人間たちも妙におかしい。大人は無駄に言い争ってるし、お姉さん役の人が子供たちがガメラの心配をしてるのをよそに「ガメラも負けちゃったんだから早くおうちに入りなさい」とか平気でいうんですよ、っていうかジャイガーきた時点で家とか安全じゃないじゃん！平和だなあ。そんなわけで怪獣萌え点がすげー高いんですが、普通の怪獣ものとしては話も安いし(ガメラで話が安いのはデフォですが)突っ込みどころも多いのでまああんまりお勧めしないかも。\n",
+        "title": "ガメラ対大魔獣ジャイガー",
+        "short_review": "ジャイガー萌え＞＜！"
+      },
+      "article_sha256_before": "a6bbc53f8262b16607e6478b0ec092b333f8ff9e6e909a98b4e3315fbe152d2e",
+      "article_sha256_after": "2fb9c1515d3319f87db1a8888dd7b2f54eee2b054727ddd9f15327c7d9e11d07",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "がめらたいだいまじゅうじゃいがー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-0343feb01c3d37e7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1970-03-21",
+              "year": "1970",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-0343feb01c3d37e7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "湯浅憲明",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-0343feb01c3d37e7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "高桑勉\nケリー・バリス\n炎三四郎",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "特撮\n怪獣",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-0343feb01c3d37e7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "万博で展示するため島から石像を運び出すと、眠っていた怪獣ジャイガーが目を覚まし、日本へ向かう。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.9",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.9",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "鼻水が刺さったり頭が白くなったりひっくり返ったまま何日も放置されたりと弄られっ放しのガメラですが、それ以上に敵のジャイガーが萌え！です。いやーこのやる気のない目つきも素敵なうえにすげえ弱そうなんですよ、これが！それでぴょんと飛んで届かずに落ちてったりトランシーバーから逃げ回ったりと、めちゃかわゆい、いや技的には結構強いんだけどねジャイガー。怪獣たちも面白いんですが普通の人間たちも妙におかしい。大人は無駄に言い争ってるし、お姉さん役の人が子供たちがガメラの心配をしてるのをよそに「ガメラも負けちゃったんだから早くおうちに入りなさい」とか平気でいうんですよ、っていうかジャイガーきた時点で家とか安全じゃないじゃん！平和だなあ。そんなわけで怪獣萌え点がすげー高いんですが、普通の怪獣ものとしては話も安いし(ガメラで話が安いのはデフォですが)突っ込みどころも多いのでまああんまりお勧めしないかも。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ガメラ対大魔獣ジャイガー",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジャイガー萌え＞＜！",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/カタコンベ_2007-10-12.md",
+      "title": "カタコンベ",
+      "review_date": "2007-10-12 00:00:20",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "トム・コーカー",
+          "デヴィッド・エリオット"
+        ],
+        "cast": [
+          "シャニン・ソサモン",
+          "アリシア・ムーア"
+        ],
+        "genres": [
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "かたこんべ",
+        "release_year": 2007,
+        "directors": [
+          "トム・コーカー",
+          "デヴィッド・エリオット"
+        ],
+        "cast": [
+          "シャニン・ソサモン",
+          "アリシア・ムーア"
+        ],
+        "genres": [
+          "ホラー"
+        ],
+        "synopsis": "姉に誘われパリの地下墓地で開かれるパーティーに来たヴィクトリアは、暗い通路に取り残される。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "カタコンベの暗い感じはよくでていたものの、それが恐怖にイマイチ繋がってない感じ。確かに暗い=怖いはよくわかるのだがあんまりにもやすやすと主人公が走って逃げ回るので、迷路感も広大感もあまり感じず。髑髏に躓いて転ぶとかカタコンベ的な部分もあまりない。そんな感じのシーンが続くのでだんだん退屈になってくる、のだが最後になるにつれて結構笑える映画に。主人公のヴィクトリアはちょっとナイーブなところがあって、それがだんだんテンパってくるのだけれども、行動がなんとなく笑えてくるのです。ただ一番笑えるのは一番最後なんで、そこまで至ってもこれが怖い映画かネタ的に作ってるのかよくわからない時点でなんとなく奥歯にものがつまったような感じが漂う。そんなわけでとりたてて怖くない、多分怖くない原因は追われてるのかどうかすらよくわからない、という以上にはあんまり想像力が掻き立てられないからなんだと思うが。BGMがYOSHIKIですが、とりたてて素晴らしい気はしない。\n",
+        "title": "カタコンベ",
+        "short_review": "のりきれないけどお笑い系。"
+      },
+      "article_sha256_before": "cfffba5d44089493ed69e6707f4ec6aa3a2d800d1ec5884e60b59df6f19bff8d",
+      "article_sha256_after": "5215f7ea5dbb37f83f270aceb17596acfe665d965bb08fdf564ba289538ab1d4",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "かたこんべ",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-ef778c857f57157e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-10-06",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-ef778c857f57157e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "トム・コーカー\nデヴィッド・エリオット",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-ef778c857f57157e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "シャニン・ソサモン\nアリシア・ムーア",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-ef778c857f57157e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "姉に誘われパリの地下墓地で開かれるパーティーに来たヴィクトリアは、暗い通路に取り残される。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "カタコンベの暗い感じはよくでていたものの、それが恐怖にイマイチ繋がってない感じ。確かに暗い=怖いはよくわかるのだがあんまりにもやすやすと主人公が走って逃げ回るので、迷路感も広大感もあまり感じず。髑髏に躓いて転ぶとかカタコンベ的な部分もあまりない。そんな感じのシーンが続くのでだんだん退屈になってくる、のだが最後になるにつれて結構笑える映画に。主人公のヴィクトリアはちょっとナイーブなところがあって、それがだんだんテンパってくるのだけれども、行動がなんとなく笑えてくるのです。ただ一番笑えるのは一番最後なんで、そこまで至ってもこれが怖い映画かネタ的に作ってるのかよくわからない時点でなんとなく奥歯にものがつまったような感じが漂う。そんなわけでとりたてて怖くない、多分怖くない原因は追われてるのかどうかすらよくわからない、という以上にはあんまり想像力が掻き立てられないからなんだと思うが。BGMがYOSHIKIですが、とりたてて素晴らしい気はしない。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "カタコンベ",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "のりきれないけどお笑い系。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/狂った果実_2007-10-12.md",
+      "title": "狂った果実",
+      "review_date": "2007-10-12 00:00:06",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1956,
+        "directors": [
+          "中平康"
+        ],
+        "cast": [
+          "石原裕次郎",
+          "北原三枝",
+          "津川雅彦",
+          "岡田眞澄"
+        ],
+        "genres": [
+          "青春",
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "くるったかじつ",
+        "release_year": 1956,
+        "directors": [
+          "中平康"
+        ],
+        "cast": [
+          "石原裕次郎",
+          "北原三枝",
+          "津川雅彦",
+          "岡田眞澄"
+        ],
+        "genres": [
+          "青春",
+          "ドラマ"
+        ],
+        "synopsis": "湘南で夏を過ごす兄弟が同じ女性にひかれ、彼女をめぐって二人の関係が変わり始める。",
+        "rating": 3.3,
+        "rating_display": "3.3点",
+        "body": "なんだかよくわからんが、やけにゲイっぽいカバーだな、右側の人は女の人なんですけどね。とりあえずぼんやり見てたかんじ、昔の若者は悩みがなさそうだなあと思いつつ、退屈でしかたがないからナンパしたり、というような話です。なんかこう、口からでる妙に哲学的（？）な台詞が上っ面感に溢れていて(実際棒読みな気もするが)、当時の学生はこんなかんじなんだなあというのを伺わせるある意味興味深い作品ではある。だがなんだか青春で気だるくて、今の恋愛ものからみると当時のイケメンもダサくてほほえましいとだらだら思っていた矢先に衝撃のエンディングですよ。こんな想定外な終わり方をする作品は久しぶりだ、というので少し加点。とりあえず20くらいの岡田真澄がカッコイイ。振り返ってみるとなんとなくネタ臭い映画だけどなんだかよくわからない勢いがあった。\n",
+        "title": "狂った果実",
+        "short_review": "なんかエンドが予想外だ。"
+      },
+      "article_sha256_before": "9a4a9951926fdc67bb54351c871f3dc0f179cb4d66a7ccfe2c91abf52af47561",
+      "article_sha256_after": "d1eb06bf5158508be15ce23b7298db6090f63c746cd41190155bba837c3ba607",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "くるったかじつ",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-18d765bb896dfda6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1956-07-12",
+              "year": "1956",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-18d765bb896dfda6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "中平康",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-18d765bb896dfda6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "石原裕次郎\n北原三枝\n津川雅彦\n岡田眞澄",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "青春\nドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-18d765bb896dfda6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "湘南で夏を過ごす兄弟が同じ女性にひかれ、彼女をめぐって二人の関係が変わり始める。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.3",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.3",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんだかよくわからんが、やけにゲイっぽいカバーだな、右側の人は女の人なんですけどね。とりあえずぼんやり見てたかんじ、昔の若者は悩みがなさそうだなあと思いつつ、退屈でしかたがないからナンパしたり、というような話です。なんかこう、口からでる妙に哲学的（？）な台詞が上っ面感に溢れていて(実際棒読みな気もするが)、当時の学生はこんなかんじなんだなあというのを伺わせるある意味興味深い作品ではある。だがなんだか青春で気だるくて、今の恋愛ものからみると当時のイケメンもダサくてほほえましいとだらだら思っていた矢先に衝撃のエンディングですよ。こんな想定外な終わり方をする作品は久しぶりだ、というので少し加点。とりあえず20くらいの岡田真澄がカッコイイ。振り返ってみるとなんとなくネタ臭い映画だけどなんだかよくわからない勢いがあった。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "狂った果実",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんかエンドが予想外だ。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/パーフェクト・ストレンジャー_2007-10-11.md",
+      "title": "パーフェクト・ストレンジャー",
+      "review_date": "2007-10-11 12:00:42",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "ジェームズ・フォーリー"
+        ],
+        "cast": [
+          "ハル・ベリー",
+          "ブルース・ウィリス",
+          "ジョヴァンニ・リビシ"
+        ],
+        "genres": [
+          "サスペンス"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ぱーふぇくとすとれんじゃー",
+        "release_year": 2007,
+        "directors": [
+          "ジェームズ・フォーリー"
+        ],
+        "cast": [
+          "ハル・ベリー",
+          "ブルース・ウィリス",
+          "ジョヴァンニ・リビシ"
+        ],
+        "genres": [
+          "サスペンス"
+        ],
+        "synopsis": "友人を殺された記者ロウィーナは、事件との関わりを疑う男が経営する広告会社に身分を隠して入り込む。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "なんの因果かネタバレされた上で見に行ったのであんまり点が当てにならない部分もあるのだけど、ネタバレサイトだけは見ないほうがよいです。さてキャッチがそもそも「誰も見破れない云々」なんですが、確かに見破れないよなこれ、だって伏線ないんだもん。推理小説でたまにあるんだけど、それまで描かれてない情報が解決ででるというかその手。で普通に話が進んでいて最後唐突にネタバラシになるのだけど、あんまり必要性を感じないというかそこまでのネタフリがなくていきなり、という流れがわりと面食らう、別になくてもいいじゃんみたいな。こういう最後だから感動とか驚くとかその手のものはあまりないかもしれない、唐突過ぎて「へー」っていう感じ。そんなこんなでサスペンス的にはわりと面白いかもしれないが、推理物としてはちょっと微妙である。推理ものというか展開がちょっと強引過ぎる気がするんだよね、なんつか例えるとｽｰﾊﾟｰﾊｶｰがなんとかしてくれるみたいな安易な話で突っ込みどころが多すぎる。\n",
+        "title": "パーフェクト・ストレンジャー",
+        "short_review": "ネタバレ厳禁。"
+      },
+      "article_sha256_before": "0258fa72f7d707713983555237c5420ab9655101964094a4ea70be27dd0a3d2f",
+      "article_sha256_after": "1823657205dc902a9350a1aa23f5f792436ea19aa4ec8df7d43e555aacdb012d",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ぱーふぇくとすとれんじゃー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-0c235b619416dd9c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-09-29",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-0c235b619416dd9c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジェームズ・フォーリー",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-0c235b619416dd9c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ハル・ベリー\nブルース・ウィリス\nジョヴァンニ・リビシ",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "サスペンス",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-0c235b619416dd9c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "友人を殺された記者ロウィーナは、事件との関わりを疑う男が経営する広告会社に身分を隠して入り込む。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんの因果かネタバレされた上で見に行ったのであんまり点が当てにならない部分もあるのだけど、ネタバレサイトだけは見ないほうがよいです。さてキャッチがそもそも「誰も見破れない云々」なんですが、確かに見破れないよなこれ、だって伏線ないんだもん。推理小説でたまにあるんだけど、それまで描かれてない情報が解決ででるというかその手。で普通に話が進んでいて最後唐突にネタバラシになるのだけど、あんまり必要性を感じないというかそこまでのネタフリがなくていきなり、という流れがわりと面食らう、別になくてもいいじゃんみたいな。こういう最後だから感動とか驚くとかその手のものはあまりないかもしれない、唐突過ぎて「へー」っていう感じ。そんなこんなでサスペンス的にはわりと面白いかもしれないが、推理物としてはちょっと微妙である。推理ものというか展開がちょっと強引過ぎる気がするんだよね、なんつか例えるとｽｰﾊﾟｰﾊｶｰがなんとかしてくれるみたいな安易な話で突っ込みどころが多すぎる。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "パーフェクト・ストレンジャー",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ネタバレ厳禁。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/太陽がいっぱい_2007-10-11.md",
+      "title": "太陽がいっぱい",
+      "review_date": "2007-10-11 00:00:50",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1960,
+        "directors": [
+          "ルネ・クレマン"
+        ],
+        "cast": [
+          "アラン・ドロン",
+          "モーリス・ロネ",
+          "マリー・ラフォレ"
+        ],
+        "genres": [
+          "サスペンス",
+          "犯罪"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "たいようがいっぱい",
+        "release_year": 1960,
+        "directors": [
+          "ルネ・クレマン"
+        ],
+        "cast": [
+          "アラン・ドロン",
+          "モーリス・ロネ",
+          "マリー・ラフォレ"
+        ],
+        "genres": [
+          "サスペンス",
+          "犯罪"
+        ],
+        "synopsis": "富豪の息子を連れ戻すためイタリアへ来たトムは、彼の裕福な暮らしを目の当たりにし、その身分を狙う。",
+        "rating": 3.8,
+        "rating_display": "3.8点",
+        "body": "マットデイモンが行き当たりばったりなリプリーを先に見てしまったせいか、トムが凄く計画的に見える。といっても荒も多くて、捕まらないのかと非常にハラハラしますね。昔の映画なのでそんなに色々アレコレやばくなったりはしないのだけど。それから長時間トムとフィリップが知り合ってその中で愛憎が育まれて来たシーンが構築されているので、こちらのほうが説得力があるか。終わり方がこちらの方がビビッドな感じでよいです。色々とトムやフィリップが移動しつつ場面が変わるんですけれど、波止場やナポリ他の建物もバカンスっぽくて素敵な感じ。建物と人物の大きさとか船と海と周りの遠景の配置がすごく綺麗だ。それでまあトム役がアラン・ドロンなんですが、かっこいいというか瞳の透明度が高いのにどこか品がないというのがなんとも言えずにうまいなあ。\n",
+        "title": "太陽がいっぱい",
+        "short_review": "計画的犯行？"
+      },
+      "article_sha256_before": "0e14f5c03bd11eefec5dc40fca6e47391b826be845aa5e6419e399fa1d77ea86",
+      "article_sha256_after": "b7764ad3123aa9c4c645394b96f01440c9dcd521d40a627808421974b961159c",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "たいようがいっぱい",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-69de831925bc5313-source-2"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1960-06-11",
+              "year": "1960",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-69de831925bc5313-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ルネ・クレマン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-69de831925bc5313-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アラン・ドロン\nモーリス・ロネ\nマリー・ラフォレ",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "サスペンス\n犯罪",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-69de831925bc5313-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "富豪の息子を連れ戻すためイタリアへ来たトムは、彼の裕福な暮らしを目の当たりにし、その身分を狙う。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "マットデイモンが行き当たりばったりなリプリーを先に見てしまったせいか、トムが凄く計画的に見える。といっても荒も多くて、捕まらないのかと非常にハラハラしますね。昔の映画なのでそんなに色々アレコレやばくなったりはしないのだけど。それから長時間トムとフィリップが知り合ってその中で愛憎が育まれて来たシーンが構築されているので、こちらのほうが説得力があるか。終わり方がこちらの方がビビッドな感じでよいです。色々とトムやフィリップが移動しつつ場面が変わるんですけれど、波止場やナポリ他の建物もバカンスっぽくて素敵な感じ。建物と人物の大きさとか船と海と周りの遠景の配置がすごく綺麗だ。それでまあトム役がアラン・ドロンなんですが、かっこいいというか瞳の透明度が高いのにどこか品がないというのがなんとも言えずにうまいなあ。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "太陽がいっぱい",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "計画的犯行？",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ヒルズ・ハブ・アイズ_2007-10-10.md",
+      "title": "ヒルズ・ハブ・アイズ",
+      "review_date": "2007-10-10 12:00:19",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "アレクサンドル・アジャ"
+        ],
+        "cast": [
+          "アーロン・スタンフォード",
+          "キャスリーン・クインラン",
+          "ヴィネッサ・ショウ"
+        ],
+        "genres": [
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ひるずはぶあいず",
+        "release_year": 2007,
+        "directors": [
+          "アレクサンドル・アジャ"
+        ],
+        "cast": [
+          "アーロン・スタンフォード",
+          "キャスリーン・クインラン",
+          "ヴィネッサ・ショウ"
+        ],
+        "genres": [
+          "ホラー"
+        ],
+        "synopsis": "休暇で車を走らせていた一家は、近道だと教えられた砂漠の道で立ち往生し、何者かに襲われる。",
+        "rating": 3.5,
+        "rating_display": "3.5点",
+        "body": "ガリ男が勇ましげな音楽にあわせてはっちゃける話、とかいたら何がなんだかよくわからないですが、悲惨なシーンに合わせてかかる音楽が妙に南国で面白かった。さてこの映画の一番の魅力は惜しげもなく畸形オンパレードなところ。スロースがいるためにグーニーズが放送されないのに比べると、衝撃的なほど大盤振る舞いです。ただこいつら普通に英語通じるんですよ、ちょっと顔とかがおかしいけれど、基本的にそんなに考え方も常軌を逸してるわけでもないし普通程度の頭のよさと普通＋の身体能力を備えてるだけで、太刀打ちできないほど強そうなシーンというのも見られない。もちろん得体も知れない砂漠で身動きが取れずという状況は怖くはあるんですが、対人としてそこまでの恐ろしさは感じないのが勿体無いところである、なんていうか初っ端のいきさつからして彼ら人間扱いな部分が話せばわかるんじゃないかな雰囲気を醸し出している。その辺が冒頭と絡めて面白い部分かもしれないが、その辺が微妙に半端なような。ただ設定上これはある程度致し方ない部分でもあり、その上でそれなりの恐怖演出がされてるので佳作ではある。被害者もテンパッてる様子はよく出てたんだけどあんまり絶望感っていう感じでもないのよね。そのあたり本当に対人戦っていう感じ。殺される順番はちょっと予想が外れたので驚いたけど。\n",
+        "title": "ヒルズ・ハブ・アイズ",
+        "short_review": "奇形だらけ。"
+      },
+      "article_sha256_before": "c5ae5213b524751a70ec74c14bb74a0638a642e7df42939de4c0fcfa5108fc71",
+      "article_sha256_after": "61484a04845da32b592f3aa3ff0e4efe56b74fcec46c6337b622571647303319",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ひるずはぶあいず",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-64516c1ead861ad6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-09-29",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-64516c1ead861ad6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アレクサンドル・アジャ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-64516c1ead861ad6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アーロン・スタンフォード\nキャスリーン・クインラン\nヴィネッサ・ショウ",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-64516c1ead861ad6-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "休暇で車を走らせていた一家は、近道だと教えられた砂漠の道で立ち往生し、何者かに襲われる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.5",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.5",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ガリ男が勇ましげな音楽にあわせてはっちゃける話、とかいたら何がなんだかよくわからないですが、悲惨なシーンに合わせてかかる音楽が妙に南国で面白かった。さてこの映画の一番の魅力は惜しげもなく畸形オンパレードなところ。スロースがいるためにグーニーズが放送されないのに比べると、衝撃的なほど大盤振る舞いです。ただこいつら普通に英語通じるんですよ、ちょっと顔とかがおかしいけれど、基本的にそんなに考え方も常軌を逸してるわけでもないし普通程度の頭のよさと普通＋の身体能力を備えてるだけで、太刀打ちできないほど強そうなシーンというのも見られない。もちろん得体も知れない砂漠で身動きが取れずという状況は怖くはあるんですが、対人としてそこまでの恐ろしさは感じないのが勿体無いところである、なんていうか初っ端のいきさつからして彼ら人間扱いな部分が話せばわかるんじゃないかな雰囲気を醸し出している。その辺が冒頭と絡めて面白い部分かもしれないが、その辺が微妙に半端なような。ただ設定上これはある程度致し方ない部分でもあり、その上でそれなりの恐怖演出がされてるので佳作ではある。被害者もテンパッてる様子はよく出てたんだけどあんまり絶望感っていう感じでもないのよね。そのあたり本当に対人戦っていう感じ。殺される順番はちょっと予想が外れたので驚いたけど。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ヒルズ・ハブ・アイズ",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "奇形だらけ。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ロッキー5　最後のドラマ_2007-10-10.md",
+      "title": "ロッキー5　最後のドラマ",
+      "review_date": "2007-10-10 00:00:15",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1990,
+        "directors": [
+          "ジョン・G・アヴィルドセン"
+        ],
+        "cast": [
+          "シルヴェスター・スタローン",
+          "タリア・シャイア",
+          "バート・ヤング",
+          "トミー・モリソン"
+        ],
+        "genres": [
+          "スポーツ",
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ろっきー5さいごのどらま",
+        "release_year": 1990,
+        "directors": [
+          "ジョン・G・アヴィルドセン"
+        ],
+        "cast": [
+          "シルヴェスター・スタローン",
+          "タリア・シャイア",
+          "バート・ヤング",
+          "トミー・モリソン"
+        ],
+        "genres": [
+          "スポーツ",
+          "ドラマ"
+        ],
+        "synopsis": "引退したボクサーのロッキーは故郷に戻り、弟子入りを志願した若いボクサーを指導することになる。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "途中まではそんなに悪くなかったんですよ、往年のロッキーほどのパッションも汗もないものの、それなりの師弟愛とぽつんと取り残された息子の憤りとそれを絡めた家族愛云々で盛り上がらんこともないかなあという感じで進んでたんですが、ロッキーあそこで闘っちゃいかんだろの一言に尽きます。3あたりから路線がすでにロッキーじゃないわけだが、それを差し引いてもエンタメとしてもなんだかなあな感じです。あそこでバトルを持ち込まなかったらあそこまでｇｄｇｄしてないんじゃないか(ていうかボクシングじゃないし)という点で、寧ろ闘わないほうがよかった気がする。どうせならトミー最後までちゃんとアレで〆れば別の映画になってたのにとか思ってみたり。でもロッキーは無理やりにでも戦わないといけない宿命なんだろうか。安いなあ、なんだか叩き売られてしまった感じです。\n",
+        "title": "ロッキー5 最後のドラマ",
+        "short_review": "そこで闘っちゃいかんだろうと。"
+      },
+      "article_sha256_before": "827df1f99afe8514b03a1d29cab554d4cd506fcc851bbd2e29c1905a71fbb1d2",
+      "article_sha256_after": "eea96b6573e9cdaf5b394dd1d9f9b6d75cb2a3fdbac223511c8f3a051f34cbd7",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ろっきー5さいごのどらま",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-87fdacf3e256a17b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1990-12-07",
+              "year": "1990",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-87fdacf3e256a17b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジョン・G・アヴィルドセン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-87fdacf3e256a17b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "シルヴェスター・スタローン\nタリア・シャイア\nバート・ヤング\nトミー・モリソン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "スポーツ\nドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-87fdacf3e256a17b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "引退したボクサーのロッキーは故郷に戻り、弟子入りを志願した若いボクサーを指導することになる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "途中まではそんなに悪くなかったんですよ、往年のロッキーほどのパッションも汗もないものの、それなりの師弟愛とぽつんと取り残された息子の憤りとそれを絡めた家族愛云々で盛り上がらんこともないかなあという感じで進んでたんですが、ロッキーあそこで闘っちゃいかんだろの一言に尽きます。3あたりから路線がすでにロッキーじゃないわけだが、それを差し引いてもエンタメとしてもなんだかなあな感じです。あそこでバトルを持ち込まなかったらあそこまでｇｄｇｄしてないんじゃないか(ていうかボクシングじゃないし)という点で、寧ろ闘わないほうがよかった気がする。どうせならトミー最後までちゃんとアレで〆れば別の映画になってたのにとか思ってみたり。でもロッキーは無理やりにでも戦わないといけない宿命なんだろうか。安いなあ、なんだか叩き売られてしまった感じです。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ロッキー5 最後のドラマ",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "そこで闘っちゃいかんだろうと。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/プラネット・テラーinグラインドハウス_2007-10-09.md",
+      "title": "プラネット・テラーinグラインドハウス",
+      "review_date": "2007-10-09 12:00:17",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "ロバート・ロドリゲス"
+        ],
+        "cast": [
+          "ローズ・マッゴーワン",
+          "フレディ・ロドリゲス",
+          "ジョシュ・ブローリン"
+        ],
+        "genres": [
+          "ホラー",
+          "アクション"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ぷらねっとてらーいんぐらいんどはうす",
+        "release_year": 2007,
+        "directors": [
+          "ロバート・ロドリゲス"
+        ],
+        "cast": [
+          "ローズ・マッゴーワン",
+          "フレディ・ロドリゲス",
+          "ジョシュ・ブローリン"
+        ],
+        "genres": [
+          "ホラー",
+          "アクション"
+        ],
+        "synopsis": "テキサスの町で謎のガスが漏れ、人々が凶暴化するなか、ダンサーのチェリーたちが生き残りを図る。",
+        "rating": 4.5,
+        "rating_display": "4.5点",
+        "body": "微妙に紛らわしいのが普通のゾンビものとしてもそこそこ面白いところ。でもそのへんを全部ぶっ壊してるのがinグラインドハウスの素晴らしさ。ストーリー上重要な部分をフィルム1巻消失とかいってすっ飛ばしたり、その間にいつのまにか女がみんな銃を持って武装していたり。ストーリーなんか気にするなよという意気込みがなんとも素敵な作品。ゾンビ状態の村人を撃ったら動かなくなるのに死体が突然消えてるとかなにが何だかよくわからないのですが、それなのにストーリーがお約束的なのがまた魅力的。キャラクターも素敵で突然べらぼうに強いレイ(強い理由は消失フィルムにｗ)とか片足の銃をぶっ放すチェリーとかがかっこよく描かれている反面、レイは普通の顔してミニバイクで逃走するしチェリーも歩く姿が辿々しい。ユルさとハードさが混在したアンバランスなバランスがなんともエログロナンセンスがよくわかっていらっしゃる、といった感じの映画で、そんなわけでバタリアンを笑える人にはなかなか極上の映画ですが、真面目に映画を楽しむ人とかグロが苦手な人には不向きかもしんない。\n",
+        "title": "プラネット・テラーinグラインドハウス",
+        "short_review": "最初からギャグとしてみると吉。"
+      },
+      "article_sha256_before": "4691987cd062143b56b940db410bf864b4000a271b367531d6585ca0b4db4ee3",
+      "article_sha256_after": "1c6de32e1b9fe7c59041e449dc357b81849d3a3ec712bef8d6da4d3b157b9d98",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ぷらねっとてらーいんぐらいんどはうす",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-968288bd0f311f9b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-09-22",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-968288bd0f311f9b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ロバート・ロドリゲス",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-968288bd0f311f9b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ローズ・マッゴーワン\nフレディ・ロドリゲス\nジョシュ・ブローリン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー\nアクション",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-968288bd0f311f9b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "テキサスの町で謎のガスが漏れ、人々が凶暴化するなか、ダンサーのチェリーたちが生き残りを図る。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "4.5",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "4.5",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "微妙に紛らわしいのが普通のゾンビものとしてもそこそこ面白いところ。でもそのへんを全部ぶっ壊してるのがinグラインドハウスの素晴らしさ。ストーリー上重要な部分をフィルム1巻消失とかいってすっ飛ばしたり、その間にいつのまにか女がみんな銃を持って武装していたり。ストーリーなんか気にするなよという意気込みがなんとも素敵な作品。ゾンビ状態の村人を撃ったら動かなくなるのに死体が突然消えてるとかなにが何だかよくわからないのですが、それなのにストーリーがお約束的なのがまた魅力的。キャラクターも素敵で突然べらぼうに強いレイ(強い理由は消失フィルムにｗ)とか片足の銃をぶっ放すチェリーとかがかっこよく描かれている反面、レイは普通の顔してミニバイクで逃走するしチェリーも歩く姿が辿々しい。ユルさとハードさが混在したアンバランスなバランスがなんともエログロナンセンスがよくわかっていらっしゃる、といった感じの映画で、そんなわけでバタリアンを笑える人にはなかなか極上の映画ですが、真面目に映画を楽しむ人とかグロが苦手な人には不向きかもしんない。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "プラネット・テラーinグラインドハウス",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "最初からギャグとしてみると吉。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ラッシュアワー3_2007-10-08.md",
+      "title": "ラッシュアワー3",
+      "review_date": "2007-10-08 12:00:35",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "ブレット・ラトナー"
+        ],
+        "cast": [
+          "ジャッキー・チェン",
+          "クリス・タッカー",
+          "真田広之"
+        ],
+        "genres": [
+          "アクション",
+          "コメディ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "らっしゅあわー3",
+        "release_year": 2007,
+        "directors": [
+          "ブレット・ラトナー"
+        ],
+        "cast": [
+          "ジャッキー・チェン",
+          "クリス・タッカー",
+          "真田広之"
+        ],
+        "genres": [
+          "アクション",
+          "コメディ"
+        ],
+        "synopsis": "香港の大使が狙撃され、刑事のリーとカーターは事件の背後にいる組織を追ってパリへ向かう。",
+        "rating": 3.3,
+        "rating_display": "3.3点",
+        "body": "前作をあまり覚えてなかったりするのだが、久しぶりに真面目にカンフー映画として結構楽しめた。いやあジャッキーはいい年なのに頑張りますね、なんだか脱帽。特筆するほどカンフー部分が優れているわけでもないんだけど、ポイントポイントにうまく填ってる。コメディ部分も結構あったんですが(というかクリス・タッカーのパート全部？)なんとなーく思想が入ってそうで、微妙に笑えない感じです、それ以外はわりとウザイくらいに鬱陶しい。このへんのテンプレな感じ＋妙に主役より格好いい悪役の真田広之が相まってそれなりに楽しめる作品に。真田広之はハリウッドのほうが面白い役をやってる気がする、いろんなのにでてて面白い。まあラッシュアワーってことであんまり期待せず気軽に見るには悪くない作品だと思います。\n",
+        "title": "ラッシュアワー3",
+        "short_review": "普通にカンフー映画として面白い。"
+      },
+      "article_sha256_before": "dce831878df313d47fbcac4953cc2bd2366f8281fb908a4c085193b5246b1fee",
+      "article_sha256_after": "b9425c7ec0638144da8c264b6b91b8804875716ca8c1dbd6b6980ed3aa4a3d82",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "らっしゅあわー3",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-aabeccc737f78d83-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-08-25",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-aabeccc737f78d83-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ブレット・ラトナー",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-aabeccc737f78d83-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジャッキー・チェン\nクリス・タッカー\n真田広之",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アクション\nコメディ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-aabeccc737f78d83-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "香港の大使が狙撃され、刑事のリーとカーターは事件の背後にいる組織を追ってパリへ向かう。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.3",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.3",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "前作をあまり覚えてなかったりするのだが、久しぶりに真面目にカンフー映画として結構楽しめた。いやあジャッキーはいい年なのに頑張りますね、なんだか脱帽。特筆するほどカンフー部分が優れているわけでもないんだけど、ポイントポイントにうまく填ってる。コメディ部分も結構あったんですが(というかクリス・タッカーのパート全部？)なんとなーく思想が入ってそうで、微妙に笑えない感じです、それ以外はわりとウザイくらいに鬱陶しい。このへんのテンプレな感じ＋妙に主役より格好いい悪役の真田広之が相まってそれなりに楽しめる作品に。真田広之はハリウッドのほうが面白い役をやってる気がする、いろんなのにでてて面白い。まあラッシュアワーってことであんまり期待せず気軽に見るには悪くない作品だと思います。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ラッシュアワー3",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "普通にカンフー映画として面白い。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ゲッタウェイ_2007-10-08.md",
+      "title": "ゲッタウェイ",
+      "review_date": "2007-10-08 00:00:46",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1972,
+        "directors": [
+          "サム・ペキンパー"
+        ],
+        "cast": [
+          "スティーヴ・マックイーン",
+          "アリ・マッグロー",
+          "ベン・ジョンソン"
+        ],
+        "genres": [
+          "アクション"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "げったうぇい",
+        "release_year": 1972,
+        "directors": [
+          "サム・ペキンパー"
+        ],
+        "cast": [
+          "スティーヴ・マックイーン",
+          "アリ・マッグロー",
+          "ベン・ジョンソン"
+        ],
+        "genres": [
+          "アクション"
+        ],
+        "synopsis": "保釈の条件にドクは銀行強盗をすることになる。銀行強盗自体はうまくいったものの・・・。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "なんかもーでてくる奴でてくる奴頭悪いんですこれが。なんでそんなことするんやねんっていう怒りでなんだかイライラ。だって覆面してるのにそれはずして人がいっぱいいる前でガードマン撃つんですよ、わざわざ脱いで。そんなところから始まりアホちゃうんかこいつみたいな部分連続で、なんとなく心臓に悪い一作。でもまあ弱い人間を描くのはうまいと思った。顕著なのは医者とかだけど、医者の女房もあれはあれで弱さの表現なんだろうなあ。それからものすごい派手に車を壊しまくるあたりもアホっぽさ抜群かもしれない、なんかよくわからないが只管ものが壊れる。ただ最後の終わり方としてはおっさんが非常にいい感じなので後味がよい、でもなんとなくイライラが募る。映画みててこんだけイライラするってことは良作なのかなと思わなくもない。\n",
+        "title": "ゲッタウェイ",
+        "short_review": "あ゛ーイライラする。"
+      },
+      "article_sha256_before": "b1c8cf7a82f8b8841b264af0c22a026717af91b60169376beb4ff30907642450",
+      "article_sha256_after": "2182e4c3013621808e347033bf1fb1cf372c580b746205036ff6d7573a4168d0",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "げったうぇい",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-fb085e0db2d96cd9-source-1",
+            "next30-fb085e0db2d96cd9-source-2"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "",
+              "year": "1972",
+              "region": "",
+              "kind": "本人判断",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-fb085e0db2d96cd9-source-1",
+            "next30-fb085e0db2d96cd9-source-2"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "サム・ペキンパー",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-fb085e0db2d96cd9-source-1",
+            "next30-fb085e0db2d96cd9-source-2"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "スティーヴ・マックイーン\nアリ・マッグロー\nベン・ジョンソン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-fb085e0db2d96cd9-source-1",
+            "next30-fb085e0db2d96cd9-source-2"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アクション",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-fb085e0db2d96cd9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "保釈の条件にドクは銀行強盗をすることになる。銀行強盗自体はうまくいったものの・・・。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんかもーでてくる奴でてくる奴頭悪いんですこれが。なんでそんなことするんやねんっていう怒りでなんだかイライラ。だって覆面してるのにそれはずして人がいっぱいいる前でガードマン撃つんですよ、わざわざ脱いで。そんなところから始まりアホちゃうんかこいつみたいな部分連続で、なんとなく心臓に悪い一作。でもまあ弱い人間を描くのはうまいと思った。顕著なのは医者とかだけど、医者の女房もあれはあれで弱さの表現なんだろうなあ。それからものすごい派手に車を壊しまくるあたりもアホっぽさ抜群かもしれない、なんかよくわからないが只管ものが壊れる。ただ最後の終わり方としてはおっさんが非常にいい感じなので後味がよい、でもなんとなくイライラが募る。映画みててこんだけイライラするってことは良作なのかなと思わなくもない。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ゲッタウェイ",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "あ゛ーイライラする。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/クワイエットルームにようこそ_2007-10-07.md",
+      "title": "クワイエットルームにようこそ",
+      "review_date": "2007-10-07 12:00:29",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "松尾スズキ"
+        ],
+        "cast": [
+          "内田有紀",
+          "宮藤官九郎",
+          "蒼井優"
+        ],
+        "genres": [
+          "ドラマ",
+          "コメディ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "くわいえっとるーむにようこそ",
+        "release_year": 2007,
+        "directors": [
+          "松尾スズキ"
+        ],
+        "cast": [
+          "内田有紀",
+          "宮藤官九郎",
+          "蒼井優"
+        ],
+        "genres": [
+          "ドラマ",
+          "コメディ"
+        ],
+        "synopsis": "目を覚ました明日香は精神科病院の閉鎖病棟におり、そこに至った経緯を確かめながら入院生活を送る。",
+        "rating": 3.8,
+        "rating_display": "3.8点",
+        "body": "ぶっちゃけいって面白い。精神科で出てくる個性豊かな人々はそれぞれ面白いし、役者がまたハマってていい、というか個性の描き方が凄く上手い。ただ主役の明日香がどことなく傍観者的な立場でインパクトが薄い(全然薄くはないのだけど周りが濃すぎるんだ)のがちょっと勿体無いかな。明日香の役どころが精神病患者のような、そうでもないような微妙なポジの描かれ方をしているのが半端さ加減なのかもしれないし、そう描きたいのかもしれないけれども、その微妙そうな感じを殊更描いた画像もないし。うん、周りが濃すぎるんだ（結論。それぞれの濃さに対して誰も彼も開けっぴろげでしかもチャカしているので精神病棟的な暗さがないあたり、空気は嫌われ松子に似ているかもしれん。そういえばなんとなくラーメンのシーンとか微妙に松子っぽいのも散見。ドラマ的な部分はおいといても映画中に笑えるシーンが鏤められていてシンプルに面白いシーンが多かった、が案外下品でもあります。\n",
+        "title": "クワイエットルームにようこそ",
+        "short_review": "やけにカメオがバリエーション豊富。"
+      },
+      "article_sha256_before": "f0ed8a82650007fc61e2140673c40264caa07193a5dd99c46fc8a5056a5fb217",
+      "article_sha256_after": "8b57eb05e9b7b8cbf78297d334283b97f001a3608d1a925b0223752221cf294b",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "くわいえっとるーむにようこそ",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-47058a0b4f5bbb0f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-10-20",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-47058a0b4f5bbb0f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "松尾スズキ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-47058a0b4f5bbb0f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "内田有紀\n宮藤官九郎\n蒼井優",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドラマ\nコメディ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-47058a0b4f5bbb0f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "目を覚ました明日香は精神科病院の閉鎖病棟におり、そこに至った経緯を確かめながら入院生活を送る。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ぶっちゃけいって面白い。精神科で出てくる個性豊かな人々はそれぞれ面白いし、役者がまたハマってていい、というか個性の描き方が凄く上手い。ただ主役の明日香がどことなく傍観者的な立場でインパクトが薄い(全然薄くはないのだけど周りが濃すぎるんだ)のがちょっと勿体無いかな。明日香の役どころが精神病患者のような、そうでもないような微妙なポジの描かれ方をしているのが半端さ加減なのかもしれないし、そう描きたいのかもしれないけれども、その微妙そうな感じを殊更描いた画像もないし。うん、周りが濃すぎるんだ（結論。それぞれの濃さに対して誰も彼も開けっぴろげでしかもチャカしているので精神病棟的な暗さがないあたり、空気は嫌われ松子に似ているかもしれん。そういえばなんとなくラーメンのシーンとか微妙に松子っぽいのも散見。ドラマ的な部分はおいといても映画中に笑えるシーンが鏤められていてシンプルに面白いシーンが多かった、が案外下品でもあります。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "クワイエットルームにようこそ",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "やけにカメオがバリエーション豊富。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ダイナソー_2007-10-07.md",
+      "title": "ダイナソー",
+      "review_date": "2007-10-07 00:00:39",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2000,
+        "directors": [
+          "ラルフ・ゾンダッグ",
+          "エリック・レイトン"
+        ],
+        "cast": [
+          "D・B・スウィーニー",
+          "アルフレ・ウッダード",
+          "オジー・デイヴィス"
+        ],
+        "genres": [
+          "アニメ",
+          "冒険"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "だいなそー",
+        "release_year": 2000,
+        "directors": [
+          "ラルフ・ゾンダッグ",
+          "エリック・レイトン"
+        ],
+        "cast": [
+          "D・B・スウィーニー",
+          "アルフレ・ウッダード",
+          "オジー・デイヴィス"
+        ],
+        "genres": [
+          "アニメ",
+          "冒険"
+        ],
+        "synopsis": "キツネザルに育てられた恐竜アラダーは、すみかを失い、仲間とともに安全な土地を探す群れに加わる。",
+        "rating": 3.8,
+        "rating_display": "3.8点",
+        "body": "2000年の製作ですが、CGが実に素晴らしいです。風景や恐竜たち(なぜかキツネザルだけ擬人化されてるような？)の造形もよく、特筆すべきはそのカメラワークで、各視点ごとにそれぞれの恐竜の巨大さを生かした描写になっている、これは凄い。もっとも素晴らしいのが最初の卵が流れていくシーンなんですが、卵の大きさの視点で他の恐竜たちを描いていてこの迫力はなんともいえません。ただストーリーは妙に民主主義的というかまあ、ディズニーとかでありがちな感じなのであんまり記憶に残りそうにないのが勿体無いか。なんかねえ、巨大隕石ってあたりでイグアノドンとか微妙にマイナーな恐竜ばっかりなくせにキツネザルと仲がいいとかよくわからないラインがディズニーっぽいなあと思う。\n",
+        "title": "ダイナソー",
+        "short_review": "CGよき。"
+      },
+      "article_sha256_before": "58310b6e5b648d44fa3b76e63bb0360610c98680b7215cf5e34562df90cccba7",
+      "article_sha256_after": "76fd83da0216b76a5aa2363a92f5722ff17bff59e12a18e05fab29972ec361c2",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "だいなそー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-30704e4ac9a56730-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2000-12-09",
+              "year": "2000",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-30704e4ac9a56730-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ラルフ・ゾンダッグ\nエリック・レイトン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-30704e4ac9a56730-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "D・B・スウィーニー\nアルフレ・ウッダード\nオジー・デイヴィス",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アニメ\n冒険",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-30704e4ac9a56730-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "キツネザルに育てられた恐竜アラダーは、すみかを失い、仲間とともに安全な土地を探す群れに加わる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "2000年の製作ですが、CGが実に素晴らしいです。風景や恐竜たち(なぜかキツネザルだけ擬人化されてるような？)の造形もよく、特筆すべきはそのカメラワークで、各視点ごとにそれぞれの恐竜の巨大さを生かした描写になっている、これは凄い。もっとも素晴らしいのが最初の卵が流れていくシーンなんですが、卵の大きさの視点で他の恐竜たちを描いていてこの迫力はなんともいえません。ただストーリーは妙に民主主義的というかまあ、ディズニーとかでありがちな感じなのであんまり記憶に残りそうにないのが勿体無いか。なんかねえ、巨大隕石ってあたりでイグアノドンとか微妙にマイナーな恐竜ばっかりなくせにキツネザルと仲がいいとかよくわからないラインがディズニーっぽいなあと思う。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ダイナソー",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "CGよき。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/オーシャンズ13_2007-10-06.md",
+      "title": "オーシャンズ13",
+      "review_date": "2007-10-06 12:00:27",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "スティーヴン・ソダーバーグ"
+        ],
+        "cast": [
+          "ジョージ・クルーニー",
+          "ブラッド・ピット",
+          "マット・デイモン",
+          "アル・パチーノ"
+        ],
+        "genres": [
+          "犯罪",
+          "アクション"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "おーしゃんず13",
+        "release_year": 2007,
+        "directors": [
+          "スティーヴン・ソダーバーグ"
+        ],
+        "cast": [
+          "ジョージ・クルーニー",
+          "ブラッド・ピット",
+          "マット・デイモン",
+          "アル・パチーノ"
+        ],
+        "genres": [
+          "犯罪",
+          "アクション"
+        ],
+        "synopsis": "仲間を裏切ったホテル王に報いるため、オーシャンたちは新しいカジノの開業を狙った計画を立てる。",
+        "rating": 3.5,
+        "rating_display": "3.5点",
+        "body": "あんまり泥棒っていう感じではないのだけど、普通にアクション作品として面白かった、だって役者も豪華だし顔ぶれが華やかです。ただオーシャンズの誰にどんな特徴があるのかあんまり描かれてないあたりが多少残念か、というか真面目にキャラ立ってるの4人くらいしかいないし。でもこの映画で一番いいのが色彩のコントラストで、徹頭徹尾お洒落なシーンを目指しているのかどのシーンもキメがあるように構成されていて見ていて楽しい、というか華やかだ。3人座って並んでるだけで華があるもの。たとえばオープニングの紫っぽい空の色彩配置とかかなりときめいたし、音を消しても目で楽しい映画だろう。そんなわけでまあ出演料で大変そうだが豪華なキャストをお洒落に見に行く映画には間違いない。ストーリー的には12が微妙だった分、前作とあんまり関連がない１つの作品として纏まってるのが小気味よい面白さを作り出している。\n",
+        "title": "オーシャンズ13",
+        "short_review": "普通に面白い。"
+      },
+      "article_sha256_before": "4fca90bf0f0d7adcaecb076264bfaf7447f5da433fff516aeb249fbec9154de0",
+      "article_sha256_after": "1dbdaa8a1b04a7ab163d4c813f953bc715f9fb55953fa9d89b82355715979faa",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "おーしゃんず13",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-e5c4b997af662ca4-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-08-10",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-e5c4b997af662ca4-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "スティーヴン・ソダーバーグ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-e5c4b997af662ca4-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジョージ・クルーニー\nブラッド・ピット\nマット・デイモン\nアル・パチーノ",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "犯罪\nアクション",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-e5c4b997af662ca4-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "仲間を裏切ったホテル王に報いるため、オーシャンたちは新しいカジノの開業を狙った計画を立てる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.5",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.5",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "あんまり泥棒っていう感じではないのだけど、普通にアクション作品として面白かった、だって役者も豪華だし顔ぶれが華やかです。ただオーシャンズの誰にどんな特徴があるのかあんまり描かれてないあたりが多少残念か、というか真面目にキャラ立ってるの4人くらいしかいないし。でもこの映画で一番いいのが色彩のコントラストで、徹頭徹尾お洒落なシーンを目指しているのかどのシーンもキメがあるように構成されていて見ていて楽しい、というか華やかだ。3人座って並んでるだけで華があるもの。たとえばオープニングの紫っぽい空の色彩配置とかかなりときめいたし、音を消しても目で楽しい映画だろう。そんなわけでまあ出演料で大変そうだが豪華なキャストをお洒落に見に行く映画には間違いない。ストーリー的には12が微妙だった分、前作とあんまり関連がない１つの作品として纏まってるのが小気味よい面白さを作り出している。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "オーシャンズ13",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "普通に面白い。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ヅラ刑事_2007-10-06.md",
+      "title": "ヅラ刑事",
+      "review_date": "2007-10-06 00:00:12",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2006,
+        "directors": [
+          "河崎実"
+        ],
+        "cast": [
+          "モト冬樹",
+          "イジリー岡田",
+          "なべやかん"
+        ],
+        "genres": [
+          "コメディ",
+          "アクション"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "づらでか",
+        "release_year": 2006,
+        "directors": [
+          "河崎実"
+        ],
+        "cast": [
+          "モト冬樹",
+          "イジリー岡田",
+          "なべやかん"
+        ],
+        "genres": [
+          "コメディ",
+          "アクション"
+        ],
+        "synopsis": "かつらを武器にする刑事が、花曲署の個性豊かな同僚たちとともに、大きな事件の解決に乗り出す。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "なんですかねえーこの驚異的な安っぽさは。映画のつくりが安っぽいんじゃなく、どこからどこまでも安っぽくてその安っぽさが寧ろ売りという変な映画。名前もヅラ・チビ・デブ・デカチンってそのまんまなんですよ、しかもその説明がひどい「世界一のお茶汲みよ！」とか「あまりの小ささに凄いスピードで動ける」とか「汗がいつでもだせる攻撃」とか。このひねりのなさがまたドリフっぽくてよいの、なんつか脱力系で。なにせヅラ刑事の武器はヅラをブーメランのように飛ばして相手をやっつけるんですよ、しょっぱなから失笑。これを劇場に1800円で見に行く気には到底なれないが、無料ならみても悪くはない（ﾏﾃ。とりあえず予想をこえたくだらなさでこれはこれで衝撃、しかしよく映画化するなあ。後半になればなるほどダラダラした世界に突入。うーんまあ駄目映画でも笑って許せる人向けです。\n",
+        "title": "ヅラ刑事",
+        "short_review": "安いｗｗｗｗｗ"
+      },
+      "article_sha256_before": "0d8c5703a5822c61432fef5fa823e582ff24b176e7f454b4be6e98309e644e76",
+      "article_sha256_after": "68d0d85f0acdb30509dd389ded1b87136c2450f4f4e4aa332b8ac67f0a75a2d8",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "づらでか",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-ce804aff90b69405-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2006-09-16",
+              "year": "2006",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-ce804aff90b69405-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "河崎実",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-ce804aff90b69405-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "モト冬樹\nイジリー岡田\nなべやかん",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "コメディ\nアクション",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-ce804aff90b69405-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "かつらを武器にする刑事が、花曲署の個性豊かな同僚たちとともに、大きな事件の解決に乗り出す。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんですかねえーこの驚異的な安っぽさは。映画のつくりが安っぽいんじゃなく、どこからどこまでも安っぽくてその安っぽさが寧ろ売りという変な映画。名前もヅラ・チビ・デブ・デカチンってそのまんまなんですよ、しかもその説明がひどい「世界一のお茶汲みよ！」とか「あまりの小ささに凄いスピードで動ける」とか「汗がいつでもだせる攻撃」とか。このひねりのなさがまたドリフっぽくてよいの、なんつか脱力系で。なにせヅラ刑事の武器はヅラをブーメランのように飛ばして相手をやっつけるんですよ、しょっぱなから失笑。これを劇場に1800円で見に行く気には到底なれないが、無料ならみても悪くはない（ﾏﾃ。とりあえず予想をこえたくだらなさでこれはこれで衝撃、しかしよく映画化するなあ。後半になればなるほどダラダラした世界に突入。うーんまあ駄目映画でも笑って許せる人向けです。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ヅラ刑事",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "安いｗｗｗｗｗ",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/壁男_2007-10-05.md",
+      "title": "壁男",
+      "review_date": "2007-10-05 12:00:19",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "早川渉"
+        ],
+        "cast": [
+          "堺雅人",
+          "小野真弓"
+        ],
+        "genres": [
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "かべおとこ",
+        "release_year": 2007,
+        "directors": [
+          "早川渉"
+        ],
+        "cast": [
+          "堺雅人",
+          "小野真弓"
+        ],
+        "genres": [
+          "ホラー"
+        ],
+        "synopsis": "テレビの取材で壁の中にいるという男の噂を知った二人は、放送後に広がる不思議な現象に巻き込まれる。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "ストーリーとしては面白いと思うのだがわりと頻繁に冗長だし、人間関係もなんだか散漫だ。いろいろな人が繋がりがありそうに出ていくのに放置されていく。そんなわけで微妙に盛り上がりも欠け、ミステリアスさも欠け、そしてホラーでは全くなく、という感じでなにか少しづついろいろなものが欠けてる印象の映画。壁-真ん中な理屈は面白いものの、途中で理屈部分放棄されちゃってるし自己満足っぽい。一人の男がおかしくなってく様はなかなか素敵だったのだけれど、それ主眼でいくとなんだか落ちが煮え切らないような・・・。もう少し何かにジャンル特化するか、真面目に壁男の話にすればよかったのかもしれない。\n",
+        "title": "壁男",
+        "short_review": "いろいろなものに欠けた映画。"
+      },
+      "article_sha256_before": "6953c36505307eb99f6768a764c449e06c6ad8e70828adaf8383a499d07b4fff",
+      "article_sha256_after": "ac354945caf340c7952ad95f6623db6065e1019e5c519883a7b28ba08110f483",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "かべおとこ",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-3064805ba6fe4f2b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-09-15",
+              "year": "2007",
+              "region": "日本",
+              "kind": "劇場公開",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-3064805ba6fe4f2b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "早川渉",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-3064805ba6fe4f2b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "堺雅人\n小野真弓",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-3064805ba6fe4f2b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "テレビの取材で壁の中にいるという男の噂を知った二人は、放送後に広がる不思議な現象に巻き込まれる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ストーリーとしては面白いと思うのだがわりと頻繁に冗長だし、人間関係もなんだか散漫だ。いろいろな人が繋がりがありそうに出ていくのに放置されていく。そんなわけで微妙に盛り上がりも欠け、ミステリアスさも欠け、そしてホラーでは全くなく、という感じでなにか少しづついろいろなものが欠けてる印象の映画。壁-真ん中な理屈は面白いものの、途中で理屈部分放棄されちゃってるし自己満足っぽい。一人の男がおかしくなってく様はなかなか素敵だったのだけれど、それ主眼でいくとなんだか落ちが煮え切らないような・・・。もう少し何かにジャンル特化するか、真面目に壁男の話にすればよかったのかもしれない。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "壁男",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "いろいろなものに欠けた映画。",
+            "note": ""
+          }
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "ref_id": "next30-87552054bc9ff9e9-source-1",
+      "title": "リング0　バースデイ｜作品情報",
+      "url": "https://cinemakadokawa.jp/product/entry-3800.html",
+      "candidate_body": "劇場公開候補：2000-01-22。監督：鶴田法男。出演：仲間由紀恵／田辺誠一／麻生久美子。"
+    },
+    {
+      "ref_id": "next30-87552054bc9ff9e9-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-87552054bc9ff9e9-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-87552054bc9ff9e9-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-87552054bc9ff9e9-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-6d48b7fddf78c0b1-source-1",
+      "title": "パンズ・ラビリンス｜作品情報",
+      "url": "https://www.kinenote.com/main/public/cinema/detail.aspx?cinema_id=38154",
+      "candidate_body": "劇場公開候補：2007-10-06。監督：ギレルモ・デル・トロ。出演：イバナ・バケロ／セルジ・ロペス／マリベル・ベルドゥ。"
+    },
+    {
+      "ref_id": "next30-6d48b7fddf78c0b1-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-6d48b7fddf78c0b1-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-6d48b7fddf78c0b1-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-6d48b7fddf78c0b1-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-74fd53cb3a8b047d-source-1",
+      "title": "リング2｜作品情報",
+      "url": "https://cinemakadokawa.jp/product/entry-3815.html",
+      "candidate_body": "劇場公開候補：1999-01-23。監督：中田秀夫。出演：中谷美紀／大高力也／佐藤仁美。"
+    },
+    {
+      "ref_id": "next30-74fd53cb3a8b047d-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-74fd53cb3a8b047d-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-74fd53cb3a8b047d-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-74fd53cb3a8b047d-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-936eeb0b567d2cd7-source-1",
+      "title": "ぼくの伯父さんの休暇｜作品情報",
+      "url": "https://eiga.com/movie/28079/",
+      "candidate_body": "劇場公開候補：1963-08-03。監督：ジャック・タチ。出演：ジャック・タチ／ナタリー・パスコー。"
+    },
+    {
+      "ref_id": "next30-936eeb0b567d2cd7-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-936eeb0b567d2cd7-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-936eeb0b567d2cd7-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-936eeb0b567d2cd7-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5dd3714d01adcc1a-source-1",
+      "title": "自虐の詩｜作品情報",
+      "url": "https://www.stardustpictures.co.jp/movie/jigyuaku.html",
+      "candidate_body": "劇場公開候補：2007-10-27。監督：堤幸彦。出演：中谷美紀／阿部寛／西田敏行。"
+    },
+    {
+      "ref_id": "next30-5dd3714d01adcc1a-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5dd3714d01adcc1a-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5dd3714d01adcc1a-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5dd3714d01adcc1a-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-bd4ec3f808c92e73-source-1",
+      "title": "バック・トゥ・ザ・フューチャーPART3｜作品情報",
+      "url": "https://www.kinenote.com/main/public/cinema/detail.aspx?cinema_id=7237",
+      "candidate_body": "劇場公開候補：1990-07-06。監督：ロバート・ゼメキス。出演：マイケル・J・フォックス／クリストファー・ロイド／メアリー・スティーンバージェン。"
+    },
+    {
+      "ref_id": "next30-bd4ec3f808c92e73-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-bd4ec3f808c92e73-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-bd4ec3f808c92e73-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-bd4ec3f808c92e73-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-af977ce5dd9135f6-source-1",
+      "title": "めがね｜作品情報",
+      "url": "https://www.nikkatsu.com/movie/32175.html",
+      "candidate_body": "劇場公開候補：2007-09-22。監督：荻上直子。出演：小林聡美／市川実日子／加瀬亮／光石研／もたいまさこ。"
+    },
+    {
+      "ref_id": "next30-af977ce5dd9135f6-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-af977ce5dd9135f6-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-af977ce5dd9135f6-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-af977ce5dd9135f6-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e12228e1c1fdfda2-source-1",
+      "title": "ザ・デプス｜作品情報",
+      "url": "https://eiga.com/movie/44834/",
+      "candidate_body": "劇場公開候補：1989-05-13。監督：ショーン・S・カニンガム。出演：タウリーン・ブロック／グレッグ・エヴィガン／ミゲル・フェラー。"
+    },
+    {
+      "ref_id": "next30-e12228e1c1fdfda2-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e12228e1c1fdfda2-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e12228e1c1fdfda2-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e12228e1c1fdfda2-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-06c135a46e781cdd-source-1",
+      "title": "ALWAYS 続・三丁目の夕日｜作品情報",
+      "url": "https://jfdb.jp/title/675",
+      "candidate_body": "劇場公開候補：2007-11-03。監督：山崎貴。出演：吉岡秀隆／堤真一／小雪／堀北真希。"
+    },
+    {
+      "ref_id": "next30-06c135a46e781cdd-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-06c135a46e781cdd-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-06c135a46e781cdd-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-06c135a46e781cdd-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3f8bf869b9796532-source-1",
+      "title": "バック・トゥ・ザ・フューチャーPART2｜作品情報",
+      "url": "https://cinema.eiga.com/movie/47966/",
+      "candidate_body": "劇場公開候補：1989-12-09。監督：ロバート・ゼメキス。出演：マイケル・J・フォックス／クリストファー・ロイド／トーマス・F・ウィルソン。"
+    },
+    {
+      "ref_id": "next30-3f8bf869b9796532-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3f8bf869b9796532-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3f8bf869b9796532-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3f8bf869b9796532-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-96c3009dab30fe7e-source-1",
+      "title": "バック・トゥ・ザ・フューチャー｜作品情報",
+      "url": "https://www.allcinema.net/cinema/18114",
+      "candidate_body": "劇場公開候補：1985-12-07。監督：ロバート・ゼメキス。出演：マイケル・J・フォックス／クリストファー・ロイド／リー・トンプソン。"
+    },
+    {
+      "ref_id": "next30-96c3009dab30fe7e-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-96c3009dab30fe7e-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-96c3009dab30fe7e-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-96c3009dab30fe7e-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-9251aa3745179bf3-source-1",
+      "title": "赤い靴｜作品情報",
+      "url": "https://pff.jp/34th/lineup.html",
+      "candidate_body": "監督：マイケル・パウエル／エメリック・プレスバーガー。出演：モイラ・シアラー／アントン・ウォルブルック／マリウス・ゴーリング。"
+    },
+    {
+      "ref_id": "next30-9251aa3745179bf3-source-2",
+      "title": "PFFとは別の日本初公開資料",
+      "url": "https://www.kinenote.com/main/public/cinema/detail.aspx?cinema_id=15464",
+      "candidate_body": "日本初公開は1950年3月1日。"
+    },
+    {
+      "ref_id": "next30-9251aa3745179bf3-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-9251aa3745179bf3-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-9251aa3745179bf3-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-a15599dcfa11610d-source-1",
+      "title": "憑　TSUKI｜作品情報",
+      "url": "https://filmarks.com/movies/51014",
+      "candidate_body": "監督：ビリー・チュン。出演：サム・リー／小沢真珠／ジュリアン・チョン。"
+    },
+    {
+      "ref_id": "next30-a15599dcfa11610d-source-2",
+      "title": "国内DVD資料",
+      "url": "https://store-tsutaya.tsite.jp/search/item/rental_dvd/10037809/081942073",
+      "candidate_body": "国内DVDレンタル開始日は2004年11月5日。"
+    },
+    {
+      "ref_id": "next30-a15599dcfa11610d-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-a15599dcfa11610d-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-a15599dcfa11610d-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-f62c843e3a4d337d-source-1",
+      "title": "オー・ブラザー！｜作品情報",
+      "url": "https://eiga.com/movie/1135/",
+      "candidate_body": "劇場公開候補：2001-10-20。監督：ジョエル・コーエン。出演：ジョージ・クルーニー／ジョン・タトゥーロ／ティム・ブレイク・ネルソン。"
+    },
+    {
+      "ref_id": "next30-f62c843e3a4d337d-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-f62c843e3a4d337d-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-f62c843e3a4d337d-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-f62c843e3a4d337d-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5a47c69019648fc8-source-1",
+      "title": "クローズド・ノート｜作品情報",
+      "url": "https://www.stardustpictures.co.jp/movie/closed-note.html",
+      "candidate_body": "劇場公開候補：2007-09-29。監督：行定勲。出演：沢尻エリカ／伊勢谷友介／竹内結子。"
+    },
+    {
+      "ref_id": "next30-5a47c69019648fc8-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5a47c69019648fc8-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5a47c69019648fc8-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5a47c69019648fc8-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0343feb01c3d37e7-source-1",
+      "title": "ガメラ対大魔獣ジャイガー｜作品情報",
+      "url": "https://cinemakadokawa.jp/product/entry-4921.html",
+      "candidate_body": "劇場公開候補：1970-03-21。監督：湯浅憲明。出演：高桑勉／ケリー・バリス／炎三四郎。"
+    },
+    {
+      "ref_id": "next30-0343feb01c3d37e7-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0343feb01c3d37e7-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0343feb01c3d37e7-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0343feb01c3d37e7-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-ef778c857f57157e-source-1",
+      "title": "カタコンベ｜作品情報",
+      "url": "https://lp.p.pia.jp/event/movie/14639/index.html",
+      "candidate_body": "劇場公開候補：2007-10-06。監督：トム・コーカー／デヴィッド・エリオット。出演：シャニン・ソサモン／アリシア・ムーア。"
+    },
+    {
+      "ref_id": "next30-ef778c857f57157e-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-ef778c857f57157e-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-ef778c857f57157e-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-ef778c857f57157e-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-18d765bb896dfda6-source-1",
+      "title": "狂った果実｜作品情報",
+      "url": "https://jfdb.jp/title/10079",
+      "candidate_body": "劇場公開候補：1956-07-12。監督：中平康。出演：石原裕次郎／北原三枝／津川雅彦／岡田眞澄。"
+    },
+    {
+      "ref_id": "next30-18d765bb896dfda6-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-18d765bb896dfda6-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-18d765bb896dfda6-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-18d765bb896dfda6-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0c235b619416dd9c-source-1",
+      "title": "パーフェクト・ストレンジャー｜作品情報",
+      "url": "https://eiga.com/movie/34208/",
+      "candidate_body": "劇場公開候補：2007-09-29。監督：ジェームズ・フォーリー。出演：ハル・ベリー／ブルース・ウィリス／ジョヴァンニ・リビシ。"
+    },
+    {
+      "ref_id": "next30-0c235b619416dd9c-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0c235b619416dd9c-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0c235b619416dd9c-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0c235b619416dd9c-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-69de831925bc5313-source-1",
+      "title": "太陽がいっぱい｜作品情報",
+      "url": "https://cinemakadokawa.jp/product/entry-4808.html",
+      "candidate_body": "監督：ルネ・クレマン。出演：アラン・ドロン／モーリス・ロネ／マリー・ラフォレ。"
+    },
+    {
+      "ref_id": "next30-69de831925bc5313-source-2",
+      "title": "日本初公開資料",
+      "url": "https://www.allcinema.net/cinema/pdf/13880#page=1",
+      "candidate_body": "日本初公開は1960年6月11日。"
+    },
+    {
+      "ref_id": "next30-69de831925bc5313-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-69de831925bc5313-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-69de831925bc5313-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-64516c1ead861ad6-source-1",
+      "title": "ヒルズ・ハブ・アイズ｜作品情報",
+      "url": "https://www.allcinema.net/cinema/324442",
+      "candidate_body": "劇場公開候補：2007-09-29。監督：アレクサンドル・アジャ。出演：アーロン・スタンフォード／キャスリーン・クインラン／ヴィネッサ・ショウ。"
+    },
+    {
+      "ref_id": "next30-64516c1ead861ad6-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-64516c1ead861ad6-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-64516c1ead861ad6-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-64516c1ead861ad6-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-87fdacf3e256a17b-source-1",
+      "title": "ロッキー5　最後のドラマ｜作品情報",
+      "url": "https://eiga.com/movie/32599/",
+      "candidate_body": "劇場公開候補：1990-12-07。監督：ジョン・G・アヴィルドセン。出演：シルヴェスター・スタローン／タリア・シャイア／バート・ヤング／トミー・モリソン。"
+    },
+    {
+      "ref_id": "next30-87fdacf3e256a17b-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-87fdacf3e256a17b-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-87fdacf3e256a17b-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-87fdacf3e256a17b-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-968288bd0f311f9b-source-1",
+      "title": "プラネット・テラーinグラインドハウス｜作品情報",
+      "url": "https://secure.eiga.com/movie/34141/",
+      "candidate_body": "劇場公開候補：2007-09-22。監督：ロバート・ロドリゲス。出演：ローズ・マッゴーワン／フレディ・ロドリゲス／ジョシュ・ブローリン。"
+    },
+    {
+      "ref_id": "next30-968288bd0f311f9b-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-968288bd0f311f9b-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-968288bd0f311f9b-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-968288bd0f311f9b-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-aabeccc737f78d83-source-1",
+      "title": "ラッシュアワー3｜作品情報",
+      "url": "https://eiga.com/movie/34137/",
+      "candidate_body": "劇場公開候補：2007-08-25。監督：ブレット・ラトナー。出演：ジャッキー・チェン／クリス・タッカー／真田広之。"
+    },
+    {
+      "ref_id": "next30-aabeccc737f78d83-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-aabeccc737f78d83-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-aabeccc737f78d83-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-aabeccc737f78d83-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-fb085e0db2d96cd9-source-1",
+      "title": "ゲッタウェイ｜作品情報",
+      "url": "https://eiga.com/movie/44245/",
+      "candidate_body": "1972年版。サム・ペキンパー監督、スティーヴ・マックイーン／アリ・マッグロー出演。日本公開1973年3月16日。"
+    },
+    {
+      "ref_id": "next30-fb085e0db2d96cd9-source-2",
+      "title": "1994年版の作品資料",
+      "url": "https://eiga.com/movie/44246/",
+      "candidate_body": "ロジャー・ドナルドソン監督、アレック・ボールドウィン／キム・ベイシンガー出演。日本公開1994年2月26日。"
+    },
+    {
+      "ref_id": "next30-fb085e0db2d96cd9-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-fb085e0db2d96cd9-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-fb085e0db2d96cd9-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-47058a0b4f5bbb0f-source-1",
+      "title": "クワイエットルームにようこそ｜作品情報",
+      "url": "https://eiga.com/movie/34255/",
+      "candidate_body": "劇場公開候補：2007-10-20。監督：松尾スズキ。出演：内田有紀／宮藤官九郎／蒼井優。"
+    },
+    {
+      "ref_id": "next30-47058a0b4f5bbb0f-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-47058a0b4f5bbb0f-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-47058a0b4f5bbb0f-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-47058a0b4f5bbb0f-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-30704e4ac9a56730-source-1",
+      "title": "ダイナソー｜作品情報",
+      "url": "https://eiga.com/movie/46435/",
+      "candidate_body": "劇場公開候補：2000-12-09。監督：ラルフ・ゾンダッグ／エリック・レイトン。出演：D・B・スウィーニー／アルフレ・ウッダード／オジー・デイヴィス。"
+    },
+    {
+      "ref_id": "next30-30704e4ac9a56730-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-30704e4ac9a56730-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-30704e4ac9a56730-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-30704e4ac9a56730-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e5c4b997af662ca4-source-1",
+      "title": "オーシャンズ13｜作品情報",
+      "url": "https://eiga.com/movie/1924/",
+      "candidate_body": "劇場公開候補：2007-08-10。監督：スティーヴン・ソダーバーグ。出演：ジョージ・クルーニー／ブラッド・ピット／マット・デイモン／アル・パチーノ。"
+    },
+    {
+      "ref_id": "next30-e5c4b997af662ca4-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e5c4b997af662ca4-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e5c4b997af662ca4-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e5c4b997af662ca4-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-ce804aff90b69405-source-1",
+      "title": "ヅラ刑事｜作品情報",
+      "url": "https://jfdb.jp/title/495",
+      "candidate_body": "劇場公開候補：2006-09-16。監督：河崎実。出演：モト冬樹／イジリー岡田／なべやかん。"
+    },
+    {
+      "ref_id": "next30-ce804aff90b69405-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-ce804aff90b69405-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-ce804aff90b69405-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-ce804aff90b69405-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3064805ba6fe4f2b-source-1",
+      "title": "壁男｜作品情報",
+      "url": "https://eiga.com/movie/34193/",
+      "candidate_body": "劇場公開候補：2007-09-15。監督：早川渉。出演：堺雅人／小野真弓。"
+    },
+    {
+      "ref_id": "next30-3064805ba6fe4f2b-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3064805ba6fe4f2b-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3064805ba6fe4f2b-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3064805ba6fe4f2b-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    }
+  ],
+  "image_assets": []
+}
