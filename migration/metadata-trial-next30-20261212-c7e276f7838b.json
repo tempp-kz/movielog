@@ -1,0 +1,6225 @@
+{
+  "batch_id": "metadata-trial-next30-20261212-c7e276f7838b",
+  "dataset_id": "movielog-next30-20261212-c7e276f7838b",
+  "base_commit": "5cc539e06cd7030ec52c31b732bf6a59f2ec87fe",
+  "source_base_commit": "5cc539e06cd7030ec52c31b732bf6a59f2ec87fe",
+  "applied_at": "2026-12-12T16:16:46.084104+09:00",
+  "target_count": 30,
+  "confirmed_count": 30,
+  "answer_sha256": "04ab1710cd19363828741274cd2131362146d49800ba462efc9310f0599f8bf8",
+  "candidate_sha256": "31c606c296731fdd8cbe854bb80733bf65b128ca653ab3a9a388660dc3c12e03",
+  "target_sha256": "54188666f0711dd53ad97364b1a5f98ffa0f504e89befea1d09b4eda5d1869a3",
+  "application_location": "assistant_working_repository",
+  "windows_and_github_application": "pending",
+  "outcomes": [
+    {
+      "file": "content/reviews/かにゴールキーパー_2007-08-15.md",
+      "title": "かにゴールキーパー",
+      "review_date": "2007-08-15 00:00:53",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2006,
+        "directors": [
+          "河崎実"
+        ],
+        "cast": [
+          "春山幹介",
+          "紗綾",
+          "田代さやか",
+          "小泉彩",
+          "清水昭博",
+          "清水ミチコ",
+          "及川奈央",
+          "黒田アーサー",
+          "小沢仁志",
+          "竹中直人",
+          "藤岡弘"
+        ],
+        "genres": [
+          "コメディ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "かにごーるきーぱー",
+        "release_year": 2006,
+        "directors": [
+          "河崎実"
+        ],
+        "cast": [
+          "春山幹介",
+          "紗綾",
+          "田代さやか",
+          "小泉彩",
+          "清水昭博",
+          "清水ミチコ",
+          "及川奈央",
+          "黒田アーサー",
+          "小沢仁志",
+          "竹中直人",
+          "藤岡弘"
+        ],
+        "genres": [
+          "コメディ"
+        ],
+        "synopsis": "浜辺で少年に助けられた巨大なカニは、売り飛ばされると知って家を離れ、都会へ向かう。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "そもそもこれを見る人は駄作を覚悟して見に行くんだろうけれど、まあ駄作っちゃ駄作だけど予想通りっちゃ予想通りな感じ。カニじゃなくてもいいじゃないと思いつつカニが風俗で働いたりとか馬鹿馬鹿しいことこの上ないですね、でもまあそのへん想定内というか許せるというか。微妙に萌えたのは極力足を写さないようにしてたこと、やっぱ足映ると不自然なのか。ほとんどのシーンでなかなか巧妙に隠してあります、あとカニの名前がカニな所か。あんだけもりあがるんだからせめて名前くらいつけてやればいいのにと思いつつ、所詮カニだしみたいな。微妙だったところは味噌が汚いところだなあ、狙ってやったのだろうけれども。藤岡弘とか竹中直人とかリキ入っててよかったです、なんていうか絶妙に空気読んでる。子供と女の子は妙に下手ながらもそれはそれでいいかという感じ。ツッコミどころはそもそもありすぎるので特に突っ込まないですが、コアラ課長よりずっとシンプルに笑えました。我ながらシリーズ全部みてるのはどうかと思う、色々誉めてますが普通に駄作だと思います。\n",
+        "title": "かにゴールキーパー",
+        "short_review": "まーナロウレンヂ。"
+      },
+      "article_sha256_before": "bd5ae2fced2c72c2f0838ea3db7b7a579b4b6339b534fa1ae466d7fe4d7ddde5",
+      "article_sha256_after": "5827adcd0bb691fa11d1bd78d6cec91229ad23f5fc34453fafc181638920b1e9",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "かにごーるきーぱー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-04687a5802f147bc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2006-05-27",
+              "year": "2006",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-04687a5802f147bc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "河崎実",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-04687a5802f147bc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "春山幹介\n紗綾\n田代さやか\n小泉彩\n清水昭博\n清水ミチコ\n及川奈央\n黒田アーサー\n小沢仁志\n竹中直人\n藤岡弘",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-04687a5802f147bc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "コメディ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-04687a5802f147bc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "浜辺で少年に助けられた巨大なカニは、売り飛ばされると知って家を離れ、都会へ向かう。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "そもそもこれを見る人は駄作を覚悟して見に行くんだろうけれど、まあ駄作っちゃ駄作だけど予想通りっちゃ予想通りな感じ。カニじゃなくてもいいじゃないと思いつつカニが風俗で働いたりとか馬鹿馬鹿しいことこの上ないですね、でもまあそのへん想定内というか許せるというか。微妙に萌えたのは極力足を写さないようにしてたこと、やっぱ足映ると不自然なのか。ほとんどのシーンでなかなか巧妙に隠してあります、あとカニの名前がカニな所か。あんだけもりあがるんだからせめて名前くらいつけてやればいいのにと思いつつ、所詮カニだしみたいな。微妙だったところは味噌が汚いところだなあ、狙ってやったのだろうけれども。藤岡弘とか竹中直人とかリキ入っててよかったです、なんていうか絶妙に空気読んでる。子供と女の子は妙に下手ながらもそれはそれでいいかという感じ。ツッコミどころはそもそもありすぎるので特に突っ込まないですが、コアラ課長よりずっとシンプルに笑えました。我ながらシリーズ全部みてるのはどうかと思う、色々誉めてますが普通に駄作だと思います。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "かにゴールキーパー",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "まーナロウレンヂ。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ジョニーは戦場へ行った_2007-08-14.md",
+      "title": "ジョニーは戦場へ行った",
+      "review_date": "2007-08-14 00:00:46",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1973,
+        "directors": [
+          "ダルトン・トランボ"
+        ],
+        "cast": [
+          "ティモシー・ボトムズ",
+          "キャシー・フィールズ",
+          "マーシャ・ハント",
+          "ジェイソン・ロバーズ",
+          "ドナルド・サザーランド",
+          "ダイアン・バーシ"
+        ],
+        "genres": [
+          "戦争",
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "じょにーはせんじょうへいった",
+        "release_year": 1973,
+        "directors": [
+          "ダルトン・トランボ"
+        ],
+        "cast": [
+          "ティモシー・ボトムズ",
+          "キャシー・フィールズ",
+          "マーシャ・ハント",
+          "ジェイソン・ロバーズ",
+          "ドナルド・サザーランド",
+          "ダイアン・バーシ"
+        ],
+        "genres": [
+          "戦争",
+          "ドラマ"
+        ],
+        "synopsis": "第一次世界大戦の戦場で重傷を負った青年は、病床で意識を取り戻し、失った身体と向き合う。",
+        "rating": 3.7,
+        "rating_display": "3.7点",
+        "body": "反戦という綺麗なものではなく、こんな目にあうのは勘弁なので戦争に行きたくないと思わせる意味で実に戦争反対な作品（しかも実話ベース。理想じゃなくて現実という説得力の強さがなんともまあ強烈なんだ。かといって始終暗い話、というわけではなく基本的にどこか明るいテンションで話は展開していく。ジョニーは過去の思い出を思い出しながら毎日暮らすわけですが、というか毎日やることがそれ以外ないので逃避してるのだろうけど、その場面が妙に明るくて不自然なのがよい。妄想の世界にわざと現実感を持たせてないんですね、そんな中で太陽に気づいた明るさがまた何か表情が見えない分妙なぎこちなさを感じるのは正気な時だからか。その辺の全体的な明るさが妙に空々しくて恐ろしい。しかしあんな中で正気を保ちつづけるなんてジョニー強すぎる。全体的にジョニーはシーツをかけられているのでグロ描写は一切ありませんが、それがまた想像させて痛い。一見地味な作品ですがかなり重いです。\n",
+        "title": "ジョニーは戦場へ行った",
+        "short_review": "空元気。"
+      },
+      "article_sha256_before": "81b4fe2766214634cb59c9c7684f9a742573193ab950f20d3038a78e8d96111e",
+      "article_sha256_after": "16c3dd74f0aca854a79ab6e3995a8988dda699dbb91c56c29305420d3a4fac81",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "じょにーはせんじょうへいった",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-0ffd759715624f68-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1973-04-07",
+              "year": "1973",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-0ffd759715624f68-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ダルトン・トランボ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-0ffd759715624f68-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ティモシー・ボトムズ\nキャシー・フィールズ\nマーシャ・ハント\nジェイソン・ロバーズ\nドナルド・サザーランド\nダイアン・バーシ",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-0ffd759715624f68-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "戦争\nドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-0ffd759715624f68-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "第一次世界大戦の戦場で重傷を負った青年は、病床で意識を取り戻し、失った身体と向き合う。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.7",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.7",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "反戦という綺麗なものではなく、こんな目にあうのは勘弁なので戦争に行きたくないと思わせる意味で実に戦争反対な作品（しかも実話ベース。理想じゃなくて現実という説得力の強さがなんともまあ強烈なんだ。かといって始終暗い話、というわけではなく基本的にどこか明るいテンションで話は展開していく。ジョニーは過去の思い出を思い出しながら毎日暮らすわけですが、というか毎日やることがそれ以外ないので逃避してるのだろうけど、その場面が妙に明るくて不自然なのがよい。妄想の世界にわざと現実感を持たせてないんですね、そんな中で太陽に気づいた明るさがまた何か表情が見えない分妙なぎこちなさを感じるのは正気な時だからか。その辺の全体的な明るさが妙に空々しくて恐ろしい。しかしあんな中で正気を保ちつづけるなんてジョニー強すぎる。全体的にジョニーはシーツをかけられているのでグロ描写は一切ありませんが、それがまた想像させて痛い。一見地味な作品ですがかなり重いです。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジョニーは戦場へ行った",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "空元気。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/天然コケッコー_2007-08-13.md",
+      "title": "天然コケッコー",
+      "review_date": "2007-08-13 12:00:26",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "山下敦弘"
+        ],
+        "cast": [
+          "夏帆",
+          "岡田将生",
+          "夏川結衣",
+          "佐藤浩市",
+          "柳英里沙",
+          "藤村聖子"
+        ],
+        "genres": [
+          "青春",
+          "恋愛"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "てんねんこけっこー",
+        "release_year": 2007,
+        "directors": [
+          "山下敦弘"
+        ],
+        "cast": [
+          "夏帆",
+          "岡田将生",
+          "夏川結衣",
+          "佐藤浩市",
+          "柳英里沙",
+          "藤村聖子"
+        ],
+        "genres": [
+          "青春",
+          "恋愛"
+        ],
+        "synopsis": "生徒が六人だけの分校に東京から男子生徒が転入し、同級生になった少女の毎日が変わり始める。",
+        "rating": 3.2,
+        "rating_display": "3.2点",
+        "body": "田舎ののどかさを全面に押し出したスローライフの映画で、起承転結もイマイチユルイのだがその辺が田舎の良さとして現れていてイイ。田舎の悪い部分はとことん隠しているというか、テレビのチャンネルが3つしかないのまで素晴らしいというような感じで描いている、というあたり監督SUGEEと思う。方言でオレとか女の子が使うんですが、それがまた素朴で自然でいいんだ。これをみて田舎暮らししたがる奴がでそうだなあ、だが実際の田舎というのは往々にしてこんなにいい感じではないと思うのだよ。まあそんなことは置いておいて、透明感溢れる純青春モノとしては素敵なラインなのではないか、なんとなく避暑みたいな映画です。だが私のイメージはあらすじでわかるようにエロゲでよくある展開だったりするのは（ｒｙ。頭の中で違うBGM流れてたとか（ｒｙ。ただほのぼのとした映画なので、あんまり緩急がないのに耐えられない人はNG。\n",
+        "title": "天然コケッコー",
+        "short_review": "のどかほんやり。"
+      },
+      "article_sha256_before": "ae44b1f3f3ca642bd5bb824262d58e4f986c5c369949a988d1b223daa022ee02",
+      "article_sha256_after": "570673f9ef56b98e50eccbdb9202fc272e49c510d7b00efa75f190c84ddc6482",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "てんねんこけっこー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-47aafff3d4b7c790-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-07-28",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-47aafff3d4b7c790-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "山下敦弘",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-47aafff3d4b7c790-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "夏帆\n岡田将生\n夏川結衣\n佐藤浩市\n柳英里沙\n藤村聖子",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-47aafff3d4b7c790-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "青春\n恋愛",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-47aafff3d4b7c790-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "生徒が六人だけの分校に東京から男子生徒が転入し、同級生になった少女の毎日が変わり始める。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "田舎ののどかさを全面に押し出したスローライフの映画で、起承転結もイマイチユルイのだがその辺が田舎の良さとして現れていてイイ。田舎の悪い部分はとことん隠しているというか、テレビのチャンネルが3つしかないのまで素晴らしいというような感じで描いている、というあたり監督SUGEEと思う。方言でオレとか女の子が使うんですが、それがまた素朴で自然でいいんだ。これをみて田舎暮らししたがる奴がでそうだなあ、だが実際の田舎というのは往々にしてこんなにいい感じではないと思うのだよ。まあそんなことは置いておいて、透明感溢れる純青春モノとしては素敵なラインなのではないか、なんとなく避暑みたいな映画です。だが私のイメージはあらすじでわかるようにエロゲでよくある展開だったりするのは（ｒｙ。頭の中で違うBGM流れてたとか（ｒｙ。ただほのぼのとした映画なので、あんまり緩急がないのに耐えられない人はNG。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "天然コケッコー",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "のどかほんやり。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/エド・ウッド_2007-08-13.md",
+      "title": "エド・ウッド",
+      "review_date": "2007-08-13 00:00:04",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1995,
+        "directors": [
+          "ティム・バートン"
+        ],
+        "cast": [
+          "ジョニー・デップ",
+          "マーティン・ランドー",
+          "サラ・ジェシカ・パーカー",
+          "パトリシア・アークエット",
+          "ジェフリー・ジョーンズ",
+          "G・D・スプラドリン",
+          "ビンセント・ドノフリオ",
+          "ビル・マーレイ",
+          "リサ・マリー"
+        ],
+        "genres": [
+          "ドラマ",
+          "コメディ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "えどうっど",
+        "release_year": 1995,
+        "directors": [
+          "ティム・バートン"
+        ],
+        "cast": [
+          "ジョニー・デップ",
+          "マーティン・ランドー",
+          "サラ・ジェシカ・パーカー",
+          "パトリシア・アークエット",
+          "ジェフリー・ジョーンズ",
+          "G・D・スプラドリン",
+          "ビンセント・ドノフリオ",
+          "ビル・マーレイ",
+          "リサ・マリー"
+        ],
+        "genres": [
+          "ドラマ",
+          "コメディ"
+        ],
+        "synopsis": "映画監督を志すエドは、憧れの俳優ベラ・ルゴシと出会い、自分の映画を撮る機会を探る。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "エド･ウッドは史上最悪の監督らしい、ということでその監督が行き当たりばったりに映画を作るお話。エド･ウッド役のジョニー・デップ目がキラキラしてて面白いなあとは思うものの、エド･ウッド自体を知らないためにピンとこない作品。しかし史上最悪の監督と言われると興味は湧いてきますね、是非見てみたくはある、なんていうかもうC級臭がぷんぷんしてるんですよ。多分パッションと口先が凄かったんだろうなあ、駄目映画を撮りつづけるっていうのはある意味凄いな、よくスポンサーがつくものだ。そんなエド・ウッドのガッツな映画（？）なんですが、ルゴシがなんともいえずにいい。ルゴシの場面だけどことなく春です。エドにしてもルゴシにしても一寸人とは違う雰囲気を描くのはティム・バートンは上手いなあと思うんだけど、ティム･バートン的な丸ごとファンタジーに誘われる感じではないのはエドが誘う側(しかも失敗)だからだろうか。\n",
+        "title": "エド・ウッド",
+        "short_review": "マニア好みか。"
+      },
+      "article_sha256_before": "d6191aff0e0a27bd9f53d2cc40b0e7c53c61b2a6d609385d7f7c36e764f11aec",
+      "article_sha256_after": "955ff9a601d1c19632059f85b832f4c684cfade3160ed3c704fe12ea890d73b6",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "えどうっど",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-704af29e5c1f67ca-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1995-09-02",
+              "year": "1995",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-704af29e5c1f67ca-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ティム・バートン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-704af29e5c1f67ca-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジョニー・デップ\nマーティン・ランドー\nサラ・ジェシカ・パーカー\nパトリシア・アークエット\nジェフリー・ジョーンズ\nG・D・スプラドリン\nビンセント・ドノフリオ\nビル・マーレイ\nリサ・マリー",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-704af29e5c1f67ca-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドラマ\nコメディ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-704af29e5c1f67ca-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "映画監督を志すエドは、憧れの俳優ベラ・ルゴシと出会い、自分の映画を撮る機会を探る。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "エド･ウッドは史上最悪の監督らしい、ということでその監督が行き当たりばったりに映画を作るお話。エド･ウッド役のジョニー・デップ目がキラキラしてて面白いなあとは思うものの、エド･ウッド自体を知らないためにピンとこない作品。しかし史上最悪の監督と言われると興味は湧いてきますね、是非見てみたくはある、なんていうかもうC級臭がぷんぷんしてるんですよ。多分パッションと口先が凄かったんだろうなあ、駄目映画を撮りつづけるっていうのはある意味凄いな、よくスポンサーがつくものだ。そんなエド・ウッドのガッツな映画（？）なんですが、ルゴシがなんともいえずにいい。ルゴシの場面だけどことなく春です。エドにしてもルゴシにしても一寸人とは違う雰囲気を描くのはティム・バートンは上手いなあと思うんだけど、ティム･バートン的な丸ごとファンタジーに誘われる感じではないのはエドが誘う側(しかも失敗)だからだろうか。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "エド・ウッド",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "マニア好みか。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/アヒルと鴨のコインロッカー_2007-08-12.md",
+      "title": "アヒルと鴨のコインロッカー",
+      "review_date": "2007-08-12 12:00:06",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "中村義洋"
+        ],
+        "cast": [
+          "濱田岳",
+          "瑛太",
+          "関めぐみ",
+          "田村圭生",
+          "関暁夫",
+          "キムラ緑子",
+          "なぎら健壱",
+          "松田龍平",
+          "大塚寧々"
+        ],
+        "genres": [
+          "ミステリー",
+          "青春"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "あひるとかものこいんろっかー",
+        "release_year": 2007,
+        "directors": [
+          "中村義洋"
+        ],
+        "cast": [
+          "濱田岳",
+          "瑛太",
+          "関めぐみ",
+          "田村圭生",
+          "関暁夫",
+          "キムラ緑子",
+          "なぎら健壱",
+          "松田龍平",
+          "大塚寧々"
+        ],
+        "genres": [
+          "ミステリー",
+          "青春"
+        ],
+        "synopsis": "仙台で大学生活を始める青年は、隣人から留学生に辞書を贈るための書店襲撃に誘われる。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "凄く単館系の邦画らしい邦画だと思った。で、瑛太が非常によかった。ネタに関わるのであまり詳しくは書けませんが、不自然さが非常に自然で、の一言につきる。最後もなんだかもの悲しいけどスッキリ（ある意味スッキリじゃないけど）してうまい終わり方だと思う。結構重い話なのに妙にサックリうまく仕上げているのも好感触。とベタ褒めする割に3点なのは、いまいちピンとこなかったから。面白いには面白いんですよねこの話、多少不自然なものの気づかせないし、ただ後半にかけての瑛太インパクト強すぎて微妙にストーリー霞む、というかどうも後半のダブリが間延びしてるように感じて、このへんスッキリ纏まってたらかなりの良作じゃなかろか。ノリ切れなかった一つには原作を読んでないからかなと思わなくもないんだけどね。河崎の過去とかペットショップの話とか多分色々削除されてるんだろうなあと思うわけですよ。\n",
+        "title": "アヒルと鴨のコインロッカー",
+        "short_review": "瑛太イイ！"
+      },
+      "article_sha256_before": "36b16b0b2d29264bedca3a7fdfb517ee448dce3beb8dcbba162232a3c196ba78",
+      "article_sha256_after": "4537433fbbf2b469058235e578523f2dd5b5e3ead6c5d503832b85cd761d29d9",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "あひるとかものこいんろっかー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-e8c5d72147b4391f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-06-23",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-e8c5d72147b4391f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "中村義洋",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-e8c5d72147b4391f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "濱田岳\n瑛太\n関めぐみ\n田村圭生\n関暁夫\nキムラ緑子\nなぎら健壱\n松田龍平\n大塚寧々",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-e8c5d72147b4391f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ミステリー\n青春",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-e8c5d72147b4391f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "仙台で大学生活を始める青年は、隣人から留学生に辞書を贈るための書店襲撃に誘われる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "凄く単館系の邦画らしい邦画だと思った。で、瑛太が非常によかった。ネタに関わるのであまり詳しくは書けませんが、不自然さが非常に自然で、の一言につきる。最後もなんだかもの悲しいけどスッキリ（ある意味スッキリじゃないけど）してうまい終わり方だと思う。結構重い話なのに妙にサックリうまく仕上げているのも好感触。とベタ褒めする割に3点なのは、いまいちピンとこなかったから。面白いには面白いんですよねこの話、多少不自然なものの気づかせないし、ただ後半にかけての瑛太インパクト強すぎて微妙にストーリー霞む、というかどうも後半のダブリが間延びしてるように感じて、このへんスッキリ纏まってたらかなりの良作じゃなかろか。ノリ切れなかった一つには原作を読んでないからかなと思わなくもないんだけどね。河崎の過去とかペットショップの話とか多分色々削除されてるんだろうなあと思うわけですよ。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アヒルと鴨のコインロッカー",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "瑛太イイ！",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/HAZAN_2007-08-12.md",
+      "title": "HAZAN",
+      "review_date": "2007-08-12 00:00:00",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2004,
+        "directors": [
+          "五十嵐匠"
+        ],
+        "cast": [
+          "榎木孝明",
+          "南果歩",
+          "康すおん",
+          "中村嘉葎雄",
+          "柳憂怜",
+          "大平奈津美",
+          "寺島進",
+          "長谷川初範",
+          "大鶴義丹",
+          "飯島大介",
+          "加瀬亮",
+          "益岡徹",
+          "田中美里",
+          "花悠子",
+          "岸本功",
+          "宮本大誠",
+          "篠田薫",
+          "マキタスポーツ",
+          "濱田和幸",
+          "早川純一",
+          "福元崇人",
+          "瀧口穂高",
+          "菊次祐紀",
+          "橋本勇樹",
+          "秋川正佳",
+          "高橋慶輝"
+        ],
+        "genres": [
+          "ドラマ",
+          "伝記"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "はざん",
+        "release_year": 2004,
+        "directors": [
+          "五十嵐匠"
+        ],
+        "cast": [
+          "榎木孝明",
+          "南果歩",
+          "康すおん",
+          "中村嘉葎雄",
+          "柳憂怜",
+          "大平奈津美",
+          "寺島進",
+          "長谷川初範",
+          "大鶴義丹",
+          "飯島大介",
+          "加瀬亮",
+          "益岡徹",
+          "田中美里",
+          "花悠子",
+          "岸本功",
+          "宮本大誠",
+          "篠田薫",
+          "マキタスポーツ",
+          "濱田和幸",
+          "早川純一",
+          "福元崇人",
+          "瀧口穂高",
+          "菊次祐紀",
+          "橋本勇樹",
+          "秋川正佳",
+          "高橋慶輝"
+        ],
+        "genres": [
+          "ドラマ",
+          "伝記"
+        ],
+        "synopsis": "陶芸の道を歩む板谷波山は、作品が認められない暮らしの中、家族に支えられて制作を続ける。",
+        "rating": 2.9,
+        "rating_display": "2.9点",
+        "body": "日本の風景というか霞みがかった深山や田舎道は非常に美しいとは思う、が波山が美しいとは思えないし共感もできない。貧乏な中で天才的な能力で大成する人は確かにいるのだと思うけれど、描かれる波山は美しすぎてちっとも貧乏に見えないし、芸術に対する情熱も特に表現されていない。しかも売れない中でそれで他人を見下すような態度(妥協しない)というのはただの痛い人です。結果的に大成したのだろうけれど、苦労した姿が全く描かれていないので共感できません。それから本人だけじゃなくて妻も痛くて、薪が足らなくなったら人の家にいって騒ぎ立てるとかお米代のつけが払えなくて悪口(正論だと思うが)をいわれたら逆切れするとか、なんだかあんまり近くにいてほしくありません。南果歩怖いです。ぶっちゃけていうと波山は凄いのかもしれないが、飢えさせるくらいなら子供を作らない方がいいんじゃないかという程度には無責任だと思う、そしてこういう感想しか浮かばないのは波山の人間性もさることながら、作品自体の素晴らしさがあまり表現されていないからだと思うが。\n",
+        "title": "HAZAN",
+        "short_review": "共感できず。"
+      },
+      "article_sha256_before": "1513ca41f23ec5bd8e8a963cd5ec1244cb4203002bb4aa834254c12b767fd827",
+      "article_sha256_after": "410fbead618f49ce4fcde785a7f63261adf18ba2d311ee1967d7b6b3f0d22ea7",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "はざん",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-5c40f4df97fefb7e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2004-01-02",
+              "year": "2004",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-5c40f4df97fefb7e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "五十嵐匠",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-5c40f4df97fefb7e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "榎木孝明\n南果歩\n康すおん\n中村嘉葎雄\n柳憂怜\n大平奈津美\n寺島進\n長谷川初範\n大鶴義丹\n飯島大介\n加瀬亮\n益岡徹\n田中美里\n花悠子\n岸本功\n宮本大誠\n篠田薫\nマキタスポーツ\n濱田和幸\n早川純一\n福元崇人\n瀧口穂高\n菊次祐紀\n橋本勇樹\n秋川正佳\n高橋慶輝",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-5c40f4df97fefb7e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドラマ\n伝記",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-5c40f4df97fefb7e-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "陶芸の道を歩む板谷波山は、作品が認められない暮らしの中、家族に支えられて制作を続ける。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "2.9",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "2.9",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "日本の風景というか霞みがかった深山や田舎道は非常に美しいとは思う、が波山が美しいとは思えないし共感もできない。貧乏な中で天才的な能力で大成する人は確かにいるのだと思うけれど、描かれる波山は美しすぎてちっとも貧乏に見えないし、芸術に対する情熱も特に表現されていない。しかも売れない中でそれで他人を見下すような態度(妥協しない)というのはただの痛い人です。結果的に大成したのだろうけれど、苦労した姿が全く描かれていないので共感できません。それから本人だけじゃなくて妻も痛くて、薪が足らなくなったら人の家にいって騒ぎ立てるとかお米代のつけが払えなくて悪口(正論だと思うが)をいわれたら逆切れするとか、なんだかあんまり近くにいてほしくありません。南果歩怖いです。ぶっちゃけていうと波山は凄いのかもしれないが、飢えさせるくらいなら子供を作らない方がいいんじゃないかという程度には無責任だと思う、そしてこういう感想しか浮かばないのは波山の人間性もさることながら、作品自体の素晴らしさがあまり表現されていないからだと思うが。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "HAZAN",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "共感できず。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/モーテル_2007-08-11.md",
+      "title": "モーテル",
+      "review_date": "2007-08-11 12:00:26",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "ニムロッド・アーントル"
+        ],
+        "cast": [
+          "ルーク・ウィルソン",
+          "ケイト・ベッキンセール",
+          "フランク・ホエーリー",
+          "イーサン・エンブリー"
+        ],
+        "genres": [
+          "サスペンス",
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "もーてる",
+        "release_year": 2007,
+        "directors": [
+          "ニムロッド・アーントル"
+        ],
+        "cast": [
+          "ルーク・ウィルソン",
+          "ケイト・ベッキンセール",
+          "フランク・ホエーリー",
+          "イーサン・エンブリー"
+        ],
+        "genres": [
+          "サスペンス",
+          "ホラー"
+        ],
+        "synopsis": "車の故障で古びたモーテルに泊まった夫婦は、部屋のビデオに自分たちの宿の殺人映像を見つける。",
+        "rating": 3.2,
+        "rating_display": "3.2点",
+        "body": "ああこのタイミングで何かあるなというのまで予想のつく、ある意味お約束の連続なスプラッタ系映画ですがなんだかこういう様式美が萌えだったりする。在り来たりで新鮮みはないものの、鏡に映る影なんか妙に不安を煽るアングルを細かく作ってるあたり好感触。ビデオの映像が妙に荒いのもいいんですよね。主人公が罠じゃないかとか色々考えて殺人鬼の裏をかいてなんとか抜けだそうとしているあたりが妙に生々しくて、そういうのをうまく85分に綺麗に纏めてある。ただ本当に在り来たりな話でスプラッタ度も低いし登場人物少ないし話は拡散しないんですが、そういうの承知で見に行く人じゃないとつまんないかもしれない。\n",
+        "title": "モーテル",
+        "short_review": "古典的でよし。"
+      },
+      "article_sha256_before": "2f1cd83a7782dd5bf2fff16d2c89d1f3dc8b363103e0a055c34bf9739bee7a11",
+      "article_sha256_after": "9c6e8d3cf85ca0169d2ab106b67a78e3a5892af3a043146524b3c80b75a54e9e",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "もーてる",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-aa80c43b33ceb76c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-11-17",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-aa80c43b33ceb76c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ニムロッド・アーントル",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-aa80c43b33ceb76c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ルーク・ウィルソン\nケイト・ベッキンセール\nフランク・ホエーリー\nイーサン・エンブリー",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-aa80c43b33ceb76c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "サスペンス\nホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-aa80c43b33ceb76c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "車の故障で古びたモーテルに泊まった夫婦は、部屋のビデオに自分たちの宿の殺人映像を見つける。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ああこのタイミングで何かあるなというのまで予想のつく、ある意味お約束の連続なスプラッタ系映画ですがなんだかこういう様式美が萌えだったりする。在り来たりで新鮮みはないものの、鏡に映る影なんか妙に不安を煽るアングルを細かく作ってるあたり好感触。ビデオの映像が妙に荒いのもいいんですよね。主人公が罠じゃないかとか色々考えて殺人鬼の裏をかいてなんとか抜けだそうとしているあたりが妙に生々しくて、そういうのをうまく85分に綺麗に纏めてある。ただ本当に在り来たりな話でスプラッタ度も低いし登場人物少ないし話は拡散しないんですが、そういうの承知で見に行く人じゃないとつまんないかもしれない。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "モーテル",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "古典的でよし。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/地獄の警備員_2007-08-11.md",
+      "title": "地獄の警備員",
+      "review_date": "2007-08-11 00:00:39",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1992,
+        "directors": [
+          "黒沢清"
+        ],
+        "cast": [
+          "松重豊",
+          "久野真紀子",
+          "大杉漣",
+          "諏訪太郎",
+          "由良宜子",
+          "内藤剛志",
+          "大寶智子",
+          "洞口依子",
+          "岡村洋一",
+          "下元史朗",
+          "田辺博之",
+          "長谷川初範"
+        ],
+        "genres": [
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "じごくのけいびいん",
+        "release_year": 1992,
+        "directors": [
+          "黒沢清"
+        ],
+        "cast": [
+          "松重豊",
+          "久野真紀子",
+          "大杉漣",
+          "諏訪太郎",
+          "由良宜子",
+          "内藤剛志",
+          "大寶智子",
+          "洞口依子",
+          "岡村洋一",
+          "下元史朗",
+          "田辺博之",
+          "長谷川初範"
+        ],
+        "genres": [
+          "ホラー"
+        ],
+        "synopsis": "急成長する商社に絵画担当の女性と元力士の警備員が入社し、社内で恐ろしい出来事が始まる。",
+        "rating": 3.1,
+        "rating_display": "3.1点",
+        "body": "実に不条理系です。殺人鬼の考える事はわからんというような突き放した視点が伺えるが、そんなものなのかもしれない、秋子の割り切りっぷりもすごいけど。逆にこの、理解できるような気はするけど同時に理解できない存在、というのを描くのに非常に成功していて、ギスギスした感じというか不条理な感じはなかなかの物です。ただ描き方は面白いものの話の全体を通してみるとなんだか冗長だし面白みも少ない。勿体無い点としては人事部長とかわりとよさそうなキャラは出てるのに、とりたてて面白い方向に話が発展したりはしないあたりか。確かに殺し方のバリエーションは色々面白かったり、というか模索っぷりがかわいかったりするのだけど。俺を忘れるなとか結局何がしたいんだろうね彼は、まあわかりそうでわからないところがよいのだが。一番よかったのは資料室に閉じ込められた時の秋子の影が大きく一瞬映るあたりかな、そういう一瞬の何気ない描き方がやっぱりうまいとは思う、がまあホラー好きじゃない限りつまらない作品だとは思うよ。\n",
+        "title": "地獄の警備員",
+        "short_review": "不条理系。"
+      },
+      "article_sha256_before": "754a678b3dbc094aeab93602977cd66c757ecb4780ecc4a162d7874ba9fe9419",
+      "article_sha256_after": "2e4feff0f3a86cf2c0675785fdc7e3a751a9630eafbbdc7dd1add9185577302e",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "じごくのけいびいん",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-20d35879d75317aa-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "",
+              "year": "1992",
+              "region": "",
+              "kind": "制作年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-20d35879d75317aa-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "黒沢清",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-20d35879d75317aa-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "松重豊\n久野真紀子\n大杉漣\n諏訪太郎\n由良宜子\n内藤剛志\n大寶智子\n洞口依子\n岡村洋一\n下元史朗\n田辺博之\n長谷川初範",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-20d35879d75317aa-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-20d35879d75317aa-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "急成長する商社に絵画担当の女性と元力士の警備員が入社し、社内で恐ろしい出来事が始まる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "実に不条理系です。殺人鬼の考える事はわからんというような突き放した視点が伺えるが、そんなものなのかもしれない、秋子の割り切りっぷりもすごいけど。逆にこの、理解できるような気はするけど同時に理解できない存在、というのを描くのに非常に成功していて、ギスギスした感じというか不条理な感じはなかなかの物です。ただ描き方は面白いものの話の全体を通してみるとなんだか冗長だし面白みも少ない。勿体無い点としては人事部長とかわりとよさそうなキャラは出てるのに、とりたてて面白い方向に話が発展したりはしないあたりか。確かに殺し方のバリエーションは色々面白かったり、というか模索っぷりがかわいかったりするのだけど。俺を忘れるなとか結局何がしたいんだろうね彼は、まあわかりそうでわからないところがよいのだが。一番よかったのは資料室に閉じ込められた時の秋子の影が大きく一瞬映るあたりかな、そういう一瞬の何気ない描き方がやっぱりうまいとは思う、がまあホラー好きじゃない限りつまらない作品だとは思うよ。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "地獄の警備員",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "不条理系。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/阿波DANCE_2007-08-10.md",
+      "title": "阿波DANCE",
+      "review_date": "2007-08-10 12:00:25",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "長江俊和"
+        ],
+        "cast": [
+          "榮倉奈々",
+          "勝地涼",
+          "北条隆博",
+          "橋本淳",
+          "尾上寛之",
+          "岡田義徳",
+          "星野亜希",
+          "笑福亭松之助",
+          "高樹沙耶",
+          "高橋克実"
+        ],
+        "genres": [
+          "青春",
+          "音楽"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "あわだんす",
+        "release_year": 2007,
+        "directors": [
+          "長江俊和"
+        ],
+        "cast": [
+          "榮倉奈々",
+          "勝地涼",
+          "北条隆博",
+          "橋本淳",
+          "尾上寛之",
+          "岡田義徳",
+          "星野亜希",
+          "笑福亭松之助",
+          "高樹沙耶",
+          "高橋克実"
+        ],
+        "genres": [
+          "青春",
+          "音楽"
+        ],
+        "synopsis": "東京でヒップホップに打ち込む女子高生が徳島へ転校し、阿波踊りを踊るダンス部と出会う。",
+        "rating": 2.9,
+        "rating_display": "2.9点",
+        "body": "眉山でもそうなんですが、阿波踊り踊ってる真ん中を突っ切って行列をとめるのはアリなのか？　とまあ久々の3点割れです。とにかくダサいんですな、阿波踊りは別にダサくはないんですが、出てくる奴ら全員ダサい。っていうか今時キックボードが格好よさの象徴とかありえないし。もう一つ壊滅的なのが榮倉奈々の踊りが下手なんですよ、チャンピオンにはとても見えないし、そもそもなんだか、っていうか映画自体阿波踊りよりHIPHOP寄りなんですよね。その辺もまたなんかダサくて痛々しい。つまり阿波踊りがダサいものとして描かれてる感じで、そもそも阿波踊りな伝統が尊重されてないみたいな。最後の阿波踊りのシーンに象徴されるが登場人物も自己中だし、なんだか劇中の人間関係も結構ひどい方向に投げっぱなしでした、その辺アホになってるのかもしれん・・・。とりあえず踊りがもう少しみれればなんとかなったのではと思わなくもないのだが、如何せん肝心の踊りが絶望的なまでに・・・。\n",
+        "title": "阿波DANCE",
+        "short_review": "場外でやれ。"
+      },
+      "article_sha256_before": "5e4295f3a3a10faf9d3084e5aed862a2b4f173f35c0219f3b3cb5179004f9e85",
+      "article_sha256_after": "d5ad80b974d63f525c21d01cc92044986598fbe5aad493af856f519117aac8f6",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "あわだんす",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-896b5a583c9615ad-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-08-18",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-896b5a583c9615ad-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "長江俊和",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-896b5a583c9615ad-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "榮倉奈々\n勝地涼\n北条隆博\n橋本淳\n尾上寛之\n岡田義徳\n星野亜希\n笑福亭松之助\n高樹沙耶\n高橋克実",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-896b5a583c9615ad-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "青春\n音楽",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-896b5a583c9615ad-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "東京でヒップホップに打ち込む女子高生が徳島へ転校し、阿波踊りを踊るダンス部と出会う。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "2.9",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "2.9",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "眉山でもそうなんですが、阿波踊り踊ってる真ん中を突っ切って行列をとめるのはアリなのか？　とまあ久々の3点割れです。とにかくダサいんですな、阿波踊りは別にダサくはないんですが、出てくる奴ら全員ダサい。っていうか今時キックボードが格好よさの象徴とかありえないし。もう一つ壊滅的なのが榮倉奈々の踊りが下手なんですよ、チャンピオンにはとても見えないし、そもそもなんだか、っていうか映画自体阿波踊りよりHIPHOP寄りなんですよね。その辺もまたなんかダサくて痛々しい。つまり阿波踊りがダサいものとして描かれてる感じで、そもそも阿波踊りな伝統が尊重されてないみたいな。最後の阿波踊りのシーンに象徴されるが登場人物も自己中だし、なんだか劇中の人間関係も結構ひどい方向に投げっぱなしでした、その辺アホになってるのかもしれん・・・。とりあえず踊りがもう少しみれればなんとかなったのではと思わなくもないのだが、如何せん肝心の踊りが絶望的なまでに・・・。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "阿波DANCE",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "場外でやれ。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/歴史は夜作られる_2007-08-10.md",
+      "title": "歴史は夜作られる",
+      "review_date": "2007-08-10 00:00:12",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1937,
+        "directors": [
+          "フランク・ボーゼージ"
+        ],
+        "cast": [
+          "シャルル・ボワイエ",
+          "ジーン・アーサー",
+          "レオ・キャリロ",
+          "コリン・クライブ",
+          "イヴァン・レベデフ",
+          "ジョージ・ミーカー",
+          "ルシアン・プリバル",
+          "ジョージ・レナヴェント",
+          "George Davies",
+          "Adele St. Maur"
+        ],
+        "genres": [
+          "恋愛",
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "れきしはよるつくられる",
+        "release_year": 1937,
+        "directors": [
+          "フランク・ボーゼージ"
+        ],
+        "cast": [
+          "シャルル・ボワイエ",
+          "ジーン・アーサー",
+          "レオ・キャリロ",
+          "コリン・クライブ",
+          "イヴァン・レベデフ",
+          "ジョージ・ミーカー",
+          "ルシアン・プリバル",
+          "ジョージ・レナヴェント",
+          "George Davies",
+          "Adele St. Maur"
+        ],
+        "genres": [
+          "恋愛",
+          "ドラマ"
+        ],
+        "synopsis": "あまりの夫の嫉妬に離婚を決意したアイリーンだったが、夫は浮気の証拠の捏造の為に運転手にアイリーンを襲わせる。たまたま居合わせたポールは強盗のふりをしてアイリーンを助け出すがアイリーンとポールは恋に落ちるのであった。",
+        "rating": 3.5,
+        "rating_display": "3.5点",
+        "body": "タイトルと内容が全然関係ないような気がするのはおいといて、ストレートに面白い映画です。白黒作品で古いことは古いんですがいろんな映画のもとになってそうなシーンもあり、ちょっと最後が唐突な終わり方な気はするものの思わぬ方向に話が展開したりと色々意外オプションが。それにしてもポールもシザーも上品ですね、動きにどことなく品があるしトークもいい。夫ブルースもまた実に嫌な感じでよいし、朝まで音楽を弾いてだんだん寝ちゃう楽団もいいとか萌えポイント満載。萌えポイントといえばシザーがシザーソースの瓶のマネをするところだろうか。恋愛物でも最近はこういう長期戦とかもあんまりないしどことなく古き善きが漂ってます。\n",
+        "title": "歴史は夜作られる",
+        "short_review": "タイトルがよくわかんね。"
+      },
+      "article_sha256_before": "f89fe2a62b665fc275f7e3587dc429e3ae0dcc587e29fec1d940350098ce9937",
+      "article_sha256_after": "6862d5533de7470d6562074d14c5c4ebb0f2460353823d1f0ddad6195a381505",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "れきしはよるつくられる",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-7e2bcfb64b8ade5a-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "",
+              "year": "1937",
+              "region": "",
+              "kind": "制作年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-7e2bcfb64b8ade5a-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "フランク・ボーゼージ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-7e2bcfb64b8ade5a-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "シャルル・ボワイエ\nジーン・アーサー\nレオ・キャリロ\nコリン・クライブ\nイヴァン・レベデフ\nジョージ・ミーカー\nルシアン・プリバル\nジョージ・レナヴェント\nGeorge Davies\nAdele St. Maur",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-7e2bcfb64b8ade5a-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "恋愛\nドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-7e2bcfb64b8ade5a-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "あまりの夫の嫉妬に離婚を決意したアイリーンだったが、夫は浮気の証拠の捏造の為に運転手にアイリーンを襲わせる。たまたま居合わせたポールは強盗のふりをしてアイリーンを助け出すがアイリーンとポールは恋に落ちるのであった。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.5",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.5",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "タイトルと内容が全然関係ないような気がするのはおいといて、ストレートに面白い映画です。白黒作品で古いことは古いんですがいろんな映画のもとになってそうなシーンもあり、ちょっと最後が唐突な終わり方な気はするものの思わぬ方向に話が展開したりと色々意外オプションが。それにしてもポールもシザーも上品ですね、動きにどことなく品があるしトークもいい。夫ブルースもまた実に嫌な感じでよいし、朝まで音楽を弾いてだんだん寝ちゃう楽団もいいとか萌えポイント満載。萌えポイントといえばシザーがシザーソースの瓶のマネをするところだろうか。恋愛物でも最近はこういう長期戦とかもあんまりないしどことなく古き善きが漂ってます。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "歴史は夜作られる",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "タイトルがよくわかんね。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/エディット・ピアフ～愛の賛歌～_2007-08-09.md",
+      "title": "エディット・ピアフ～愛の賛歌～",
+      "review_date": "2007-08-09 12:00:55",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "オリビエ・ダアン"
+        ],
+        "cast": [
+          "マリオン・コティヤール",
+          "シルビー・テステュー",
+          "パスカル・グレゴリー",
+          "エマニュエル・セニエ",
+          "ジャン＝ポール・ルーブ",
+          "ジェラール・ドパルデュー"
+        ],
+        "genres": [
+          "音楽",
+          "伝記",
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "えでぃっとぴあふあいのさんか",
+        "release_year": 2007,
+        "directors": [
+          "オリビエ・ダアン"
+        ],
+        "cast": [
+          "マリオン・コティヤール",
+          "シルビー・テステュー",
+          "パスカル・グレゴリー",
+          "エマニュエル・セニエ",
+          "ジャン＝ポール・ルーブ",
+          "ジェラール・ドパルデュー"
+        ],
+        "genres": [
+          "音楽",
+          "伝記",
+          "ドラマ"
+        ],
+        "synopsis": "貧しい家庭に生まれたピアフは、娼館で育ち、やがて路上で歌いながら日々の暮らしを送る。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "吹き替えなのかよくわからないが、さすがに歌はよかった、ただ萌えたのは幼少時の声だったりするのだけど。さてストーリーはピアフの各時期を細切れにしてばらばらにつなげたような作風です。ちょっとばらばら過ぎて人間関係がよくわからないのが困ったところ、特に男関係。マルセル以外はすまんが誰が誰だかよくわからなかった。そんなわけでいまいち時系列がわかりづらかったりするんだが、確かにストレートに時系列に表現するとピアフ自体が結構嫌な奴なのであんまり共感できなさそうな気も。なるほどドラマチックな人生ではあるんだけど下町育ちを考えてもそれ以上に性格に難ありな気がする。しかしそんなピアフを熱演していたのは確かでなにか鬼気迫るものはあった。とりあえずフランスで大ヒットしたといっても美空ひばり物語みたいな感じではないかと思うのだが、ピアフ好き以外はあまりお勧めしない。\n",
+        "title": "エディット・ピアフ～愛の讃歌～",
+        "short_review": "ピアフ好きなら。"
+      },
+      "article_sha256_before": "25bb14de08da5b567fc1e108ebab906908cfdb33ff6bb1a94f2158610e2b083f",
+      "article_sha256_after": "2ba1f55520c70e6e1d5768e1efb2bb62d2d2be48c4af4bfe5bb6fd2d0fa9d3cd",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "えでぃっとぴあふあいのさんか",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-88b9a0d5aac58b10-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-09-29",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-88b9a0d5aac58b10-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "オリビエ・ダアン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-88b9a0d5aac58b10-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "マリオン・コティヤール\nシルビー・テステュー\nパスカル・グレゴリー\nエマニュエル・セニエ\nジャン＝ポール・ルーブ\nジェラール・ドパルデュー",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-88b9a0d5aac58b10-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "音楽\n伝記\nドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-88b9a0d5aac58b10-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "貧しい家庭に生まれたピアフは、娼館で育ち、やがて路上で歌いながら日々の暮らしを送る。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "吹き替えなのかよくわからないが、さすがに歌はよかった、ただ萌えたのは幼少時の声だったりするのだけど。さてストーリーはピアフの各時期を細切れにしてばらばらにつなげたような作風です。ちょっとばらばら過ぎて人間関係がよくわからないのが困ったところ、特に男関係。マルセル以外はすまんが誰が誰だかよくわからなかった。そんなわけでいまいち時系列がわかりづらかったりするんだが、確かにストレートに時系列に表現するとピアフ自体が結構嫌な奴なのであんまり共感できなさそうな気も。なるほどドラマチックな人生ではあるんだけど下町育ちを考えてもそれ以上に性格に難ありな気がする。しかしそんなピアフを熱演していたのは確かでなにか鬼気迫るものはあった。とりあえずフランスで大ヒットしたといっても美空ひばり物語みたいな感じではないかと思うのだが、ピアフ好き以外はあまりお勧めしない。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "エディット・ピアフ～愛の讃歌～",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ピアフ好きなら。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ミセス・ダウト_2007-08-09.md",
+      "title": "ミセス・ダウト",
+      "review_date": "2007-08-09 00:00:26",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1994,
+        "directors": [
+          "クリス・コロンバス"
+        ],
+        "cast": [
+          "ロビン・ウィリアムズ",
+          "サリー・フィールド",
+          "ピアース・ブロスナン",
+          "ハーベイ・ファイアスタイン",
+          "ポリー・ホリデイ",
+          "リサ・ジャクブ",
+          "マーラ・ウィルソン",
+          "マシュー・ローレンス",
+          "ロバート・プロスキー"
+        ],
+        "genres": [
+          "コメディ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "みせすだうと",
+        "release_year": 1994,
+        "directors": [
+          "クリス・コロンバス"
+        ],
+        "cast": [
+          "ロビン・ウィリアムズ",
+          "サリー・フィールド",
+          "ピアース・ブロスナン",
+          "ハーベイ・ファイアスタイン",
+          "ポリー・ホリデイ",
+          "リサ・ジャクブ",
+          "マーラ・ウィルソン",
+          "マシュー・ローレンス",
+          "ロバート・プロスキー"
+        ],
+        "genres": [
+          "コメディ"
+        ],
+        "synopsis": "離婚で子供たちと離れた父親は、そばにいたい一心で老婦人に変装し、元妻の家政婦に応募する。",
+        "rating": 3.2,
+        "rating_display": "3.2点",
+        "body": "なんというかアレだ、ダニエルが「お互い愛しあってるんだから」と言った時のミランダの冷たい目線がなんとも好き。ミセスダウトに悩みを打ち明ける所もよい、というかダニエルが子供好きなのはわかるが奥さんがかわいそうだなこれは。というあたりロビン・ウィリアムスの芸達者ぶりもさることながら、他の脇役も含めていい味だしてます。全体的に目付きがいいなあ。ストーリー自体は家政婦としてやってきてバレそうなバレなさそうなという話なんですが、意外性はまったくないもののやっぱり笑える。スチューがかわいそうだったり恐竜のシーンでたいして魅力的じゃないのはどうかというのはありますが、結果的に問題は解決するので後味がいい。ただ子供の為といいつつあまり子供に視点がいってないあたりが少し残念といえば残念で、そのせいか家族コメディという感じは薄いかも。\n",
+        "title": "ミセス・ダウト",
+        "short_review": "どこかでみたような気はするものの。"
+      },
+      "article_sha256_before": "5b19338b5cdea30a3993ae7e2cc6777a308b9795e92be1436a263a32d475021f",
+      "article_sha256_after": "2c33d5be0f562e0ab1f3d06395df6d527f79560cda8dba7ca1dda305bc4ba587",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "みせすだうと",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-e9e634c77fbb149c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1994-04-09",
+              "year": "1994",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-e9e634c77fbb149c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "クリス・コロンバス",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-e9e634c77fbb149c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ロビン・ウィリアムズ\nサリー・フィールド\nピアース・ブロスナン\nハーベイ・ファイアスタイン\nポリー・ホリデイ\nリサ・ジャクブ\nマーラ・ウィルソン\nマシュー・ローレンス\nロバート・プロスキー",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-e9e634c77fbb149c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "コメディ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-e9e634c77fbb149c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "離婚で子供たちと離れた父親は、そばにいたい一心で老婦人に変装し、元妻の家政婦に応募する。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんというかアレだ、ダニエルが「お互い愛しあってるんだから」と言った時のミランダの冷たい目線がなんとも好き。ミセスダウトに悩みを打ち明ける所もよい、というかダニエルが子供好きなのはわかるが奥さんがかわいそうだなこれは。というあたりロビン・ウィリアムスの芸達者ぶりもさることながら、他の脇役も含めていい味だしてます。全体的に目付きがいいなあ。ストーリー自体は家政婦としてやってきてバレそうなバレなさそうなという話なんですが、意外性はまったくないもののやっぱり笑える。スチューがかわいそうだったり恐竜のシーンでたいして魅力的じゃないのはどうかというのはありますが、結果的に問題は解決するので後味がいい。ただ子供の為といいつつあまり子供に視点がいってないあたりが少し残念といえば残念で、そのせいか家族コメディという感じは薄いかも。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ミセス・ダウト",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "どこかでみたような気はするものの。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/こわい童謡　裏の章_2007-08-08.md",
+      "title": "こわい童謡　裏の章",
+      "review_date": "2007-08-08 12:00:52",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "福谷修"
+        ],
+        "cast": [
+          "安めぐみ",
+          "松尾敏伸",
+          "石坂ちなみ",
+          "多部未華子",
+          "津田寛治"
+        ],
+        "genres": [
+          "ホラー",
+          "サスペンス"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "こわいどうよううらのしょう",
+        "release_year": 2007,
+        "directors": [
+          "福谷修"
+        ],
+        "cast": [
+          "安めぐみ",
+          "松尾敏伸",
+          "石坂ちなみ",
+          "多部未華子",
+          "津田寛治"
+        ],
+        "genres": [
+          "ホラー",
+          "サスペンス"
+        ],
+        "synopsis": "合唱部員の惨殺から五年が過ぎた廃校へ取材班が入り、同行する音響分析員が歌声の謎を追う。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "表を見なくてもストーリーがわかる親切設計だけど、まあ見るに越した事は無い。表はファンタジックなまでに不可解な怪奇現象として描いていたのだから、裏は半端にホラー入れずに徹底解明したほうがよかったのではないかと思う。というか半端なホラーな部分が非常にチープで足を引っ張ってるんだなあ。白目剥いたりとか萎える。それから方向性としてはいいしまあ納得できなくはないんだけど、ちょっと強引すぎるところとネタが順当過ぎるところが難点か。もう少し色々なルートを考えたりとかこう思ってたけど本当は違ったとかそういうのがあればなあ、物凄く一直線。後あんなところでパソ広げるなよとかなんでそこで本人だけ襲われるんとかツッコミ所が多すぎるところと、謎が一部解決してないあたりもちょっと残念。表を見て無駄に期待を膨らませたのがアレだったかもしれないが期待過度でなければなんとか。\n",
+        "title": "こわい童謡 裏の章",
+        "short_review": "方向性は悪くないと思うんだが。"
+      },
+      "article_sha256_before": "1f6e6fe9084f037e667241b70f94646f7c0a0c3428d573c67eaa5f0241be9746",
+      "article_sha256_after": "9eb8a409accf9584a5d723d781acc9ec80b3fc952bf8a31fcbd75a49d0f1cef3",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "こわいどうよううらのしょう",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-7e3f23df4bc9cdcb-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-07-28",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-7e3f23df4bc9cdcb-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "福谷修",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-7e3f23df4bc9cdcb-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "安めぐみ\n松尾敏伸\n石坂ちなみ\n多部未華子\n津田寛治",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-7e3f23df4bc9cdcb-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー\nサスペンス",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-7e3f23df4bc9cdcb-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "合唱部員の惨殺から五年が過ぎた廃校へ取材班が入り、同行する音響分析員が歌声の謎を追う。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "表を見なくてもストーリーがわかる親切設計だけど、まあ見るに越した事は無い。表はファンタジックなまでに不可解な怪奇現象として描いていたのだから、裏は半端にホラー入れずに徹底解明したほうがよかったのではないかと思う。というか半端なホラーな部分が非常にチープで足を引っ張ってるんだなあ。白目剥いたりとか萎える。それから方向性としてはいいしまあ納得できなくはないんだけど、ちょっと強引すぎるところとネタが順当過ぎるところが難点か。もう少し色々なルートを考えたりとかこう思ってたけど本当は違ったとかそういうのがあればなあ、物凄く一直線。後あんなところでパソ広げるなよとかなんでそこで本人だけ襲われるんとかツッコミ所が多すぎるところと、謎が一部解決してないあたりもちょっと残念。表を見て無駄に期待を膨らませたのがアレだったかもしれないが期待過度でなければなんとか。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "こわい童謡 裏の章",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "方向性は悪くないと思うんだが。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ゴースト・ハウス_2007-08-07.md",
+      "title": "ゴースト・ハウス",
+      "review_date": "2007-08-07 12:00:52",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "オキサイド・パン",
+          "ダニー・パン"
+        ],
+        "cast": [
+          "クリステン・スチュワート",
+          "ディラン・マクダーモット",
+          "ジョン・コーベット",
+          "ペネロープ・アン・ミラー"
+        ],
+        "genres": [
+          "ホラー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ごーすとはうす",
+        "release_year": 2007,
+        "directors": [
+          "オキサイド・パン",
+          "ダニー・パン"
+        ],
+        "cast": [
+          "クリステン・スチュワート",
+          "ディラン・マクダーモット",
+          "ジョン・コーベット",
+          "ペネロープ・アン・ミラー"
+        ],
+        "genres": [
+          "ホラー"
+        ],
+        "synopsis": "田舎の古い家へ越してきた一家の長女は、家の中で怪現象に遭うが、両親に信じてもらえない。",
+        "rating": 3.2,
+        "rating_display": "3.2点",
+        "body": "新しさは全く無い、カラス・田舎・呪われた・家・幽霊とこう並べても全部どこかで見た感じ、なんだけどパンブラの妙に生生しい幽霊とあわせてみると、それなりに新鮮だったりする（寧ろ顔がﾓﾛすぎて笑える。いやぁしかし本当に在り来たりなネタとエンドなんですけどね、いつもどおり怖さを少しだけ先回りする演出というかまあ妙に真に迫る撮り方がすきなんですパンブラ。物質的にも真に迫った幽霊なのがいいのか？　全体的にﾁﾏﾁﾏ怖いシーンをちりばめているのも緊張感を持続させるのに役立っている（全体的に平均するとそんなに怖くはないんだけどね。ただ半年くらい何も無くて突然出てくるとか彼氏が役に立たないとか、突っ込み所は結構ある、娘が孤立してる感じもあんまりしないとか。でもリサイクル死界に比べたら全然なので、気にしない事にします。基本的に予告編とは違って実にオーソドックスなスラッシャー系なんだけど、予想通りに読め読めな展開が好きじゃない人にはお勧めしない、というあたりで賛否分かれると思う。\n",
+        "title": "ゴースト・ハウス",
+        "short_review": "確かに新みはないけれども。"
+      },
+      "article_sha256_before": "66d9d1b20bff9a7302a18a889391385391f78ffa887b20fcf6d837f73d5c07b1",
+      "article_sha256_after": "8a84b4673cc974c4d0f9ac28c8a085edfc3225d60a3472815917981e7f0e750c",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ごーすとはうす",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-7bee4d33cf983870-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-07-21",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-7bee4d33cf983870-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "オキサイド・パン\nダニー・パン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-7bee4d33cf983870-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "クリステン・スチュワート\nディラン・マクダーモット\nジョン・コーベット\nペネロープ・アン・ミラー",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-7bee4d33cf983870-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ホラー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-7bee4d33cf983870-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "田舎の古い家へ越してきた一家の長女は、家の中で怪現象に遭うが、両親に信じてもらえない。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "新しさは全く無い、カラス・田舎・呪われた・家・幽霊とこう並べても全部どこかで見た感じ、なんだけどパンブラの妙に生生しい幽霊とあわせてみると、それなりに新鮮だったりする（寧ろ顔がﾓﾛすぎて笑える。いやぁしかし本当に在り来たりなネタとエンドなんですけどね、いつもどおり怖さを少しだけ先回りする演出というかまあ妙に真に迫る撮り方がすきなんですパンブラ。物質的にも真に迫った幽霊なのがいいのか？　全体的にﾁﾏﾁﾏ怖いシーンをちりばめているのも緊張感を持続させるのに役立っている（全体的に平均するとそんなに怖くはないんだけどね。ただ半年くらい何も無くて突然出てくるとか彼氏が役に立たないとか、突っ込み所は結構ある、娘が孤立してる感じもあんまりしないとか。でもリサイクル死界に比べたら全然なので、気にしない事にします。基本的に予告編とは違って実にオーソドックスなスラッシャー系なんだけど、予想通りに読め読めな展開が好きじゃない人にはお勧めしない、というあたりで賛否分かれると思う。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ゴースト・ハウス",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "確かに新みはないけれども。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/悪魔の手毬唄_2007-08-07.md",
+      "title": "悪魔の手毬唄",
+      "review_date": "2007-08-07 00:00:54",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1977,
+        "directors": [
+          "市川崑"
+        ],
+        "cast": [
+          "石坂浩二",
+          "岸惠子",
+          "北公次",
+          "永島暎子",
+          "渡辺美佐子",
+          "仁科亜季子",
+          "草笛光子",
+          "頭師孝雄",
+          "高橋洋子",
+          "原ひさ子",
+          "川口節子",
+          "辰巳柳太郎",
+          "大羽五郎",
+          "潮哲也",
+          "永野裕紀子",
+          "富田恵子",
+          "若山富三郎",
+          "加藤武",
+          "中村伸郎",
+          "大滝秀治",
+          "三木のり平",
+          "山岡久乃",
+          "林美智子",
+          "白石加代子",
+          "岡本信人",
+          "常田富士男",
+          "小林昭二",
+          "辻萬長"
+        ],
+        "genres": [
+          "ミステリー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "あくまのてまりうた",
+        "release_year": 1977,
+        "directors": [
+          "市川崑"
+        ],
+        "cast": [
+          "石坂浩二",
+          "岸惠子",
+          "北公次",
+          "永島暎子",
+          "渡辺美佐子",
+          "仁科亜季子",
+          "草笛光子",
+          "頭師孝雄",
+          "高橋洋子",
+          "原ひさ子",
+          "川口節子",
+          "辰巳柳太郎",
+          "大羽五郎",
+          "潮哲也",
+          "永野裕紀子",
+          "富田恵子",
+          "若山富三郎",
+          "加藤武",
+          "中村伸郎",
+          "大滝秀治",
+          "三木のり平",
+          "山岡久乃",
+          "林美智子",
+          "白石加代子",
+          "岡本信人",
+          "常田富士男",
+          "小林昭二",
+          "辻萬長"
+        ],
+        "genres": [
+          "ミステリー"
+        ],
+        "synopsis": "二つの家が対立する鬼首村を訪れた金田一耕助は、古い因習が残る村で続く殺人事件に向き合う。",
+        "rating": 3.2,
+        "rating_display": "3.2点",
+        "body": "相変わらず事件の防止にはあまり役に立ってない金田一ですが閉鎖された村のどろどろした感じというのは最近ではあまり見ないものだなあと妙な感慨。山深い緑も日本家屋もじめじめしててよし。またお母さん達が妙に個性溢れてていいですね。登場人物が多目で最初誰が誰だかよくわからなかったが謎解き部分もシンプルでわかりやすくていいです、まあ在り来たりといえば在り来たりなのだけども古い作品だしみたいな。残念だったのが肝心の手毬歌部分が若干聞き取りづらいところだろうか。獄門島でも感じたけどそういうのも含めてやっぱり謎解きはたいして重視されてない雰囲気ですね。でも相変わらず脇役がよかった、金田一はあまりぱっとしなかったけどそういうキャラだし仕方がないのです。何か気が付いたときの劇画調な演出はちょっとｳｹﾀけど。\n",
+        "title": "悪魔の手毬唄",
+        "short_review": "どろどろしてる。"
+      },
+      "article_sha256_before": "de9f777144928c05c4ff6b78c8617663600ce6854dcdc088847f905936e1f24d",
+      "article_sha256_after": "d4d1acfc5ab217e42e764d046c5e886f3090ad0dd96731ccd59a47f86a7e7698",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "あくまのてまりうた",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-fff65fdea4b3349c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1977-04-02",
+              "year": "1977",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-fff65fdea4b3349c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "市川崑",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-fff65fdea4b3349c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "石坂浩二\n岸惠子\n北公次\n永島暎子\n渡辺美佐子\n仁科亜季子\n草笛光子\n頭師孝雄\n高橋洋子\n原ひさ子\n川口節子\n辰巳柳太郎\n大羽五郎\n潮哲也\n永野裕紀子\n富田恵子\n若山富三郎\n加藤武\n中村伸郎\n大滝秀治\n三木のり平\n山岡久乃\n林美智子\n白石加代子\n岡本信人\n常田富士男\n小林昭二\n辻萬長",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-fff65fdea4b3349c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ミステリー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-fff65fdea4b3349c-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "二つの家が対立する鬼首村を訪れた金田一耕助は、古い因習が残る村で続く殺人事件に向き合う。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "相変わらず事件の防止にはあまり役に立ってない金田一ですが閉鎖された村のどろどろした感じというのは最近ではあまり見ないものだなあと妙な感慨。山深い緑も日本家屋もじめじめしててよし。またお母さん達が妙に個性溢れてていいですね。登場人物が多目で最初誰が誰だかよくわからなかったが謎解き部分もシンプルでわかりやすくていいです、まあ在り来たりといえば在り来たりなのだけども古い作品だしみたいな。残念だったのが肝心の手毬歌部分が若干聞き取りづらいところだろうか。獄門島でも感じたけどそういうのも含めてやっぱり謎解きはたいして重視されてない雰囲気ですね。でも相変わらず脇役がよかった、金田一はあまりぱっとしなかったけどそういうキャラだし仕方がないのです。何か気が付いたときの劇画調な演出はちょっとｳｹﾀけど。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "悪魔の手毬唄",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "どろどろしてる。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/大殺陣　雄呂血_2007-08-06.md",
+      "title": "大殺陣　雄呂血",
+      "review_date": "2007-08-06 00:00:49",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1966,
+        "directors": [
+          "田中徳三"
+        ],
+        "cast": [
+          "市川雷蔵",
+          "八千草薫",
+          "藤村志保",
+          "中谷一郎",
+          "五味龍太郎",
+          "内藤武敏",
+          "藤岡琢也",
+          "内田朝雄",
+          "加藤嘉",
+          "戸田皓久",
+          "水原浩一",
+          "伊達三郎",
+          "荒木忍",
+          "吉田義夫",
+          "玉置一恵",
+          "寺島雄作",
+          "木村玄",
+          "平泉征",
+          "三木本賀代",
+          "毛利郁子",
+          "南部彰三",
+          "堀北幸夫",
+          "菊野昌代士",
+          "志賀明",
+          "西岡弘善",
+          "勝村淳",
+          "森内一夫",
+          "黒木英男",
+          "伴勇太郎",
+          "小柳圭子",
+          "小林加奈枝"
+        ],
+        "genres": [
+          "時代劇",
+          "アクション"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "だいさつじんおろち",
+        "release_year": 1966,
+        "directors": [
+          "田中徳三"
+        ],
+        "cast": [
+          "市川雷蔵",
+          "八千草薫",
+          "藤村志保",
+          "中谷一郎",
+          "五味龍太郎",
+          "内藤武敏",
+          "藤岡琢也",
+          "内田朝雄",
+          "加藤嘉",
+          "戸田皓久",
+          "水原浩一",
+          "伊達三郎",
+          "荒木忍",
+          "吉田義夫",
+          "玉置一恵",
+          "寺島雄作",
+          "木村玄",
+          "平泉征",
+          "三木本賀代",
+          "毛利郁子",
+          "南部彰三",
+          "堀北幸夫",
+          "菊野昌代士",
+          "志賀明",
+          "西岡弘善",
+          "勝村淳",
+          "森内一夫",
+          "黒木英男",
+          "伴勇太郎",
+          "小柳圭子",
+          "小林加奈枝"
+        ],
+        "genres": [
+          "時代劇",
+          "アクション"
+        ],
+        "synopsis": "家老の息子が犯した殺人の身代わりに藩を離れた若侍は、約束を頼みに放浪の日々を送る。",
+        "rating": 3.1,
+        "rating_display": "3.1点",
+        "body": "なんだかお家の為とか理想をいいつつ実際は他人を騙して平然としている輩の犠牲となる悲劇、みたいな部分が余すところなく表現されていて萌え。しかし最後の方殺陣長すぎてちょっと退屈、ちょっとね。流石に大殺陣と名前がつくほどなのでそれはもう異例なくらい延々と殺陣である意味見所ではあるんですが、流石にここまで来ると後半いつ終わるんだろうとちょっとﾎﾞｰっとするというか疲れるというか、いやそれにしても体力凄い。よくあんなに次々と出てくるなあと最後の殺陣にインパクト全部持ってかれてるような感じです。前半の物語も心中に投影して助けようとしたりとか拓馬の心情が表情から滲み出るシーンとか色々あるんだけど、やっぱり印象的には殺陣になるか。市川雷蔵かっこいい。\n",
+        "title": "大殺陣 雄呂血",
+        "short_review": "殺陣が長いぞ！"
+      },
+      "article_sha256_before": "eb4b478c6fff8cc8aec9268a638901d1e6366add18307aa4b6c95e2bf59be444",
+      "article_sha256_after": "eadec4451e3d3561b442d8c15306758d83d2737a540724cea151814d14075ee6",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "だいさつじんおろち",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-b0470a916ee2d41b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1966-07-02",
+              "year": "1966",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-b0470a916ee2d41b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "田中徳三",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-b0470a916ee2d41b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "市川雷蔵\n八千草薫\n藤村志保\n中谷一郎\n五味龍太郎\n内藤武敏\n藤岡琢也\n内田朝雄\n加藤嘉\n戸田皓久\n水原浩一\n伊達三郎\n荒木忍\n吉田義夫\n玉置一恵\n寺島雄作\n木村玄\n平泉征\n三木本賀代\n毛利郁子\n南部彰三\n堀北幸夫\n菊野昌代士\n志賀明\n西岡弘善\n勝村淳\n森内一夫\n黒木英男\n伴勇太郎\n小柳圭子\n小林加奈枝",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-b0470a916ee2d41b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "時代劇\nアクション",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-b0470a916ee2d41b-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "家老の息子が犯した殺人の身代わりに藩を離れた若侍は、約束を頼みに放浪の日々を送る。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんだかお家の為とか理想をいいつつ実際は他人を騙して平然としている輩の犠牲となる悲劇、みたいな部分が余すところなく表現されていて萌え。しかし最後の方殺陣長すぎてちょっと退屈、ちょっとね。流石に大殺陣と名前がつくほどなのでそれはもう異例なくらい延々と殺陣である意味見所ではあるんですが、流石にここまで来ると後半いつ終わるんだろうとちょっとﾎﾞｰっとするというか疲れるというか、いやそれにしても体力凄い。よくあんなに次々と出てくるなあと最後の殺陣にインパクト全部持ってかれてるような感じです。前半の物語も心中に投影して助けようとしたりとか拓馬の心情が表情から滲み出るシーンとか色々あるんだけど、やっぱり印象的には殺陣になるか。市川雷蔵かっこいい。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "大殺陣 雄呂血",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "殺陣が長いぞ！",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ハリー・ポッターと不死鳥の騎士団_2007-08-05.md",
+      "title": "ハリー・ポッターと不死鳥の騎士団",
+      "review_date": "2007-08-05 12:00:12",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "デビッド・イェーツ"
+        ],
+        "cast": [
+          "ダニエル・ラドクリフ",
+          "ルパート・グリント",
+          "エマ・ワトソン",
+          "ゲイリー・オールドマン",
+          "マイケル・ガンボン",
+          "マギー・スミス",
+          "アラン・リックマン",
+          "ロビー・コルトレーン",
+          "イメルダ・スタウントン",
+          "レイフ・ファインズ",
+          "ゲイリー・オールドマン",
+          "デビッド・シューリス",
+          "ブレンダン・グリーソン",
+          "イバナ・リンチ",
+          "ケイティ・ラング",
+          "マシュー・ルイス",
+          "ボニー・ライト",
+          "ジェームズ・フェルプス",
+          "オリバー・フェルプス",
+          "エマ・トンプソン",
+          "ワーウィック・デイビス",
+          "デビッド・ブラッドリー",
+          "ナタリア・テナ",
+          "ジョージ・ハリス",
+          "ジュリー・ウォルターズ",
+          "マーク・ウィリアムズ",
+          "ヘレナ・ボナム・カーター",
+          "ジェイソン・アイザックス",
+          "トム・フェルトン",
+          "ジェイミー・ウェイレット",
+          "ジョシュ・ハードマン",
+          "デボン・マーレイ",
+          "アルフィー・イーノック",
+          "シェファーリ・チョウドリー",
+          "アフシャン・アザド",
+          "ウィリアム・メリング",
+          "クリス・ランキン",
+          "ロバート・ハーディ",
+          "キャサリーン・ハンター",
+          "ティモシー・ベイトソン",
+          "リチャード・グリフィス",
+          "フィオナ・ショウ",
+          "ハリー・メリング",
+          "ロバート・パティンソン"
+        ],
+        "genres": [
+          "ファンタジー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "はりーぽったーとふしちょうのきしだん",
+        "release_year": 2007,
+        "directors": [
+          "デビッド・イェーツ"
+        ],
+        "cast": [
+          "ダニエル・ラドクリフ",
+          "ルパート・グリント",
+          "エマ・ワトソン",
+          "ゲイリー・オールドマン",
+          "マイケル・ガンボン",
+          "マギー・スミス",
+          "アラン・リックマン",
+          "ロビー・コルトレーン",
+          "イメルダ・スタウントン",
+          "レイフ・ファインズ",
+          "ゲイリー・オールドマン",
+          "デビッド・シューリス",
+          "ブレンダン・グリーソン",
+          "イバナ・リンチ",
+          "ケイティ・ラング",
+          "マシュー・ルイス",
+          "ボニー・ライト",
+          "ジェームズ・フェルプス",
+          "オリバー・フェルプス",
+          "エマ・トンプソン",
+          "ワーウィック・デイビス",
+          "デビッド・ブラッドリー",
+          "ナタリア・テナ",
+          "ジョージ・ハリス",
+          "ジュリー・ウォルターズ",
+          "マーク・ウィリアムズ",
+          "ヘレナ・ボナム・カーター",
+          "ジェイソン・アイザックス",
+          "トム・フェルトン",
+          "ジェイミー・ウェイレット",
+          "ジョシュ・ハードマン",
+          "デボン・マーレイ",
+          "アルフィー・イーノック",
+          "シェファーリ・チョウドリー",
+          "アフシャン・アザド",
+          "ウィリアム・メリング",
+          "クリス・ランキン",
+          "ロバート・ハーディ",
+          "キャサリーン・ハンター",
+          "ティモシー・ベイトソン",
+          "リチャード・グリフィス",
+          "フィオナ・ショウ",
+          "ハリー・メリング",
+          "ロバート・パティンソン"
+        ],
+        "genres": [
+          "ファンタジー"
+        ],
+        "synopsis": "ヴォルデモート復活を認めない魔法省の介入が強まる中、ハリーは仲間と秘密の魔法訓練を始める。",
+        "rating": 3.8,
+        "rating_display": "3.8点",
+        "body": "不死鳥の騎士団は原作でもなんか「次に続く」感がゆんゆんしてた作品なんですよ、それをここまで盛り上げたのは凄いと思う。盛り上げたといっても次に繋げる部分はちゃんと考えてあるんですよね、ダンブルドアが闘ってるときにBGM押さえてるとかこれは妙にラスト感を作らないためだと思うが、とりあえず原作のシーンの取捨がうまい、魔法を一緒に勉強するところで盛り上げてるところとかいい。魔法も人間界を疾走したりいたずらグッズとかなんだかときめく部分も多いんですよ。それで原作と違ってハリーがそれほど嫌な奴でもないし理由がついてるし、こういう演出は下品でいいですね。ただシリウス関係のイベントは丸々カットされてるし騎士団内の人間関係も全然触れられてないので多少寂しくはある。そもそも繋ぎみたいな話なのにシリーズ中一番点が高いなあ・・・ただ原作読んでなければまた同じような話かと微妙なのも納得できなくもないし、この話は映画は盛り上がってますが実は行間の葛藤がわかってれば次の作品が益々盛り上がるんです。とりあえず原作見てないと意味不明なところが多いと思うので少なくとも映画シリーズは見てからのほうがよいでしょう。それにしてもハリー劣化してきますねえ、なんかロンかっこよくなってきたような。\n",
+        "title": "ハリー・ポッターと不死鳥の騎士団",
+        "short_review": "よくつなげた。"
+      },
+      "article_sha256_before": "6f37b104850f6f656b58270d9fbb1c46fa077a2d28b6c5d08e9b944f4643158f",
+      "article_sha256_after": "ccb49e44fce06503313cdb9bd58999c3d08a3d4acfa2abdb36441e1a8f52e5e8",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "はりーぽったーとふしちょうのきしだん",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-410c8dbf9cd636ba-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-07-20",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-410c8dbf9cd636ba-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "デビッド・イェーツ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-410c8dbf9cd636ba-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ダニエル・ラドクリフ\nルパート・グリント\nエマ・ワトソン\nゲイリー・オールドマン\nマイケル・ガンボン\nマギー・スミス\nアラン・リックマン\nロビー・コルトレーン\nイメルダ・スタウントン\nレイフ・ファインズ\nゲイリー・オールドマン\nデビッド・シューリス\nブレンダン・グリーソン\nイバナ・リンチ\nケイティ・ラング\nマシュー・ルイス\nボニー・ライト\nジェームズ・フェルプス\nオリバー・フェルプス\nエマ・トンプソン\nワーウィック・デイビス\nデビッド・ブラッドリー\nナタリア・テナ\nジョージ・ハリス\nジュリー・ウォルターズ\nマーク・ウィリアムズ\nヘレナ・ボナム・カーター\nジェイソン・アイザックス\nトム・フェルトン\nジェイミー・ウェイレット\nジョシュ・ハードマン\nデボン・マーレイ\nアルフィー・イーノック\nシェファーリ・チョウドリー\nアフシャン・アザド\nウィリアム・メリング\nクリス・ランキン\nロバート・ハーディ\nキャサリーン・ハンター\nティモシー・ベイトソン\nリチャード・グリフィス\nフィオナ・ショウ\nハリー・メリング\nロバート・パティンソン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-410c8dbf9cd636ba-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ファンタジー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-410c8dbf9cd636ba-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ヴォルデモート復活を認めない魔法省の介入が強まる中、ハリーは仲間と秘密の魔法訓練を始める。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.8",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "不死鳥の騎士団は原作でもなんか「次に続く」感がゆんゆんしてた作品なんですよ、それをここまで盛り上げたのは凄いと思う。盛り上げたといっても次に繋げる部分はちゃんと考えてあるんですよね、ダンブルドアが闘ってるときにBGM押さえてるとかこれは妙にラスト感を作らないためだと思うが、とりあえず原作のシーンの取捨がうまい、魔法を一緒に勉強するところで盛り上げてるところとかいい。魔法も人間界を疾走したりいたずらグッズとかなんだかときめく部分も多いんですよ。それで原作と違ってハリーがそれほど嫌な奴でもないし理由がついてるし、こういう演出は下品でいいですね。ただシリウス関係のイベントは丸々カットされてるし騎士団内の人間関係も全然触れられてないので多少寂しくはある。そもそも繋ぎみたいな話なのにシリーズ中一番点が高いなあ・・・ただ原作読んでなければまた同じような話かと微妙なのも納得できなくもないし、この話は映画は盛り上がってますが実は行間の葛藤がわかってれば次の作品が益々盛り上がるんです。とりあえず原作見てないと意味不明なところが多いと思うので少なくとも映画シリーズは見てからのほうがよいでしょう。それにしてもハリー劣化してきますねえ、なんかロンかっこよくなってきたような。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ハリー・ポッターと不死鳥の騎士団",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "よくつなげた。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/獄門島_2007-08-05.md",
+      "title": "獄門島",
+      "review_date": "2007-08-05 00:01:03",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1977,
+        "directors": [
+          "市川崑"
+        ],
+        "cast": [
+          "石坂浩二",
+          "大原麗子",
+          "草笛光子",
+          "太地喜和子",
+          "司葉子",
+          "東野英治郎",
+          "内藤武敏",
+          "武田洋和",
+          "浅野ゆう子",
+          "中村七枝子",
+          "一ノ瀬康子",
+          "佐分利信",
+          "加藤武",
+          "大滝秀治",
+          "上條恒彦",
+          "松村達雄",
+          "稲葉義男",
+          "辻萬長",
+          "小林昭二",
+          "ピーター",
+          "三木のり平",
+          "坂口良子",
+          "池田秀一",
+          "三谷昇"
+        ],
+        "genres": [
+          "ミステリー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ごくもんとう",
+        "release_year": 1977,
+        "directors": [
+          "市川崑"
+        ],
+        "cast": [
+          "石坂浩二",
+          "大原麗子",
+          "草笛光子",
+          "太地喜和子",
+          "司葉子",
+          "東野英治郎",
+          "内藤武敏",
+          "武田洋和",
+          "浅野ゆう子",
+          "中村七枝子",
+          "一ノ瀬康子",
+          "佐分利信",
+          "加藤武",
+          "大滝秀治",
+          "上條恒彦",
+          "松村達雄",
+          "稲葉義男",
+          "辻萬長",
+          "小林昭二",
+          "ピーター",
+          "三木のり平",
+          "坂口良子",
+          "池田秀一",
+          "三谷昇"
+        ],
+        "genres": [
+          "ミステリー"
+        ],
+        "synopsis": "旧家が対立する獄門島へ渡った金田一耕助は、島で次々と起こる殺人事件の謎に向き合う。",
+        "rating": 3.2,
+        "rating_display": "3.2点",
+        "body": "出る死体が妙に感慨深いのです。逆さまになってたり白目剥いてたりしてて、綺麗というか周辺にあってるというか。でも絞殺なのに口から血がでるあたりは笑うところなんだろうか？そんなわけで殺人ですが、登場人物がどの人も非常に味があってよかった、儀兵衛とか脇役が特に。三姉妹のイカレっぷりもよかったけど。結局のところ相変わらず金田一って事件をあんまり解決させてないなあと思ったりもする。つまり謎解き的にはあんまり考えて解決してるという感じではないのですね、行き当たりばったりで。ネタとしてチラっと見たのだけで覚えてられるかという部分もあったりとかまあ細かい謎を解くのは無理なんじゃなかろうか、鐘の移動とか。その辺で小説だと推理しようがあるのかもなあと思うが、映画としては推理ではなくてサスペンスだな。ただ色々と犯人はわかったりはするんだけど。獄門島も本人リメイクの噂があるが犬神のように劣化コピーにならなければいいな。\n",
+        "title": "獄門島",
+        "short_review": "石坂浩二若いなあ。"
+      },
+      "article_sha256_before": "1c562662badaef85587a3d1b9995b1eb1c230c0418d410269dc8d137cc52966c",
+      "article_sha256_after": "3b874bf271554302daf0c8d4ef844afc97a48ccd01b2be8177184e245fbdbb44",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ごくもんとう",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-4a2235e8a6e7e1b7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1977-08-27",
+              "year": "1977",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-4a2235e8a6e7e1b7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "市川崑",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-4a2235e8a6e7e1b7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "石坂浩二\n大原麗子\n草笛光子\n太地喜和子\n司葉子\n東野英治郎\n内藤武敏\n武田洋和\n浅野ゆう子\n中村七枝子\n一ノ瀬康子\n佐分利信\n加藤武\n大滝秀治\n上條恒彦\n松村達雄\n稲葉義男\n辻萬長\n小林昭二\nピーター\n三木のり平\n坂口良子\n池田秀一\n三谷昇",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-4a2235e8a6e7e1b7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ミステリー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-4a2235e8a6e7e1b7-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "旧家が対立する獄門島へ渡った金田一耕助は、島で次々と起こる殺人事件の謎に向き合う。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "出る死体が妙に感慨深いのです。逆さまになってたり白目剥いてたりしてて、綺麗というか周辺にあってるというか。でも絞殺なのに口から血がでるあたりは笑うところなんだろうか？そんなわけで殺人ですが、登場人物がどの人も非常に味があってよかった、儀兵衛とか脇役が特に。三姉妹のイカレっぷりもよかったけど。結局のところ相変わらず金田一って事件をあんまり解決させてないなあと思ったりもする。つまり謎解き的にはあんまり考えて解決してるという感じではないのですね、行き当たりばったりで。ネタとしてチラっと見たのだけで覚えてられるかという部分もあったりとかまあ細かい謎を解くのは無理なんじゃなかろうか、鐘の移動とか。その辺で小説だと推理しようがあるのかもなあと思うが、映画としては推理ではなくてサスペンスだな。ただ色々と犯人はわかったりはするんだけど。獄門島も本人リメイクの噂があるが犬神のように劣化コピーにならなければいいな。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "獄門島",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "石坂浩二若いなあ。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/スケッチ・オブ・フランク・ゲーリー_2007-08-04.md",
+      "title": "スケッチ・オブ・フランク・ゲーリー",
+      "review_date": "2007-08-04 12:05:24",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "シドニー・ポラック"
+        ],
+        "cast": [
+          "フランク・ゲーリー",
+          "シドニー・ポラック",
+          "デニス・ホッパー",
+          "ジュリアン・シュナーベル",
+          "ボブ・ゲルドフ",
+          "フィリップ・ジョンソン"
+        ],
+        "genres": [
+          "ドキュメンタリー"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "すけっちおぶふらんくげーりー",
+        "release_year": 2007,
+        "directors": [
+          "シドニー・ポラック"
+        ],
+        "cast": [
+          "フランク・ゲーリー",
+          "シドニー・ポラック",
+          "デニス・ホッパー",
+          "ジュリアン・シュナーベル",
+          "ボブ・ゲルドフ",
+          "フィリップ・ジョンソン"
+        ],
+        "genres": [
+          "ドキュメンタリー"
+        ],
+        "synopsis": "建築家フランク・ゲーリーの制作現場を、友人の映画監督が訪ね、交流する人々の証言を重ねる。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "一度グッゲンハイム美術館が見てみたいと思っている、というかこの人の建築の内部構造に興味があるんですよ。外側はまるで工芸品のような奇怪なバランスを保った建築で、確かによく建ってるなあと思う部分もあったりするが、その妙に荒いような朴訥なような硬質な質感は素敵だとも思う。ただこういう美術品的建築物って往々にして効率やら使い心地が無視されて、そういった意味で内部が見てみたいのだが内部はあまり焦点を当てられていなくて残念。ストーリーは監督がフランク･ゲーリー及びその周辺の人を取材する形を取っているのだけれど、現在建築されている建築物の話がメインで設計をしている時の状況やそれを生んだ監督の背景まで深く踏み込んでいるわけではない。監督と知人だから甘い気もする。ただチーム作業が多いそうなのでその辺は仕方が無いところなのかもしれないとも思う。結局のところフランク･ゲーリーの建築は公園に置いてある彫刻的には素晴らしいと思うけど、建物として素晴らしいかどうかというのは私にはよくわからない。\n",
+        "title": "スケッチ・オブ・フランク・ゲーリー",
+        "short_review": "建築は素晴らしい。"
+      },
+      "article_sha256_before": "05f10e86fdeb9be6dfaa8ef79d1184cf6a0b3b827112135569a9812491ec6b68",
+      "article_sha256_after": "03ace4df7e207f519b06b1403a76e70794ddf570aab85a120a4a7c829ff39e7d",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "すけっちおぶふらんくげーりー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-e6e0743c92f09000-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-06-02",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-e6e0743c92f09000-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "シドニー・ポラック",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-e6e0743c92f09000-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "フランク・ゲーリー\nシドニー・ポラック\nデニス・ホッパー\nジュリアン・シュナーベル\nボブ・ゲルドフ\nフィリップ・ジョンソン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-e6e0743c92f09000-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドキュメンタリー",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-e6e0743c92f09000-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "建築家フランク・ゲーリーの制作現場を、友人の映画監督が訪ね、交流する人々の証言を重ねる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "一度グッゲンハイム美術館が見てみたいと思っている、というかこの人の建築の内部構造に興味があるんですよ。外側はまるで工芸品のような奇怪なバランスを保った建築で、確かによく建ってるなあと思う部分もあったりするが、その妙に荒いような朴訥なような硬質な質感は素敵だとも思う。ただこういう美術品的建築物って往々にして効率やら使い心地が無視されて、そういった意味で内部が見てみたいのだが内部はあまり焦点を当てられていなくて残念。ストーリーは監督がフランク･ゲーリー及びその周辺の人を取材する形を取っているのだけれど、現在建築されている建築物の話がメインで設計をしている時の状況やそれを生んだ監督の背景まで深く踏み込んでいるわけではない。監督と知人だから甘い気もする。ただチーム作業が多いそうなのでその辺は仕方が無いところなのかもしれないとも思う。結局のところフランク･ゲーリーの建築は公園に置いてある彫刻的には素晴らしいと思うけど、建物として素晴らしいかどうかというのは私にはよくわからない。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "スケッチ・オブ・フランク・ゲーリー",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "建築は素晴らしい。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ルパン三世 ルパンvs複製人間_2007-08-04.md",
+      "title": "ルパン三世 ルパンvs複製人間",
+      "review_date": "2007-08-04 00:10:07",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1978,
+        "directors": [
+          "吉川惣司"
+        ],
+        "cast": [
+          "山田康雄",
+          "増山江威子",
+          "小林清志",
+          "井上真樹夫",
+          "納谷悟朗",
+          "大平透",
+          "富田耕生",
+          "柴田秀勝",
+          "飯塚昭三",
+          "村越伊知郎",
+          "嶋俊介",
+          "宮下勝",
+          "西村晃",
+          "三波春夫",
+          "赤塚不二夫",
+          "梶原一騎"
+        ],
+        "genres": [
+          "アニメ",
+          "アクション"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "るぱんさんせいるぱんばーさすふくせいにんげん",
+        "release_year": 1978,
+        "directors": [
+          "吉川惣司"
+        ],
+        "cast": [
+          "山田康雄",
+          "増山江威子",
+          "小林清志",
+          "井上真樹夫",
+          "納谷悟朗",
+          "大平透",
+          "富田耕生",
+          "柴田秀勝",
+          "飯塚昭三",
+          "村越伊知郎",
+          "嶋俊介",
+          "宮下勝",
+          "西村晃",
+          "三波春夫",
+          "赤塚不二夫",
+          "梶原一騎"
+        ],
+        "genres": [
+          "アニメ",
+          "アクション"
+        ],
+        "synopsis": "不二子に頼まれて賢者の石を盗んだルパンは、不老不死を求める謎の人物マモーと関わることに。",
+        "rating": 3.3,
+        "rating_display": "3.3点",
+        "body": "全編漫画っぽい演出がとても素敵。今のルパンシリーズのような音楽相性やスピード性はあまりないけど、その分緊張感を高める絶妙なコマ割りが素晴らしい。アニメっていうよりは漫画っぽくて、所々手書きの静止コマもきいていたりストップモーションあったり色々動きの表現が面白い。だがどうもマモーが出てきてからストーリー(理屈？)重視になって動きが少なくなったのでちょっと残念です。どっちかっていうとスピード感とかアクションの面白さを前面に出した作品が好きだ。マモーは一部怖かったし不二子ちゃんとか乳見えてるんで微妙に大人ターゲットな作品か。とりあえず五右衛門は相変わらず面白かった。ダリの部屋とか唐突にいろんな絵な世界とかがまざってるのは今も3回に1回くらいある世界遺産シリーズみたいなのに繋がってるんだろうか？\n",
+        "title": "ルパン三世 ルパンvs複製人間",
+        "short_review": "漫画っぽい。"
+      },
+      "article_sha256_before": "00783b4608619f0049cae927febccd5648faf66fe81328a82e79ab6599a23924",
+      "article_sha256_after": "3b75f9daf7b1f8b75409ab605eda69914b9bf4356c17e28db1489580d4be9da1",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "るぱんさんせいるぱんばーさすふくせいにんげん",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-3ab5b41cc63e1be0-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "",
+              "year": "1978",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-3ab5b41cc63e1be0-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "吉川惣司",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-3ab5b41cc63e1be0-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "山田康雄\n増山江威子\n小林清志\n井上真樹夫\n納谷悟朗\n大平透\n富田耕生\n柴田秀勝\n飯塚昭三\n村越伊知郎\n嶋俊介\n宮下勝\n西村晃\n三波春夫\n赤塚不二夫\n梶原一騎",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-3ab5b41cc63e1be0-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アニメ\nアクション",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-3ab5b41cc63e1be0-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "不二子に頼まれて賢者の石を盗んだルパンは、不老不死を求める謎の人物マモーと関わることに。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.3",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.3",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "全編漫画っぽい演出がとても素敵。今のルパンシリーズのような音楽相性やスピード性はあまりないけど、その分緊張感を高める絶妙なコマ割りが素晴らしい。アニメっていうよりは漫画っぽくて、所々手書きの静止コマもきいていたりストップモーションあったり色々動きの表現が面白い。だがどうもマモーが出てきてからストーリー(理屈？)重視になって動きが少なくなったのでちょっと残念です。どっちかっていうとスピード感とかアクションの面白さを前面に出した作品が好きだ。マモーは一部怖かったし不二子ちゃんとか乳見えてるんで微妙に大人ターゲットな作品か。とりあえず五右衛門は相変わらず面白かった。ダリの部屋とか唐突にいろんな絵な世界とかがまざってるのは今も3回に1回くらいある世界遺産シリーズみたいなのに繋がってるんだろうか？\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ルパン三世 ルパンvs複製人間",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "漫画っぽい。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/恋とスフレと娘とわたし_2007-08-03.md",
+      "title": "恋とスフレと娘とわたし",
+      "review_date": "2007-08-03 12:28:25",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "マイケル・レーマン"
+        ],
+        "cast": [
+          "ダイアン・キートン",
+          "マンディ・ムーア",
+          "ガブリエル・マクト",
+          "スティーブン・コリンズ",
+          "トム・エベレット・スコット",
+          "ローレン・グレアム",
+          "パイパー・ペラーボ"
+        ],
+        "genres": [
+          "恋愛",
+          "コメディ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "こいとすふれとむすめとわたし",
+        "release_year": 2007,
+        "directors": [
+          "マイケル・レーマン"
+        ],
+        "cast": [
+          "ダイアン・キートン",
+          "マンディ・ムーア",
+          "ガブリエル・マクト",
+          "スティーブン・コリンズ",
+          "トム・エベレット・スコット",
+          "ローレン・グレアム",
+          "パイパー・ペラーボ"
+        ],
+        "genres": [
+          "恋愛",
+          "コメディ"
+        ],
+        "synopsis": "末娘の恋愛を心配する母親は、娘に内緒で花婿募集の広告を出し、応募者の面接を始める。",
+        "rating": 3.2,
+        "rating_display": "3.2点",
+        "body": "次々と繰り広げられるトークが非常にテンポがよくて素晴らしいし面白いコメディだと思うのだけど如何せん、どうも生理的に受け付けない。家族仲よすぎというか娘の恋人を自分で選ぼうというか、その辺も含めて家族でイチャイチャしすぎでもの凄く気持ちが悪いですぅ。とりあえず好き嫌い関わらず母は非子離れで娘も情緒不安定気味ではあるが、人間関係はテンションが高かった。もう一つの見所はおいしいケーキ達、という事なんだが確かにスフレはうまそうだ、が全体的にゴテゴテしててあまり食欲が・・・わかない。ゴテゴテしているというと全体的な小物もゴテゴテしててそれを母娘で配置を考えたりするシーンもあるんだけど、どうもなんだかごちゃごちゃしててカワイイっていう感じではなかったなあ（カントリー系？　母が凄くセンスがいい、っていう設定だけどうーん私的には微妙。確かに服のセンスはいいとは思うんだけど。うん、面白いには面白いんだけどアメリカ的な下品なセンスのよさに溢れる作品、好みが分かれると思う。\n",
+        "title": "恋とスフレと娘とわたし",
+        "short_review": "面白いけど生理的に受け付けない部分が。"
+      },
+      "article_sha256_before": "43064f971a0499d3bcd16420fd0d7ed442c70e0f9db003e71ba488b3a4eda3b7",
+      "article_sha256_after": "cb3d652605fbca93e694b8270e77dd9273ad2e5cd2fa339aa2b6a2ca10b30ae2",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "こいとすふれとむすめとわたし",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-57412a3c09a56708-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-09-01",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-57412a3c09a56708-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "マイケル・レーマン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-57412a3c09a56708-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ダイアン・キートン\nマンディ・ムーア\nガブリエル・マクト\nスティーブン・コリンズ\nトム・エベレット・スコット\nローレン・グレアム\nパイパー・ペラーボ",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-57412a3c09a56708-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "恋愛\nコメディ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-57412a3c09a56708-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "末娘の恋愛を心配する母親は、娘に内緒で花婿募集の広告を出し、応募者の面接を始める。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "次々と繰り広げられるトークが非常にテンポがよくて素晴らしいし面白いコメディだと思うのだけど如何せん、どうも生理的に受け付けない。家族仲よすぎというか娘の恋人を自分で選ぼうというか、その辺も含めて家族でイチャイチャしすぎでもの凄く気持ちが悪いですぅ。とりあえず好き嫌い関わらず母は非子離れで娘も情緒不安定気味ではあるが、人間関係はテンションが高かった。もう一つの見所はおいしいケーキ達、という事なんだが確かにスフレはうまそうだ、が全体的にゴテゴテしててあまり食欲が・・・わかない。ゴテゴテしているというと全体的な小物もゴテゴテしててそれを母娘で配置を考えたりするシーンもあるんだけど、どうもなんだかごちゃごちゃしててカワイイっていう感じではなかったなあ（カントリー系？　母が凄くセンスがいい、っていう設定だけどうーん私的には微妙。確かに服のセンスはいいとは思うんだけど。うん、面白いには面白いんだけどアメリカ的な下品なセンスのよさに溢れる作品、好みが分かれると思う。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "恋とスフレと娘とわたし",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "面白いけど生理的に受け付けない部分が。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/アカルイミライ_2007-08-03.md",
+      "title": "アカルイミライ",
+      "review_date": "2007-08-03 00:00:29",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2003,
+        "directors": [
+          "黒沢清"
+        ],
+        "cast": [
+          "オダギリジョー",
+          "浅野忠信",
+          "藤竜也",
+          "笹野高史",
+          "白石マル美",
+          "りょう",
+          "小山田サユリ",
+          "はなわ",
+          "加瀬亮",
+          "森下能幸",
+          "佐藤佐吉"
+        ],
+        "genres": [
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "あかるいみらい",
+        "release_year": 2003,
+        "directors": [
+          "黒沢清"
+        ],
+        "cast": [
+          "オダギリジョー",
+          "浅野忠信",
+          "藤竜也",
+          "笹野高史",
+          "白石マル美",
+          "りょう",
+          "小山田サユリ",
+          "はなわ",
+          "加瀬亮",
+          "森下能幸",
+          "佐藤佐吉"
+        ],
+        "genres": [
+          "ドラマ"
+        ],
+        "synopsis": "工場で働く青年の唯一の親友がクラゲを残して姿を消し、青年はその父親と出会うことになる。",
+        "rating": 3.3,
+        "rating_display": "3.3点",
+        "body": "いいとか悪いとかより好きな映画。オダギリジョーが非常に映画に嵌っていて、なんだかよくわからずに投げやりになっている若者像を一般化したような感じでただイラついているだけに見えるのにどこか凄くわかりやすく、説明がいらない感じ。ぶっきらぼうなように見えてもきれいに積み重なった物語が少しづつ進むに連れ、アカルイミライが段々といつのまにか現実に収斂していく。アカルイミライというカタカナの語感とか赤くゆれるクラゲとか所々幻想的な映画です。その幻想的というかユメが現実になっていくテンションがまた自然でいい。最後で最初に戻ってアカルイミライがはじまるあたりがとても素敵なのだけども、どうも好きフィルター(年に2.3本唐突にある)がかかってるので他の人が見ても面白いかはよくわからない所。どうなんだろうね、色々シンボリックだけどあまり派手な映画ではないとは思う。シンボルの綺麗さ加減がすきなんだろうなあ。そういえば浅野忠信は相変わらずよかったし服がかっこよかった。\n",
+        "title": "アカルイミライ",
+        "short_review": "なんつーか好き。"
+      },
+      "article_sha256_before": "56e611457e7609893cfde3178793b246363e8afb6de634945ec5f5213b444cf8",
+      "article_sha256_after": "ae538517ebeea14e29b3efcdf12bcffaa18e47c3074d8eec980692fa35a71a6f",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "あかるいみらい",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-9f21a5c47f628af1-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2003-01-18",
+              "year": "2003",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-9f21a5c47f628af1-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "黒沢清",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-9f21a5c47f628af1-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "オダギリジョー\n浅野忠信\n藤竜也\n笹野高史\n白石マル美\nりょう\n小山田サユリ\nはなわ\n加瀬亮\n森下能幸\n佐藤佐吉",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-9f21a5c47f628af1-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-9f21a5c47f628af1-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "工場で働く青年の唯一の親友がクラゲを残して姿を消し、青年はその父親と出会うことになる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.3",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.3",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "いいとか悪いとかより好きな映画。オダギリジョーが非常に映画に嵌っていて、なんだかよくわからずに投げやりになっている若者像を一般化したような感じでただイラついているだけに見えるのにどこか凄くわかりやすく、説明がいらない感じ。ぶっきらぼうなように見えてもきれいに積み重なった物語が少しづつ進むに連れ、アカルイミライが段々といつのまにか現実に収斂していく。アカルイミライというカタカナの語感とか赤くゆれるクラゲとか所々幻想的な映画です。その幻想的というかユメが現実になっていくテンションがまた自然でいい。最後で最初に戻ってアカルイミライがはじまるあたりがとても素敵なのだけども、どうも好きフィルター(年に2.3本唐突にある)がかかってるので他の人が見ても面白いかはよくわからない所。どうなんだろうね、色々シンボリックだけどあまり派手な映画ではないとは思う。シンボルの綺麗さ加減がすきなんだろうなあ。そういえば浅野忠信は相変わらずよかったし服がかっこよかった。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アカルイミライ",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "なんつーか好き。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/レッスン！_2007-08-02.md",
+      "title": "レッスン！",
+      "review_date": "2007-08-02 16:39:25",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "リズ・フリードランダー"
+        ],
+        "cast": [
+          "アントニオ・バンデラス",
+          "ロブ・ブラウン",
+          "カティア・バーシラス",
+          "アルフレ・ウッダード",
+          "ローレン・コリンズ",
+          "ヤヤ・ダコスタ",
+          "ブランドン・D・アンドリュース",
+          "ダンテ・バスコ",
+          "マーカス・T・ポールク",
+          "ジェナ・ディーワン",
+          "ローラ・ベナンティ"
+        ],
+        "genres": [
+          "青春",
+          "音楽"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "れっすん",
+        "release_year": 2007,
+        "directors": [
+          "リズ・フリードランダー"
+        ],
+        "cast": [
+          "アントニオ・バンデラス",
+          "ロブ・ブラウン",
+          "カティア・バーシラス",
+          "アルフレ・ウッダード",
+          "ローレン・コリンズ",
+          "ヤヤ・ダコスタ",
+          "ブランドン・D・アンドリュース",
+          "ダンテ・バスコ",
+          "マーカス・T・ポールク",
+          "ジェナ・ディーワン",
+          "ローラ・ベナンティ"
+        ],
+        "genres": [
+          "青春",
+          "音楽"
+        ],
+        "synopsis": "社交ダンサーのピエールは、悩みを抱えた高校生たちに、学校で社交ダンスを教え始める。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "バンデラス大きくもないし足も長くないんですよね、そういう役者のダンスシーンとるのって大変だと思う。最近のバンデラスはなんだか野性味が薄れてきて悲しい今日この頃です。ともあれスポコン物もダンス物もすきなのでテンプレなストーリー展開は許せるんですが、こういうのって礼儀が重要な気がするんですよ。バンデラスも最初の方は礼儀礼儀いってたんだけど、最後の方になるとどんどんお座なりに。それを考えると無法地帯なエンディングがどうも納得いかないんですよね。少なくともルールに則ってやるべきなんじゃないかな。ダンスシーンについてはやっぱり生徒達と他の人の力量がパッと見でも違うのでもう少し上達した方が・・・よいかと思います。社交で一番よかったのはバンデラスのダンスだったりはするのだけど。\n",
+        "title": "レッスン！",
+        "short_review": "小柄な役者は大変なのです。"
+      },
+      "article_sha256_before": "55d7ba144348fabf5964c21413ed52ae9a18aeffc2a040703de7c00508576483",
+      "article_sha256_after": "76268eb3dec1abbbe882804cd04d211fcae730a4f621ee38ef011306fce0be24",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "れっすん",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-a3a94c00ccf6934f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-07-14",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-a3a94c00ccf6934f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "リズ・フリードランダー",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-a3a94c00ccf6934f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アントニオ・バンデラス\nロブ・ブラウン\nカティア・バーシラス\nアルフレ・ウッダード\nローレン・コリンズ\nヤヤ・ダコスタ\nブランドン・D・アンドリュース\nダンテ・バスコ\nマーカス・T・ポールク\nジェナ・ディーワン\nローラ・ベナンティ",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-a3a94c00ccf6934f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "青春\n音楽",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-a3a94c00ccf6934f-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "社交ダンサーのピエールは、悩みを抱えた高校生たちに、学校で社交ダンスを教え始める。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "バンデラス大きくもないし足も長くないんですよね、そういう役者のダンスシーンとるのって大変だと思う。最近のバンデラスはなんだか野性味が薄れてきて悲しい今日この頃です。ともあれスポコン物もダンス物もすきなのでテンプレなストーリー展開は許せるんですが、こういうのって礼儀が重要な気がするんですよ。バンデラスも最初の方は礼儀礼儀いってたんだけど、最後の方になるとどんどんお座なりに。それを考えると無法地帯なエンディングがどうも納得いかないんですよね。少なくともルールに則ってやるべきなんじゃないかな。ダンスシーンについてはやっぱり生徒達と他の人の力量がパッと見でも違うのでもう少し上達した方が・・・よいかと思います。社交で一番よかったのはバンデラスのダンスだったりはするのだけど。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "レッスン！",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "小柄な役者は大変なのです。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ワンス・アンド・フォーエバー_2007-08-02.md",
+      "title": "ワンス・アンド・フォーエバー",
+      "review_date": "2007-08-02 11:39:00",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2002,
+        "directors": [
+          "ランダル・ウォレス"
+        ],
+        "cast": [
+          "メル・ギブソン",
+          "マデリーン・ストウ",
+          "サム・エリオット",
+          "グレッグ・キニア",
+          "クリス・クライン",
+          "ジョシュ・ダーハーティ",
+          "バリー・ペッパー",
+          "ケリー・ラッセル",
+          "エドウィン・モロー"
+        ],
+        "genres": [
+          "戦争"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "わんすあんどふぉーえばー",
+        "release_year": 2002,
+        "directors": [
+          "ランダル・ウォレス"
+        ],
+        "cast": [
+          "メル・ギブソン",
+          "マデリーン・ストウ",
+          "サム・エリオット",
+          "グレッグ・キニア",
+          "クリス・クライン",
+          "ジョシュ・ダーハーティ",
+          "バリー・ペッパー",
+          "ケリー・ラッセル",
+          "エドウィン・モロー"
+        ],
+        "genres": [
+          "戦争"
+        ],
+        "synopsis": "ベトナムの戦地へ向かう米軍兵士たちと、本国に残されて彼らの帰りを待つ家族の姿を追う。",
+        "rating": 3.1,
+        "rating_display": "3.1点",
+        "body": "戦場で人が死ぬっていうと最近は銃で撃たれたりとかあっさり死ぬような映画が多いですが、これは違って撃たれたり焼かれたりと死んだり瀕死になったりと物凄い数の人間が死体になっていく映画で凄く痛そうです。火傷跡とかリアルに作ってあるし、これは戦争行きたくないなあと思うわ。逆に映画の中で死体を作る事が重視されていて個々の人間がどうでもよくなってるというか、なんか本当に人が駒でしかない。全体的にそんな感じで細かなエピソードが積み重なっていくんだけれど、最終的にも寄せ集めのイメージはぬぐえない。けれどもそういうテーマなのかなとしたらアリなのかも。そういう殺伐とした中で奥さん連中の交流とかベトコン内部(微妙に好感度高いな)の作戦とかのシーンはわりとよかったのだけれど、それも小さいエピソードに埋もれた感じで勿体無い。今一つな所は所々誰が誰なのかわからなくなる所か。友のために戦うというのがテーマのようだがイマイチそういう描写に薄い。総合的にどこか安易な印象の映画です、虐殺を免れたら虐殺を始めるし。わりと散々に書いてますが反戦映画としては実に戦争行きたくなくなるので良いと思うし、其々の映像の見ごたえはあった、が見終わった後の印象は妙に薄い。\n",
+        "title": "ワンス・アンド・フォーエバー",
+        "short_review": "いろんな方法で人が死んでいく。"
+      },
+      "article_sha256_before": "18bc0fc7f18e7d0b78daf78a118fee41373b3ee8df0fa22c5763a041c6cb39bf",
+      "article_sha256_after": "fcb2d728efd400c0a182dd6c0f43c863c4271a5739c13e43e50b5444b7a5100d",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "わんすあんどふぉーえばー",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-327a5d3448411d3d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2002-06-22",
+              "year": "2002",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-327a5d3448411d3d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ランダル・ウォレス",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-327a5d3448411d3d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "メル・ギブソン\nマデリーン・ストウ\nサム・エリオット\nグレッグ・キニア\nクリス・クライン\nジョシュ・ダーハーティ\nバリー・ペッパー\nケリー・ラッセル\nエドウィン・モロー",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-327a5d3448411d3d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "戦争",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-327a5d3448411d3d-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ベトナムの戦地へ向かう米軍兵士たちと、本国に残されて彼らの帰りを待つ家族の姿を追う。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "戦場で人が死ぬっていうと最近は銃で撃たれたりとかあっさり死ぬような映画が多いですが、これは違って撃たれたり焼かれたりと死んだり瀕死になったりと物凄い数の人間が死体になっていく映画で凄く痛そうです。火傷跡とかリアルに作ってあるし、これは戦争行きたくないなあと思うわ。逆に映画の中で死体を作る事が重視されていて個々の人間がどうでもよくなってるというか、なんか本当に人が駒でしかない。全体的にそんな感じで細かなエピソードが積み重なっていくんだけれど、最終的にも寄せ集めのイメージはぬぐえない。けれどもそういうテーマなのかなとしたらアリなのかも。そういう殺伐とした中で奥さん連中の交流とかベトコン内部(微妙に好感度高いな)の作戦とかのシーンはわりとよかったのだけれど、それも小さいエピソードに埋もれた感じで勿体無い。今一つな所は所々誰が誰なのかわからなくなる所か。友のために戦うというのがテーマのようだがイマイチそういう描写に薄い。総合的にどこか安易な印象の映画です、虐殺を免れたら虐殺を始めるし。わりと散々に書いてますが反戦映画としては実に戦争行きたくなくなるので良いと思うし、其々の映像の見ごたえはあった、が見終わった後の印象は妙に薄い。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ワンス・アンド・フォーエバー",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "いろんな方法で人が死んでいく。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/消えた天使_2007-08-01.md",
+      "title": "消えた天使",
+      "review_date": "2007-08-01 01:20:01",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "アンドリュー・ラウ"
+        ],
+        "cast": [
+          "リチャード・ギア",
+          "クレア・デーンズ",
+          "ケイディー・ストリックランド",
+          "アブリル・ラビーン"
+        ],
+        "genres": [
+          "サスペンス"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "きえたてんし",
+        "release_year": 2007,
+        "directors": [
+          "アンドリュー・ラウ"
+        ],
+        "cast": [
+          "リチャード・ギア",
+          "クレア・デーンズ",
+          "ケイディー・ストリックランド",
+          "アブリル・ラビーン"
+        ],
+        "genres": [
+          "サスペンス"
+        ],
+        "synopsis": "性犯罪者を監察する退職間近の捜査官は、後任を指導する中で少女の誘拐事件を知り、調査に動く。",
+        "rating": 3.1,
+        "rating_display": "3.1点",
+        "body": "サスペンス映画ですがサスペンスにしては若干グロめ、襲われてる人の必死さもいいし犯人のイカレた感じも悪くないし。でも主人公のエロルが地味だよなあ、アリソンの家に行くところとかは面白いんだけど全体的になんとなく平板で、もう一声欲しいところ。逆にいうと見てるポジからはエロルが一番怖いかもしれん、何するかわかんないから。でもそれが少し空回りしてる感。結局監督はエロル視点に立たせたいのかアンチエロル視点に立たせたいのか判然とせず。そしてインファナル見てないんで作風なのかわからないんだけど、予告では衝撃のエンドとあったがどうみても至極順当なエンドじゃないですかこれ。んで演出的には途中でフリークの巣窟みたいなところに迷い込むシーンの扱いが唐突に随分ファンタジーで意味がわからない。最初あんまり他の部分と空気感が違うんでアリソンの見てる夢かとおもった、、、がそれにしては特に説明がないのでやっぱり夢なのかもしれない。そういうあたり微妙になんだかよくわからない所も勿体無い。まあどんでん返し系サス期待していくとコケるだろうけど、情緒不安定なリチャードギア見るには悪くは無い、が途中からブッシュに見えたとかは秘密。\n",
+        "title": "消えた天使",
+        "short_review": "主人公がなんだか・・・"
+      },
+      "article_sha256_before": "5c1550e70b223a19a19a24184ad0a4e57f376c53942e274d5bcf7f07b72898ee",
+      "article_sha256_after": "cde953212ffc93f3441c3fb26e6a112fa470daab085cfa8881f99cdb7a103313",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "きえたてんし",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-b4e4e563e723ffcc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-08-04",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-b4e4e563e723ffcc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アンドリュー・ラウ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-b4e4e563e723ffcc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "リチャード・ギア\nクレア・デーンズ\nケイディー・ストリックランド\nアブリル・ラビーン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-b4e4e563e723ffcc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "サスペンス",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-b4e4e563e723ffcc-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "性犯罪者を監察する退職間近の捜査官は、後任を指導する中で少女の誘拐事件を知り、調査に動く。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "サスペンス映画ですがサスペンスにしては若干グロめ、襲われてる人の必死さもいいし犯人のイカレた感じも悪くないし。でも主人公のエロルが地味だよなあ、アリソンの家に行くところとかは面白いんだけど全体的になんとなく平板で、もう一声欲しいところ。逆にいうと見てるポジからはエロルが一番怖いかもしれん、何するかわかんないから。でもそれが少し空回りしてる感。結局監督はエロル視点に立たせたいのかアンチエロル視点に立たせたいのか判然とせず。そしてインファナル見てないんで作風なのかわからないんだけど、予告では衝撃のエンドとあったがどうみても至極順当なエンドじゃないですかこれ。んで演出的には途中でフリークの巣窟みたいなところに迷い込むシーンの扱いが唐突に随分ファンタジーで意味がわからない。最初あんまり他の部分と空気感が違うんでアリソンの見てる夢かとおもった、、、がそれにしては特に説明がないのでやっぱり夢なのかもしれない。そういうあたり微妙になんだかよくわからない所も勿体無い。まあどんでん返し系サス期待していくとコケるだろうけど、情緒不安定なリチャードギア見るには悪くは無い、が途中からブッシュに見えたとかは秘密。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "消えた天使",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "主人公がなんだか・・・",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/テンタクルズ_2007-08-01.md",
+      "title": "テンタクルズ",
+      "review_date": "2007-08-01 01:17:10",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1977,
+        "directors": [
+          "オリヴァー・ヘルマン"
+        ],
+        "cast": [
+          "ジョン・ヒューストン",
+          "シェリー・ウィンタース",
+          "ボー・ホプキンス",
+          "ヘンリー・フォンダ",
+          "デリア・ボッカルド",
+          "チェザーレ・ダノーバ",
+          "エンゾ・ボッテシーニ",
+          "クロード・エイキンス",
+          "シェリー・ブキャナン"
+        ],
+        "genres": [
+          "パニック"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "てんたくるず",
+        "release_year": 1977,
+        "directors": [
+          "オリヴァー・ヘルマン"
+        ],
+        "cast": [
+          "ジョン・ヒューストン",
+          "シェリー・ウィンタース",
+          "ボー・ホプキンス",
+          "ヘンリー・フォンダ",
+          "デリア・ボッカルド",
+          "チェザーレ・ダノーバ",
+          "エンゾ・ボッテシーニ",
+          "クロード・エイキンス",
+          "シェリー・ブキャナン"
+        ],
+        "genres": [
+          "パニック"
+        ],
+        "synopsis": "深海に潜む巨大なタコが人間たちを襲い始め、海辺の人々は思いがけない脅威に直面する。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "巨大生物が流行った頃の作品ででかいタコが人を襲うというヘッタクレもない奴ですが、最初の方とか結構真面目につくってます。ハープシコードみたいな哀調漂う効果音とともにタコが出てきたりとか謎なテンションを保ち、部分的にタコが絡まったりするシーンは真面目に見れば割りと怖いかもしれない。残りのタコのシーンは何をやってるのかよくわからなかったりする、というかタコを退治するシーンは何がどうなってるのかさっぱりわからなくて、あ、タコ死んでる、みたいな。そのほかにもタコの動きがおかしかったり犬神家だったりするけれどそれはおいといて、鯱とか妙にときめくところもあります。感想が支離滅裂だな。こういうジャンル好きな人じゃないとやっぱりお勧めできない、けど2002年のザ・テンタクルスより映像は素晴らしいのはどうなのか。一番印象に残ってるのがタコが出てくる時の妙に物寂しい音楽なんだけど、やっぱりあわないよ。\n",
+        "title": "テンタクルズ",
+        "short_review": "妙に哀調。"
+      },
+      "article_sha256_before": "5122658076d85addd88ff7ec4d64acf1b8bf13d3357c7d865e8e618ef8950bf4",
+      "article_sha256_after": "5fd307c6e355d79d5e22953a70655a2120cb3ae924dfea725800e82b606f12d8",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "てんたくるず",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-63c6c104cef7a7a9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1977-06-11",
+              "year": "1977",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-63c6c104cef7a7a9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "オリヴァー・ヘルマン",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-63c6c104cef7a7a9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジョン・ヒューストン\nシェリー・ウィンタース\nボー・ホプキンス\nヘンリー・フォンダ\nデリア・ボッカルド\nチェザーレ・ダノーバ\nエンゾ・ボッテシーニ\nクロード・エイキンス\nシェリー・ブキャナン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-63c6c104cef7a7a9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "パニック",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-63c6c104cef7a7a9-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "深海に潜む巨大なタコが人間たちを襲い始め、海辺の人々は思いがけない脅威に直面する。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "巨大生物が流行った頃の作品ででかいタコが人を襲うというヘッタクレもない奴ですが、最初の方とか結構真面目につくってます。ハープシコードみたいな哀調漂う効果音とともにタコが出てきたりとか謎なテンションを保ち、部分的にタコが絡まったりするシーンは真面目に見れば割りと怖いかもしれない。残りのタコのシーンは何をやってるのかよくわからなかったりする、というかタコを退治するシーンは何がどうなってるのかさっぱりわからなくて、あ、タコ死んでる、みたいな。そのほかにもタコの動きがおかしかったり犬神家だったりするけれどそれはおいといて、鯱とか妙にときめくところもあります。感想が支離滅裂だな。こういうジャンル好きな人じゃないとやっぱりお勧めできない、けど2002年のザ・テンタクルスより映像は素晴らしいのはどうなのか。一番印象に残ってるのがタコが出てくる時の妙に物寂しい音楽なんだけど、やっぱりあわないよ。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "テンタクルズ",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "妙に哀調。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ジェイムズ聖地へ行く_2007-07-31.md",
+      "title": "ジェイムズ聖地へ行く",
+      "review_date": "2007-07-31 10:57:55",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "ラアナン・アレキサンドロヴィッチ"
+        ],
+        "cast": [
+          "シアボンガ・シブ",
+          "サリム・ダウ",
+          "アリー・エリアス",
+          "サンドラ・ショーンワルド"
+        ],
+        "genres": [
+          "ドラマ"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "じぇいむずせいちへいく",
+        "release_year": 2007,
+        "directors": [
+          "ラアナン・アレキサンドロヴィッチ"
+        ],
+        "cast": [
+          "シアボンガ・シブ",
+          "サリム・ダウ",
+          "アリー・エリアス",
+          "サンドラ・ショーンワルド"
+        ],
+        "genres": [
+          "ドラマ"
+        ],
+        "synopsis": "聖地エルサレムを目指す青年牧師は、現地に着くと予想もしなかった苦難に次々と見舞われる。",
+        "rating": 3.1,
+        "rating_display": "3.1点",
+        "body": "最初は純朴な青年ジェームスが目の前のお金とそのお金の使い方を教える友人のために、だんだんお金の虜になっていくあたりが、妙に生々しくて恐ろしい。そして周りの友人もジェームスによかれと思ってやっていて（友人にとってはそれがよいことだから）、ジェームスは必ずしも自分のためにお金を必要としているわけでもなく、という辺りもなんだか身につまされる。そういう結構風刺の利いた話なんだけれど、展開的には妙に明るい。それはジェームズに屈託がないせいだろうし、うまく社会に適応したとも言えるのだけど。こんなふうに知らず知らずのうちに善意でシステムに組み込まれていってしまった場合、それがいい悪いっていう判断は自分でするのは難しいだろうなあ。社会に適応することは悪なのかといえばそうともいい切れないわけで、善悪というのは難しいと思った。そういう意味で最後の憑き物の落ちたような終わり方は良い。\n",
+        "title": "ジェイムズ聖地へ行く",
+        "short_review": "資本主義ｵｿﾛｼｽ。"
+      },
+      "article_sha256_before": "e9cd7bf1787ad9af997e979da87ec21ec8df8e9a2a19be99938dbad1c160a9c1",
+      "article_sha256_after": "4920ca48cde3ec9f8e12461340903a25a87b531604af2f9e84989ad1b84dfa65",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "じぇいむずせいちへいく",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-20ba747766b891ce-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-06-23",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-20ba747766b891ce-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ラアナン・アレキサンドロヴィッチ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-20ba747766b891ce-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "シアボンガ・シブ\nサリム・ダウ\nアリー・エリアス\nサンドラ・ショーンワルド",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-20ba747766b891ce-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ドラマ",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-20ba747766b891ce-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "聖地エルサレムを目指す青年牧師は、現地に着くと予想もしなかった苦難に次々と見舞われる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.1",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "最初は純朴な青年ジェームスが目の前のお金とそのお金の使い方を教える友人のために、だんだんお金の虜になっていくあたりが、妙に生々しくて恐ろしい。そして周りの友人もジェームスによかれと思ってやっていて（友人にとってはそれがよいことだから）、ジェームスは必ずしも自分のためにお金を必要としているわけでもなく、という辺りもなんだか身につまされる。そういう結構風刺の利いた話なんだけれど、展開的には妙に明るい。それはジェームズに屈託がないせいだろうし、うまく社会に適応したとも言えるのだけど。こんなふうに知らず知らずのうちに善意でシステムに組み込まれていってしまった場合、それがいい悪いっていう判断は自分でするのは難しいだろうなあ。社会に適応することは悪なのかといえばそうともいい切れないわけで、善悪というのは難しいと思った。そういう意味で最後の憑き物の落ちたような終わり方は良い。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジェイムズ聖地へ行く",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "資本主義ｵｿﾛｼｽ。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ザ・テンタクルズ_2007-07-31.md",
+      "title": "ザ・テンタクルズ",
+      "review_date": "2007-07-31 10:57:29",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2002,
+        "directors": [
+          "グレゴリー・ギエラス"
+        ],
+        "cast": [
+          "ラリー・ケイシー",
+          "マーガレット・キャッシュ",
+          "トラヴァー・マーフィ",
+          "ジョージ・フォスター",
+          "マシュー・ポールソン"
+        ],
+        "genres": [
+          "パニック"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "ざてんたくるず",
+        "release_year": 2002,
+        "directors": [
+          "グレゴリー・ギエラス"
+        ],
+        "cast": [
+          "ラリー・ケイシー",
+          "マーガレット・キャッシュ",
+          "トラヴァー・マーフィ",
+          "ジョージ・フォスター",
+          "マシュー・ポールソン"
+        ],
+        "genres": [
+          "パニック"
+        ],
+        "synopsis": "結婚祝にインドに洞窟探検にいってでかいムカデに襲われる。",
+        "rating": 3.0,
+        "rating_display": "3点",
+        "body": "これを見るような人はキワモノ好きなんだろうなあと思いつつ、ぶっちゃけくだらないです。ダメダメな点としては洞窟なのに所々無駄に明るいとか、襲われてるシーンが暗くて何やってるのかわからないとか、そもそもムカデに恐怖を覚えるようなアングルで撮ってないし(妙に小さく見える、なんかやっつけられそう)とか、そもそも駄目駄目。こういうジャンルはツマラナイ上等で突っ込みながら見るものなので・・・。しかしそれにしてもとってつけたように環境映画的だったりインド人の謎のポジショントークが入ってたりと視点が分散してる為か腹抱えて笑うほどの作品でもなく。もちろん全然怖くも無く。でも製作サイドもホラーとして真面目に作ってなさげ。しかし何故ムカデじゃなくてテンタクルズ、邦題おかしいだろ。一番驚愕したのはこれが2002年製作なあたりですね。総合してこういうのを好んで見る人には微妙に物足りなく普通の映画が好きな人には極めて駄作でしょう。\n",
+        "title": "ザ・テンタクルズ",
+        "short_review": "ダメダメなところがいい。"
+      },
+      "article_sha256_before": "0f46b874f1bef7caa282dd2f9476ff8581670bc1bb4a52986b25cf773ba567d8",
+      "article_sha256_after": "d4ce58e7690f83b70341325e4d3205f23a98728686db6035e429c1cf98358a1b",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ざてんたくるず",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-d0e2aede30011143-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "",
+              "year": "2002",
+              "region": "",
+              "kind": "制作年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-d0e2aede30011143-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "グレゴリー・ギエラス",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-d0e2aede30011143-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ラリー・ケイシー\nマーガレット・キャッシュ\nトラヴァー・マーフィ\nジョージ・フォスター\nマシュー・ポールソン",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-d0e2aede30011143-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "パニック",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-d0e2aede30011143-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "結婚祝にインドに洞窟探検にいってでかいムカデに襲われる。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.0",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "これを見るような人はキワモノ好きなんだろうなあと思いつつ、ぶっちゃけくだらないです。ダメダメな点としては洞窟なのに所々無駄に明るいとか、襲われてるシーンが暗くて何やってるのかわからないとか、そもそもムカデに恐怖を覚えるようなアングルで撮ってないし(妙に小さく見える、なんかやっつけられそう)とか、そもそも駄目駄目。こういうジャンルはツマラナイ上等で突っ込みながら見るものなので・・・。しかしそれにしてもとってつけたように環境映画的だったりインド人の謎のポジショントークが入ってたりと視点が分散してる為か腹抱えて笑うほどの作品でもなく。もちろん全然怖くも無く。でも製作サイドもホラーとして真面目に作ってなさげ。しかし何故ムカデじゃなくてテンタクルズ、邦題おかしいだろ。一番驚愕したのはこれが2002年製作なあたりですね。総合してこういうのを好んで見る人には微妙に物足りなく普通の映画が好きな人には極めて駄作でしょう。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ザ・テンタクルズ",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ダメダメなところがいい。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ミッション：インポッシブル_2007-07-30.md",
+      "title": "ミッション：インポッシブル",
+      "review_date": "2007-07-30 03:50:16",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 1996,
+        "directors": [
+          "ブライアン・デ・パルマ"
+        ],
+        "cast": [
+          "トム・クルーズ",
+          "ジョン・ボイト",
+          "エマニュエル・ベアール",
+          "ヘンリー・ツェーニー",
+          "ジャン・レノ",
+          "ビング・レイムス",
+          "クリスティン・スコット・トーマス",
+          "バネッサ・レッドグレーブ",
+          "インゲボルガ・ダプクナイテ",
+          "ロルフ・サクソン",
+          "エミリオ・エステベス"
+        ],
+        "genres": [
+          "アクション",
+          "サスペンス"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "みっしょんいんぽっしぶる",
+        "release_year": 1996,
+        "directors": [
+          "ブライアン・デ・パルマ"
+        ],
+        "cast": [
+          "トム・クルーズ",
+          "ジョン・ボイト",
+          "エマニュエル・ベアール",
+          "ヘンリー・ツェーニー",
+          "ジャン・レノ",
+          "ビング・レイムス",
+          "クリスティン・スコット・トーマス",
+          "バネッサ・レッドグレーブ",
+          "インゲボルガ・ダプクナイテ",
+          "ロルフ・サクソン",
+          "エミリオ・エステベス"
+        ],
+        "genres": [
+          "アクション",
+          "サスペンス"
+        ],
+        "synopsis": "東欧での作戦が失敗し仲間を失った諜報員イーサンは、自らも裏切りを疑われながら真相を探る。",
+        "rating": 3.2,
+        "rating_display": "3.2点",
+        "body": "アクションお笑い系のスパイモノ(でもスパイじゃないような)で、改めてみるとジャン・レノの表情が秀逸です、顔やべー。クシャミする顔とかネズミの時とヘリの時のギャップとか表情が豊かというか凄い上手い。でもそれ以上にやばいくらい笑える。ジャン･レノしか見てなかった気がするけれど、アクションはありますが突込みどころも多くて基本コツコツ笑える映画でした。その辺がやっぱアメリカっぽい感じなのかも、非知的で。ストーリーはなんとなく最初から怪しいのが割れてるので、ネタ含めて浅い気はします。最後の列車の辺りまでにもう少し自然なフリがあればよかったんじゃとか。ただ見せ場もそれなりに緊迫してるし普通にアクション見る分には割と面白いんじゃないかと思うのだけれど、今回は笑いどころを探しながら見たので観点ちょっと違うかもしれない。アクションも突っ込み所多かったなあ、水の流れオカシイだろとかまあ色々。オープニングはかっこよかった。\n",
+        "title": "ミッション：インポッシブル",
+        "short_review": "ジャン・レノ笑える。"
+      },
+      "article_sha256_before": "a12e421a7876055bc829b1581d364eaf83b98a0a28e569a0b2f96950483d9f46",
+      "article_sha256_after": "111d01675d33ae34a842493580170c3ccd9f7a50797f5083f4f5393e67d49e19",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "みっしょんいんぽっしぶる",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-83b0d5168c250347-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "1996-07-13",
+              "year": "1996",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-83b0d5168c250347-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ブライアン・デ・パルマ",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-83b0d5168c250347-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "トム・クルーズ\nジョン・ボイト\nエマニュエル・ベアール\nヘンリー・ツェーニー\nジャン・レノ\nビング・レイムス\nクリスティン・スコット・トーマス\nバネッサ・レッドグレーブ\nインゲボルガ・ダプクナイテ\nロルフ・サクソン\nエミリオ・エステベス",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-83b0d5168c250347-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アクション\nサスペンス",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-83b0d5168c250347-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "東欧での作戦が失敗し仲間を失った諜報員イーサンは、自らも裏切りを疑われながら真相を探る。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アクションお笑い系のスパイモノ(でもスパイじゃないような)で、改めてみるとジャン・レノの表情が秀逸です、顔やべー。クシャミする顔とかネズミの時とヘリの時のギャップとか表情が豊かというか凄い上手い。でもそれ以上にやばいくらい笑える。ジャン･レノしか見てなかった気がするけれど、アクションはありますが突込みどころも多くて基本コツコツ笑える映画でした。その辺がやっぱアメリカっぽい感じなのかも、非知的で。ストーリーはなんとなく最初から怪しいのが割れてるので、ネタ含めて浅い気はします。最後の列車の辺りまでにもう少し自然なフリがあればよかったんじゃとか。ただ見せ場もそれなりに緊迫してるし普通にアクション見る分には割と面白いんじゃないかと思うのだけれど、今回は笑いどころを探しながら見たので観点ちょっと違うかもしれない。アクションも突っ込み所多かったなあ、水の流れオカシイだろとかまあ色々。オープニングはかっこよかった。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ミッション：インポッシブル",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ジャン・レノ笑える。",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "file": "content/reviews/ベクシル 2077日本鎖国_2007-07-29.md",
+      "title": "ベクシル 2077日本鎖国",
+      "review_date": "2007-07-29 03:41:13",
+      "identity_decision": "same",
+      "human_confirmed": true,
+      "metadata_before": {
+        "release_year": null,
+        "directors": [],
+        "cast": [],
+        "genres": []
+      },
+      "metadata_after": {
+        "release_year": 2007,
+        "directors": [
+          "曽利文彦"
+        ],
+        "cast": [
+          "黒木メイサ",
+          "谷原章介",
+          "松雪泰子",
+          "大塚明夫",
+          "朴ろ美",
+          "櫻井孝宏",
+          "森川智之",
+          "柿原徹也"
+        ],
+        "genres": [
+          "アニメ",
+          "SF"
+        ]
+      },
+      "confirmed_updates": {
+        "reading": "べくしる2077にほんさこく",
+        "release_year": 2007,
+        "directors": [
+          "曽利文彦"
+        ],
+        "cast": [
+          "黒木メイサ",
+          "谷原章介",
+          "松雪泰子",
+          "大塚明夫",
+          "朴ろ美",
+          "櫻井孝宏",
+          "森川智之",
+          "柿原徹也"
+        ],
+        "genres": [
+          "アニメ",
+          "SF"
+        ],
+        "synopsis": "高度な技術で鎖国した日本へ、米軍特殊部隊の女性隊員が潜入し、隔絶された国の実情に迫る。",
+        "rating": 3.2,
+        "rating_display": "3.2点",
+        "body": "物理計算頑張ってるなあというテイストのCGで、粒子的な動きや炎の計算なんかを頑張っちゃってる映画、でそれはそれなりに見所になるレベルになってる。ただロングカットのモーションが妙に木偶っぽいのが玉に瑕。2秒くらいのカットは非常に生々しくつくってるんだけど。まあそういうチグハグなところもある意味CG映画の面白さと思わないこともないんですが、そんなわけでベクシルという女の子っぽくない名前の女の子が日本に潜入するんです。その潜入した先の日本像とエンディングが妙に日本的な感じで萌えた。ただストーリー的には予定調和重視というかご都合主義的な印象がついてまわる。ここでこいつ死んだ方が格好いいだろうなあと思ったら死ぬとか。背景設定は面白いのにどうしてそんな在り来たりな方向に展開してしまうんだろう。まあぶっちゃけていうと一番の難点は登場人物の表情がテンプレすぎて感情移入しづらいしイマイチ盛り上がれないところですか。なのでストーリーはあんまり重視しない人向けかも。\n",
+        "title": "ベクシル 2077日本鎖国",
+        "short_review": "CGよかた。"
+      },
+      "article_sha256_before": "d076e4c8413459d90a6e4b8268d976a84c148c796e0c034c6db7c13346749b2f",
+      "article_sha256_after": "ce2aedbc8c45f9ce13de12b7b1dd2db336a9a0e39a67962e5ff7298ef5180a3d",
+      "body_bytes_unchanged": false,
+      "all_unapproved_bytes_unchanged": true,
+      "evidence": {
+        "reading": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "べくしる2077にほんさこく",
+            "note": ""
+          }
+        },
+        "release_year": {
+          "source_refs": [
+            "next30-720344d5e23556be-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": {
+              "date": "2007-08-18",
+              "year": "2007",
+              "region": "日本",
+              "kind": "公開年",
+              "video_through": false
+            },
+            "note": ""
+          }
+        },
+        "directors": {
+          "source_refs": [
+            "next30-720344d5e23556be-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "曽利文彦",
+            "note": ""
+          }
+        },
+        "cast": {
+          "source_refs": [
+            "next30-720344d5e23556be-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "黒木メイサ\n谷原章介\n松雪泰子\n大塚明夫\n朴ろ美\n櫻井孝宏\n森川智之\n柿原徹也",
+            "note": ""
+          }
+        },
+        "genres": {
+          "source_refs": [
+            "next30-720344d5e23556be-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "アニメ\nSF",
+            "note": ""
+          }
+        },
+        "synopsis": {
+          "source_refs": [
+            "next30-720344d5e23556be-source-1"
+          ],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "高度な技術で鎖国した日本へ、米軍特殊部隊の女性隊員が潜入し、隔絶された国の実情に迫る。",
+            "note": ""
+          }
+        },
+        "rating": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "rating_display": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "3.2",
+            "note": ""
+          }
+        },
+        "body": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "物理計算頑張ってるなあというテイストのCGで、粒子的な動きや炎の計算なんかを頑張っちゃってる映画、でそれはそれなりに見所になるレベルになってる。ただロングカットのモーションが妙に木偶っぽいのが玉に瑕。2秒くらいのカットは非常に生々しくつくってるんだけど。まあそういうチグハグなところもある意味CG映画の面白さと思わないこともないんですが、そんなわけでベクシルという女の子っぽくない名前の女の子が日本に潜入するんです。その潜入した先の日本像とエンディングが妙に日本的な感じで萌えた。ただストーリー的には予定調和重視というかご都合主義的な印象がついてまわる。ここでこいつ死んだ方が格好いいだろうなあと思ったら死ぬとか。背景設定は面白いのにどうしてそんな在り来たりな方向に展開してしまうんだろう。まあぶっちゃけていうと一番の難点は登場人物の表情がテンプレすぎて感情移入しづらいしイマイチ盛り上がれないところですか。なのでストーリーはあんまり重視しない人向けかも。\n",
+            "note": ""
+          }
+        },
+        "title": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "ベクシル 2077日本鎖国",
+            "note": ""
+          }
+        },
+        "short_review": {
+          "source_refs": [],
+          "user_decision": {
+            "decision": "confirmed",
+            "value": "CGよかた。",
+            "note": ""
+          }
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "ref_id": "next30-04687a5802f147bc-source-1",
+      "title": "映画.com／かにゴールキーパー",
+      "url": "https://eiga.com/movie/56522/",
+      "candidate_body": "監督：河崎実。出演：春山幹介／紗綾／田代さやか／小泉彩／清水昭博／清水ミチコ／及川奈央／黒田アーサー／小沢仁志／竹中直人／藤岡弘。日本公開：2006-05-27。導入確認：浜辺で少年に助けられた巨大なカニは、売り飛ばされると知って家を離れ、都会へ向かう。"
+    },
+    {
+      "ref_id": "next30-04687a5802f147bc-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-04687a5802f147bc-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-04687a5802f147bc-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-04687a5802f147bc-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0ffd759715624f68-source-1",
+      "title": "映画.com／ジョニーは戦場へ行った",
+      "url": "https://eiga.com/movie/45611/",
+      "candidate_body": "監督：ダルトン・トランボ。出演：ティモシー・ボトムズ／キャシー・フィールズ／マーシャ・ハント／ジェイソン・ロバーズ／ドナルド・サザーランド／ダイアン・バーシ。日本公開：1973-04-07。導入確認：第一次世界大戦の戦場で重傷を負った青年は、病床で意識を取り戻し、失った身体と向き合う。"
+    },
+    {
+      "ref_id": "next30-0ffd759715624f68-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0ffd759715624f68-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0ffd759715624f68-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-0ffd759715624f68-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-47aafff3d4b7c790-source-1",
+      "title": "映画.com／天然コケッコー",
+      "url": "https://eiga.com/movie/34085/",
+      "candidate_body": "監督：山下敦弘。出演：夏帆／岡田将生／夏川結衣／佐藤浩市／柳英里沙／藤村聖子。日本公開：2007-07-28。導入確認：生徒が六人だけの分校に東京から男子生徒が転入し、同級生になった少女の毎日が変わり始める。"
+    },
+    {
+      "ref_id": "next30-47aafff3d4b7c790-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-47aafff3d4b7c790-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-47aafff3d4b7c790-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-47aafff3d4b7c790-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-704af29e5c1f67ca-source-1",
+      "title": "映画.com／エド・ウッド",
+      "url": "https://eiga.com/movie/5850/",
+      "candidate_body": "監督：ティム・バートン。出演：ジョニー・デップ／マーティン・ランドー／サラ・ジェシカ・パーカー／パトリシア・アークエット／ジェフリー・ジョーンズ／G・D・スプラドリン／ビンセント・ドノフリオ／ビル・マーレイ／リサ・マリー。日本公開：1995-09-02。導入確認：映画監督を志すエドは、憧れの俳優ベラ・ルゴシと出会い、自分の映画を撮る機会を探る。"
+    },
+    {
+      "ref_id": "next30-704af29e5c1f67ca-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-704af29e5c1f67ca-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-704af29e5c1f67ca-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-704af29e5c1f67ca-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e8c5d72147b4391f-source-1",
+      "title": "映画.com／アヒルと鴨のコインロッカー",
+      "url": "https://eiga.com/movie/1960/",
+      "candidate_body": "監督：中村義洋。出演：濱田岳／瑛太／関めぐみ／田村圭生／関暁夫／キムラ緑子／なぎら健壱／松田龍平／大塚寧々。日本公開：2007-06-23。導入確認：仙台で大学生活を始める青年は、隣人から留学生に辞書を贈るための書店襲撃に誘われる。"
+    },
+    {
+      "ref_id": "next30-e8c5d72147b4391f-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e8c5d72147b4391f-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e8c5d72147b4391f-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e8c5d72147b4391f-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5c40f4df97fefb7e-source-1",
+      "title": "映画.com／HAZAN",
+      "url": "https://eiga.com/movie/41094/",
+      "candidate_body": "監督：五十嵐匠。出演：榎木孝明／南果歩／康すおん／中村嘉葎雄／柳憂怜／大平奈津美／寺島進／長谷川初範／大鶴義丹／飯島大介／加瀬亮／益岡徹／田中美里／花悠子／岸本功／宮本大誠／篠田薫／マキタスポーツ／濱田和幸／早川純一／福元崇人／瀧口穂高／菊次祐紀／橋本勇樹／秋川正佳／高橋慶輝。年：2004-01-02（公開年）。導入確認：陶芸の道を歩む板谷波山は、作品が認められない暮らしの中、家族に支えられて制作を続ける。"
+    },
+    {
+      "ref_id": "next30-5c40f4df97fefb7e-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5c40f4df97fefb7e-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5c40f4df97fefb7e-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-5c40f4df97fefb7e-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-aa80c43b33ceb76c-source-1",
+      "title": "映画.com／モーテル",
+      "url": "https://eiga.com/movie/53063/",
+      "candidate_body": "監督：ニムロッド・アーントル。出演：ルーク・ウィルソン／ケイト・ベッキンセール／フランク・ホエーリー／イーサン・エンブリー。年：2007-11-17（公開年）。日本公開日はレビュー日時より後だが、同年の作品。試写・海外鑑賞等の経緯は未確認。公開日は資料値として提示。導入確認：車の故障で古びたモーテルに泊まった夫婦は、部屋のビデオに自分たちの宿の殺人映像を見つける。"
+    },
+    {
+      "ref_id": "next30-aa80c43b33ceb76c-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-aa80c43b33ceb76c-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-aa80c43b33ceb76c-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-aa80c43b33ceb76c-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-20d35879d75317aa-source-1",
+      "title": "映画.com／地獄の警備員",
+      "url": "https://eiga.com/movie/36848/",
+      "candidate_body": "監督：黒沢清。出演：松重豊／久野真紀子／大杉漣／諏訪太郎／由良宜子／内藤剛志／大寶智子／洞口依子／岡村洋一／下元史朗／田辺博之／長谷川初範。年：1992（制作年）。掲載日2021年はリマスター再公開。1992年製作を確認。初公開日の再確認は未了。導入確認：急成長する商社に絵画担当の女性と元力士の警備員が入社し、社内で恐ろしい出来事が始まる。"
+    },
+    {
+      "ref_id": "next30-20d35879d75317aa-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-20d35879d75317aa-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-20d35879d75317aa-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-20d35879d75317aa-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-896b5a583c9615ad-source-1",
+      "title": "映画.com／阿波DANCE",
+      "url": "https://eiga.com/movie/34128/",
+      "candidate_body": "監督：長江俊和。出演：榮倉奈々／勝地涼／北条隆博／橋本淳／尾上寛之／岡田義徳／星野亜希／笑福亭松之助／高樹沙耶／高橋克実。年：2007-08-18（公開年）。日本公開日はレビュー日時より後だが、同年の作品。試写・海外鑑賞等の経緯は未確認。公開日は資料値として提示。導入確認：東京でヒップホップに打ち込む女子高生が徳島へ転校し、阿波踊りを踊るダンス部と出会う。"
+    },
+    {
+      "ref_id": "next30-896b5a583c9615ad-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-896b5a583c9615ad-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-896b5a583c9615ad-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-896b5a583c9615ad-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7e2bcfb64b8ade5a-source-1",
+      "title": "映画.com／歴史は夜作られる",
+      "url": "https://eiga.com/movie/50818/",
+      "candidate_body": "監督：フランク・ボーゼージ。出演：シャルル・ボワイエ／ジーン・アーサー／レオ・キャリロ／コリン・クライブ／イヴァン・レベデフ／ジョージ・ミーカー／ルシアン・プリバル／ジョージ・レナヴェント／George Davies／Adele St. Maur。年：1937（制作年）。1937年製作。日本公開年は未確認。導入確認：参照した作品紹介では導入事実未確認。"
+    },
+    {
+      "ref_id": "next30-7e2bcfb64b8ade5a-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7e2bcfb64b8ade5a-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7e2bcfb64b8ade5a-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7e2bcfb64b8ade5a-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-88b9a0d5aac58b10-source-1",
+      "title": "映画.com／エディット・ピアフ　愛の讃歌",
+      "url": "https://eiga.com/movie/34171/",
+      "candidate_body": "監督：オリビエ・ダアン。出演：マリオン・コティヤール／シルビー・テステュー／パスカル・グレゴリー／エマニュエル・セニエ／ジャン＝ポール・ルーブ／ジェラール・ドパルデュー。年：2007-09-29（公開年）。日本公開日はレビュー日時より後だが、同年の作品。試写・海外鑑賞等の経緯は未確認。公開日は資料値として提示。導入確認：貧しい家庭に生まれたピアフは、娼館で育ち、やがて路上で歌いながら日々の暮らしを送る。"
+    },
+    {
+      "ref_id": "next30-88b9a0d5aac58b10-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-88b9a0d5aac58b10-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-88b9a0d5aac58b10-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-88b9a0d5aac58b10-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e9e634c77fbb149c-source-1",
+      "title": "映画.com／ミセス・ダウト",
+      "url": "https://eiga.com/movie/49875/",
+      "candidate_body": "監督：クリス・コロンバス。出演：ロビン・ウィリアムズ／サリー・フィールド／ピアース・ブロスナン／ハーベイ・ファイアスタイン／ポリー・ホリデイ／リサ・ジャクブ／マーラ・ウィルソン／マシュー・ローレンス／ロバート・プロスキー。年：1994-04-09（公開年）。導入確認：離婚で子供たちと離れた父親は、そばにいたい一心で老婦人に変装し、元妻の家政婦に応募する。"
+    },
+    {
+      "ref_id": "next30-e9e634c77fbb149c-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e9e634c77fbb149c-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e9e634c77fbb149c-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e9e634c77fbb149c-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7e3f23df4bc9cdcb-source-1",
+      "title": "映画.com／こわい童謡　裏の章",
+      "url": "https://eiga.com/movie/34091/",
+      "candidate_body": "監督：福谷修。出演：安めぐみ／松尾敏伸／石坂ちなみ／多部未華子／津田寛治。年：2007-07-28（公開年）。導入確認：合唱部員の惨殺から五年が過ぎた廃校へ取材班が入り、同行する音響分析員が歌声の謎を追う。"
+    },
+    {
+      "ref_id": "next30-7e3f23df4bc9cdcb-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7e3f23df4bc9cdcb-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7e3f23df4bc9cdcb-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7e3f23df4bc9cdcb-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7bee4d33cf983870-source-1",
+      "title": "映画.com／ゴースト・ハウス",
+      "url": "https://eiga.com/movie/34071/",
+      "candidate_body": "監督：オキサイド・パン／ダニー・パン。出演：クリステン・スチュワート／ディラン・マクダーモット／ジョン・コーベット／ペネロープ・アン・ミラー。年：2007-07-21（公開年）。導入確認：田舎の古い家へ越してきた一家の長女は、家の中で怪現象に遭うが、両親に信じてもらえない。"
+    },
+    {
+      "ref_id": "next30-7bee4d33cf983870-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7bee4d33cf983870-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7bee4d33cf983870-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-7bee4d33cf983870-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-fff65fdea4b3349c-source-1",
+      "title": "映画.com／悪魔の手毬唄（1977）",
+      "url": "https://eiga.com/movie/36042/",
+      "candidate_body": "監督：市川崑。出演：石坂浩二／岸惠子／北公次／永島暎子／渡辺美佐子／仁科亜季子／草笛光子／頭師孝雄／高橋洋子／原ひさ子／川口節子／辰巳柳太郎／大羽五郎／潮哲也／永野裕紀子／富田恵子／若山富三郎／加藤武／中村伸郎／大滝秀治／三木のり平／山岡久乃／林美智子／白石加代子／岡本信人／常田富士男／小林昭二／辻萬長。年：1977-04-02（公開年）。導入確認：二つの家が対立する鬼首村を訪れた金田一耕助は、古い因習が残る村で続く殺人事件に向き合う。"
+    },
+    {
+      "ref_id": "next30-fff65fdea4b3349c-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-fff65fdea4b3349c-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-fff65fdea4b3349c-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-fff65fdea4b3349c-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-b0470a916ee2d41b-source-1",
+      "title": "映画.com／大殺陣 雄呂血",
+      "url": "https://eiga.com/movie/37611/",
+      "candidate_body": "監督：田中徳三。出演：市川雷蔵／八千草薫／藤村志保／中谷一郎／五味龍太郎／内藤武敏／藤岡琢也／内田朝雄／加藤嘉／戸田皓久／水原浩一／伊達三郎／荒木忍／吉田義夫／玉置一恵／寺島雄作／木村玄／平泉征／三木本賀代／毛利郁子／南部彰三／堀北幸夫／菊野昌代士／志賀明／西岡弘善／勝村淳／森内一夫／黒木英男／伴勇太郎／小柳圭子／小林加奈枝。年：1966-07-02（公開年）。導入確認：家老の息子が犯した殺人の身代わりに藩を離れた若侍は、約束を頼みに放浪の日々を送る。"
+    },
+    {
+      "ref_id": "next30-b0470a916ee2d41b-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-b0470a916ee2d41b-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-b0470a916ee2d41b-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-b0470a916ee2d41b-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-410c8dbf9cd636ba-source-1",
+      "title": "映画.com／ハリー・ポッターと不死鳥の騎士団",
+      "url": "https://eiga.com/movie/1888/",
+      "candidate_body": "監督：デビッド・イェーツ。出演：ダニエル・ラドクリフ／ルパート・グリント／エマ・ワトソン／ゲイリー・オールドマン／マイケル・ガンボン／マギー・スミス／アラン・リックマン／ロビー・コルトレーン／イメルダ・スタウントン／レイフ・ファインズ／ゲイリー・オールドマン／デビッド・シューリス／ブレンダン・グリーソン／イバナ・リンチ／ケイティ・ラング／マシュー・ルイス／ボニー・ライト／ジェームズ・フェルプス／オリバー・フェルプス／エマ・トンプソン／ワーウィック・デイビス／デビッド・ブラッドリー／ナタリア・テナ／ジョージ・ハリス／ジュリー・ウォルターズ／マーク・ウィリアムズ／ヘレナ・ボナム・カーター／ジェイソン・アイザックス／トム・フェルトン／ジェイミー・ウェイレット／ジョシュ・ハードマン／デボン・マーレイ／アルフィー・イーノック／シェファーリ・チョウドリー／アフシャン・アザド／ウィリアム・メリング／クリス・ランキン／ロバート・ハーディ／キャサリーン・ハンター／ティモシー・ベイトソン／リチャード・グリフィス／フィオナ・ショウ／ハリー・メリング／ロバート・パティンソン。年：2007-07-20（公開年）。導入確認：ヴォルデモート復活を認めない魔法省の介入が強まる中、ハリーは仲間と秘密の魔法訓練を始める。"
+    },
+    {
+      "ref_id": "next30-410c8dbf9cd636ba-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-410c8dbf9cd636ba-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-410c8dbf9cd636ba-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-410c8dbf9cd636ba-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-4a2235e8a6e7e1b7-source-1",
+      "title": "映画.com／獄門島（1977）",
+      "url": "https://eiga.com/movie/36043/",
+      "candidate_body": "監督：市川崑。出演：石坂浩二／大原麗子／草笛光子／太地喜和子／司葉子／東野英治郎／内藤武敏／武田洋和／浅野ゆう子／中村七枝子／一ノ瀬康子／佐分利信／加藤武／大滝秀治／上條恒彦／松村達雄／稲葉義男／辻萬長／小林昭二／ピーター／三木のり平／坂口良子／池田秀一／三谷昇。年：1977-08-27（公開年）。導入確認：旧家が対立する獄門島へ渡った金田一耕助は、島で次々と起こる殺人事件の謎に向き合う。"
+    },
+    {
+      "ref_id": "next30-4a2235e8a6e7e1b7-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-4a2235e8a6e7e1b7-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-4a2235e8a6e7e1b7-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-4a2235e8a6e7e1b7-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e6e0743c92f09000-source-1",
+      "title": "映画.com／スケッチ・オブ・フランク・ゲーリー",
+      "url": "https://eiga.com/movie/1932/",
+      "candidate_body": "監督：シドニー・ポラック。出演：フランク・ゲーリー／シドニー・ポラック／デニス・ホッパー／ジュリアン・シュナーベル／ボブ・ゲルドフ／フィリップ・ジョンソン。年：2007-06-02（公開年）。導入確認：建築家フランク・ゲーリーの制作現場を、友人の映画監督が訪ね、交流する人々の証言を重ねる。"
+    },
+    {
+      "ref_id": "next30-e6e0743c92f09000-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e6e0743c92f09000-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e6e0743c92f09000-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-e6e0743c92f09000-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3ab5b41cc63e1be0-source-1",
+      "title": "映画.com／ルパン三世　ルパンVS複製人間（クローン）",
+      "url": "https://eiga.com/movie/40112/",
+      "candidate_body": "監督：吉川惣司。出演：山田康雄／増山江威子／小林清志／井上真樹夫／納谷悟朗／大平透／富田耕生／柴田秀勝／飯塚昭三／村越伊知郎／嶋俊介／宮下勝／西村晃／三波春夫／赤塚不二夫／梶原一騎。年：1978（公開年）。資料本文で1978年製作・公開を確認。2017年の表示日は再公開。導入確認：不二子に頼まれて賢者の石を盗んだルパンは、不老不死を求める謎の人物マモーと関わることに。"
+    },
+    {
+      "ref_id": "next30-3ab5b41cc63e1be0-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3ab5b41cc63e1be0-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3ab5b41cc63e1be0-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-3ab5b41cc63e1be0-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-57412a3c09a56708-source-1",
+      "title": "映画.com／恋とスフレと娘とわたし",
+      "url": "https://eiga.com/movie/34158/",
+      "candidate_body": "監督：マイケル・レーマン。出演：ダイアン・キートン／マンディ・ムーア／ガブリエル・マクト／スティーブン・コリンズ／トム・エベレット・スコット／ローレン・グレアム／パイパー・ペラーボ。年：2007-09-01（公開年）。日本公開日はレビュー日時より後だが、同年の作品。試写・海外鑑賞等の経緯は未確認。公開日は資料値として提示。導入確認：末娘の恋愛を心配する母親は、娘に内緒で花婿募集の広告を出し、応募者の面接を始める。"
+    },
+    {
+      "ref_id": "next30-57412a3c09a56708-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-57412a3c09a56708-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-57412a3c09a56708-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-57412a3c09a56708-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-9f21a5c47f628af1-source-1",
+      "title": "映画.com／アカルイミライ",
+      "url": "https://eiga.com/movie/1310/",
+      "candidate_body": "監督：黒沢清。出演：オダギリジョー／浅野忠信／藤竜也／笹野高史／白石マル美／りょう／小山田サユリ／はなわ／加瀬亮／森下能幸／佐藤佐吉。年：2003-01-18（公開年）。導入確認：工場で働く青年の唯一の親友がクラゲを残して姿を消し、青年はその父親と出会うことになる。"
+    },
+    {
+      "ref_id": "next30-9f21a5c47f628af1-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-9f21a5c47f628af1-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-9f21a5c47f628af1-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-9f21a5c47f628af1-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-a3a94c00ccf6934f-source-1",
+      "title": "映画.com／レッスン！",
+      "url": "https://eiga.com/movie/34060/",
+      "candidate_body": "監督：リズ・フリードランダー。出演：アントニオ・バンデラス／ロブ・ブラウン／カティア・バーシラス／アルフレ・ウッダード／ローレン・コリンズ／ヤヤ・ダコスタ／ブランドン・D・アンドリュース／ダンテ・バスコ／マーカス・T・ポールク／ジェナ・ディーワン／ローラ・ベナンティ。年：2007-07-14（公開年）。導入確認：社交ダンサーのピエールは、悩みを抱えた高校生たちに、学校で社交ダンスを教え始める。"
+    },
+    {
+      "ref_id": "next30-a3a94c00ccf6934f-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-a3a94c00ccf6934f-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-a3a94c00ccf6934f-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-a3a94c00ccf6934f-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-327a5d3448411d3d-source-1",
+      "title": "映画.com／ワンス・アンド・フォーエバー",
+      "url": "https://eiga.com/movie/1578/",
+      "candidate_body": "監督：ランダル・ウォレス。出演：メル・ギブソン／マデリーン・ストウ／サム・エリオット／グレッグ・キニア／クリス・クライン／ジョシュ・ダーハーティ／バリー・ペッパー／ケリー・ラッセル／エドウィン・モロー。年：2002-06-22（公開年）。導入確認：ベトナムの戦地へ向かう米軍兵士たちと、本国に残されて彼らの帰りを待つ家族の姿を追う。"
+    },
+    {
+      "ref_id": "next30-327a5d3448411d3d-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-327a5d3448411d3d-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-327a5d3448411d3d-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-327a5d3448411d3d-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-b4e4e563e723ffcc-source-1",
+      "title": "映画.com／消えた天使",
+      "url": "https://eiga.com/movie/1966/",
+      "candidate_body": "監督：アンドリュー・ラウ。出演：リチャード・ギア／クレア・デーンズ／ケイディー・ストリックランド／アブリル・ラビーン。年：2007-08-04（公開年）。日本公開日はレビュー日時より後だが、同年の作品。試写・海外鑑賞等の経緯は未確認。公開日は資料値として提示。導入確認：性犯罪者を監察する退職間近の捜査官は、後任を指導する中で少女の誘拐事件を知り、調査に動く。"
+    },
+    {
+      "ref_id": "next30-b4e4e563e723ffcc-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-b4e4e563e723ffcc-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-b4e4e563e723ffcc-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-b4e4e563e723ffcc-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-63c6c104cef7a7a9-source-1",
+      "title": "映画.com／テンタクルズ",
+      "url": "https://eiga.com/movie/47118/",
+      "candidate_body": "監督：オリヴァー・ヘルマン。出演：ジョン・ヒューストン／シェリー・ウィンタース／ボー・ホプキンス／ヘンリー・フォンダ／デリア・ボッカルド／チェザーレ・ダノーバ／エンゾ・ボッテシーニ／クロード・エイキンス／シェリー・ブキャナン。年：1977-06-11（公開年）。導入確認：深海に潜む巨大なタコが人間たちを襲い始め、海辺の人々は思いがけない脅威に直面する。"
+    },
+    {
+      "ref_id": "next30-63c6c104cef7a7a9-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-63c6c104cef7a7a9-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-63c6c104cef7a7a9-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-63c6c104cef7a7a9-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-20ba747766b891ce-source-1",
+      "title": "ぴあ映画／ジェイムズ聖地〈エルサレム〉へ行く",
+      "url": "https://lp.p.pia.jp/event/movie/14330/index.html",
+      "candidate_body": "監督：ラアナン・アレキサンドロヴィッチ。出演：シアボンガ・シブ／サリム・ダウ／アリー・エリアス／サンドラ・ショーンワルド。年：2007-06-23（公開年）。導入確認：聖地エルサレムを目指す青年牧師は、現地に着くと予想もしなかった苦難に次々と見舞われる。"
+    },
+    {
+      "ref_id": "next30-20ba747766b891ce-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-20ba747766b891ce-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-20ba747766b891ce-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-20ba747766b891ce-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-d0e2aede30011143-source-1",
+      "title": "Filmarks／ザ・テンタクルズ",
+      "url": "https://filmarks.com/movies/52154",
+      "candidate_body": "監督：グレゴリー・ギエラス。出演：ラリー・ケイシー／マーガレット・キャッシュ／トラヴァー・マーフィ／ジョージ・フォスター／マシュー・ポールソン。年：2002（制作年）。Filmarksの製作年。公開・ビデオ発売年は未確認。導入確認：参照した作品紹介では導入事実未確認。"
+    },
+    {
+      "ref_id": "next30-d0e2aede30011143-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-d0e2aede30011143-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-d0e2aede30011143-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-d0e2aede30011143-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-83b0d5168c250347-source-1",
+      "title": "映画.com／ミッション：インポッシブル",
+      "url": "https://eiga.com/movie/29278/",
+      "candidate_body": "監督：ブライアン・デ・パルマ。出演：トム・クルーズ／ジョン・ボイト／エマニュエル・ベアール／ヘンリー・ツェーニー／ジャン・レノ／ビング・レイムス／クリスティン・スコット・トーマス／バネッサ・レッドグレーブ／インゲボルガ・ダプクナイテ／ロルフ・サクソン／エミリオ・エステベス。年：1996-07-13（公開年）。導入確認：東欧での作戦が失敗し仲間を失った諜報員イーサンは、自らも裏切りを疑われながら真相を探る。"
+    },
+    {
+      "ref_id": "next30-83b0d5168c250347-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-83b0d5168c250347-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-83b0d5168c250347-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-83b0d5168c250347-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-720344d5e23556be-source-1",
+      "title": "映画.com／ベクシル 2077日本鎖国",
+      "url": "https://eiga.com/movie/1975/",
+      "candidate_body": "監督：曽利文彦。出演：黒木メイサ／谷原章介／松雪泰子／大塚明夫／朴ろ美／櫻井孝宏／森川智之／柿原徹也。年：2007-08-18（公開年）。日本公開日はレビュー日時より後だが、同年の作品。試写・海外鑑賞等の経緯は未確認。公開日は資料値として提示。導入確認：高度な技術で鎖国した日本へ、米軍特殊部隊の女性隊員が潜入し、隔絶された国の実情に迫る。"
+    },
+    {
+      "ref_id": "next30-720344d5e23556be-source-2",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-720344d5e23556be-source-3",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-720344d5e23556be-source-4",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    },
+    {
+      "ref_id": "next30-720344d5e23556be-source-5",
+      "title": "",
+      "url": "",
+      "candidate_body": ""
+    }
+  ],
+  "image_assets": []
+}
