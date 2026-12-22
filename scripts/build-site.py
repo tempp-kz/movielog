@@ -262,6 +262,28 @@ class Site:
                     self.terms[field][name].append(article)
         self.markdown = MarkdownIt("commonmark", {"breaks": True, "html": False, "typographer": False}).enable("table")
 
+    def write_sidebar(self) -> None:
+        branches = {
+            "titles/index.html": [(f'titles/{group}/index.html', label, len(self.name_groups[group])) for group, label, _ in NAME_GROUPS],
+            "years/index.html": [(f'years/{year}/index.html', f'{year}年', len(self.years.get(year, {}))) for year in self.display_years] + [('years/unknown/index.html', '年未登録', len(self.year_unknown))],
+            "genres/index.html": [('genres/' + digest(name) + '/index.html', name, len(self.terms['genres'][name])) for name in sorted(self.terms['genres'])] + [('genres/unknown/index.html', 'ジャンル未登録', len(self.genre_unknown))],
+        }
+        self.sidebar_groups = branches
+        data = json.dumps(branches, ensure_ascii=True, separators=(",", ":"))
+        template = (Path(__file__).resolve().parents[1] / "web/sidebar.js").read_text(encoding="utf-8")
+        token = "/*MOVIELOG_BRANCH_DATA*/{}"
+        if template.count(token) != 1:
+            raise ValueError("サイドバーの差込欄が不正です")
+        script = template.replace(token, data)
+        self.menu_script = "assets/sidebar-" + digest(script) + ".js"
+        (self.output / self.menu_script).write_text(script, encoding="utf-8")
+
+    def verify_sidebar(self) -> None:
+        for entries in self.sidebar_groups.values():
+            for target, _, _ in entries:
+                if not (self.output / target).is_file():
+                    raise ValueError("サイドバーのリンク先なし " + target)
+
     def sidebar(self, route: str, active: str) -> str:
         def link(target: str, label: str, count: int | None = None, folder: bool = False) -> str:
             current = ' aria-current="page"' if target == route else (' aria-current="location"' if target == active else '')
@@ -269,19 +291,14 @@ class Site:
             number = f'<span class="tree-count">{count:,}</span>' if count is not None else ''
             return f'<a href="{href(route, target)}"{current}>{icon}<span class="tree-label">{e(label)}</span>{number}</a>'
 
-        branches = {
-            "titles/index.html": [(f'titles/{group}/index.html', label, len(self.name_groups[group])) for group, label, _ in NAME_GROUPS],
-            "years/index.html": [(f'years/{year}/index.html', f'{year}年', len(self.years.get(year, {}))) for year in self.display_years] + [('years/unknown/index.html', '年未登録', len(self.year_unknown))],
-            "genres/index.html": [('genres/' + digest(name) + '/index.html', name, len(self.terms['genres'][name])) for name in sorted(self.terms['genres'])] + [('genres/unknown/index.html', 'ジャンル未登録', len(self.genre_unknown))],
-        }
+        branches = self.sidebar_groups
         nodes = [link("index.html", "トップ"), '<hr class="nav-divider">',
                  f'<p class="nav-heading">映画短評 ({self.optimized:,})</p>']
         for target, label in NAV:
             node = link(target, label, folder=target != "index.html")
             if target in branches:
                 opened = ' open' if active == target else ''
-                children = ''.join('<li>' + link(path, name, count) + '</li>' for path, name, count in branches[target])
-                nodes.append(f'<details class="nav-folder"{opened}><summary>{node}</summary><ul>{children}</ul></details>')
+                nodes.append(f'<details class="nav-folder"{opened}><summary>{node}</summary><ul data-branch="{target}"></ul></details>')
             else:
                 nodes.append(f'<div class="nav-leaf">{node}</div>')
         nodes.append('<hr class="nav-divider"><p class="nav-heading">小説短評</p>')
@@ -310,7 +327,7 @@ class Site:
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(page_title)}"><meta name="twitter:description" content="{e(page_description)}"><meta name="twitter:image" content="{card_image}"><meta name="twitter:image:alt" content="趣味につき、業務報告。 Tempp / 久世余白">'''
         document = f'''<!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(page_title)}</title>{social}<link rel="icon" type="image/png" href="{href(route, 'assets/favicon.png')}"><link rel="stylesheet" href="{href(route, 'assets/site.css')}">{data_script}<script defer src="{href(route, 'assets/site.js')}"></script></head>
+<title>{e(page_title)}</title>{social}<link rel="icon" type="image/png" href="{href(route, 'assets/favicon.png')}"><link rel="stylesheet" href="{href(route, 'assets/site.css')}">{data_script}<script defer src="{href(route, self.menu_script)}"></script><script defer src="{href(route, self.site_script)}"></script></head>
 <body data-site-root="{href(route, 'index.html')}"><a class="skip-link" href="#main">本文へ</a><div class="site-layout">{self.sidebar(route, active)}<div class="site-content">
 <button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">メニュー・検索</button>{header}<main id="main" class="site-main{' home-page' if home else ''}">{content}</main>
 </div></div><button class="sidebar-backdrop" type="button" aria-label="メニューを閉じる" hidden></button>
@@ -482,8 +499,30 @@ class Site:
 <noscript><p>検索にはJavaScriptを有効にしてください。作品名順・公開年順・ジャンルの一覧からも記事を開けます。</p></noscript>
 <ul id="search-results" class="search-results"></ul><button id="search-more" type="button" hidden>さらに表示</button>''')
 
+    def term_url(self, current, field, name):
+        if field == "genres":
+            return href(current, field + "/" + digest(name) + "/index.html")
+        return href(current, "people/view/index.html") + "?role=" + field + "&amp;id=" + digest(name)
+
+    def people_page(self, parts):
+        files = {}
+        for key, values in parts.items():
+            data = "window.peoplePart=" + json.dumps(values,ensure_ascii=False,separators=(",",":")) + ";"
+            files[key] = "people-" + key + "-" + digest(data) + ".js"
+            (self.output / "assets" / files[key]).write_text(data,encoding="utf-8")
+        js = (Path(__file__).resolve().parents[1] / "web/people.js").read_text(encoding="utf-8")
+        asset = "people-view-" + digest(js) + ".js"
+        (self.output / "assets" / asset).write_text(js,encoding="utf-8")
+        controls = self.sortable_index("")
+        manifest = e(json.dumps(files,separators=(",",":")))
+        body = f'''<div id="people" data-parts="{manifest}">人物情報を読み込み中です。表示されない場合はJavaScriptを確認してください。</div>
+<p><a href="../../directors/index.html">監督一覧</a>・<a href="../../cast/index.html">出演者一覧</a></p>
+<template id="people-view"><div class="page-heading"><p class="eyebrow"><a></a></p><h1></h1></div>{controls}</template>
+<script defer src="../../assets/{asset}"></script>'''
+        self.write_page("people/view/index.html","人物別",body)
+
     def term_links(self, field: str, names: list[str], current: str) -> str:
-        return "、".join(f'<a href="{href(current, field + "/" + digest(name) + "/index.html")}">{e(name)}</a>' for name in names)
+        return "、".join(f'<a href="{self.term_url(current,field,name)}">{e(name)}</a>' for name in names)
 
     def metadata(self, article: Article) -> str:
         blocks = []
@@ -593,13 +632,21 @@ class Site:
             year_route = f'years/{year}/index.html'
             self.write_page(year_route, f'{year}年', f'<div class="page-heading"><p class="eyebrow"><a href="{href(year_route, route)}">年代から検索</a></p><h1>{year}年</h1></div>' + self.index_articles(list(self.years.get(year, {}).values()), year_route, year=year), route)
         self.write_page('years/unknown/index.html', '年未登録', '<div class="page-heading"><h1>年未登録</h1></div>' + self.index_articles(self.year_unknown, 'years/unknown/index.html'), route)
+        parts = {}
         for field, label in (("genres", "ジャンル"), ("directors", "監督"), ("cast", "出演者")):
             route = field + "/index.html"
             content = f'<div class="page-heading"><h1>{label}別</h1></div><ul class="term-list">'
             for name in sorted(self.terms[field]):
                 articles = self.terms[field][name]
                 term_route = field + "/" + digest(name) + "/index.html"
-                content += f'<li><a href="{href(route, term_route)}">{e(name)}<span class="count">{len(articles):,}件</span></a></li>'
+                content += f'<li><a href="{self.term_url(route,field,name)}">{e(name)}<span class="count">{len(articles):,}件</span></a></li>'
+                if field != "genres":
+                    key = field + "-" + digest(name)
+                    part = parts.setdefault(digest(name)[:2], {})
+                    if key in part:
+                        raise ValueError("Duplicate person key " + key)
+                    part[key] = [name,self.index_articles(articles,"people/view/index.html",field=field,name=name,controls=False)]
+                    continue
                 self.write_page(term_route, name, f'<div class="page-heading"><p class="eyebrow"><a href="{href(term_route, route)}">{label}別</a></p><h1>{e(name)}</h1></div>' + self.index_articles(articles, term_route, field=field, name=name), route)
             content += '</ul>'
             if field == "genres":
@@ -618,6 +665,7 @@ class Site:
             articles = self.essay_groups[category]
             title = label + "エッセイ一覧"
             self.write_page(route, title, '<div class="page-heading"><h1>' + e(title) + '</h1></div>' + self.list_articles(sorted(articles, key=essay_order), route), route)
+        self.people_page(parts)
 
 
 def build(root: Path, output: Path) -> dict:
@@ -636,11 +684,15 @@ def build(root: Path, output: Path) -> dict:
     output.mkdir(parents=True, exist_ok=True)
     shutil.copytree(root / "assets", output / "assets")
     shutil.copyfile(root / "web" / "site.css", output / "assets" / "site.css")
-    shutil.copyfile(root / "web" / "site.js", output / "assets" / "site.js")
+    source = (root / "web/site.js").read_bytes()
+    site.site_script = "assets/site-" + sha256(source).hexdigest()[:20] + ".js"
+    (output / site.site_script).write_bytes(source)
+    site.write_sidebar()
     site.home()
     site.article_pages()
     site.indexes()
     site.interactive_pages()
+    site.verify_sidebar()
     (output / ".nojekyll").write_text("", encoding="utf-8")
     report = {"generator": GENERATOR, "articles": len(articles), "html_pages": site.pages,
               "reviews": sum(a.kind == "review" for a in articles), "essays": sum(a.kind == "essay" for a in articles),
