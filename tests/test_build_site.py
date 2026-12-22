@@ -229,8 +229,12 @@ class SiteTests(unittest.TestCase):
     def test_all_saved_cast_and_multiple_directors_are_indexed(self):
         p = self.add(filmarks_id="10", directors=["監督A", "監督B"], cast=["出演者1", "出演者2", "出演者3", "出演者4"], genres=["ホラー"])
         site.build(self.root, self.output)
-        self.assertIn("映画A", self.read("cast/" + site.digest("出演者4") + "/index.html"))
-        self.assertIn("映画A", self.read("directors/" + site.digest("監督B") + "/index.html"))
+        for role,name in [('cast','出演者4'),('directors','監督B')]:
+            code = site.digest(name)
+            file = next((self.output/'assets').glob('people-'+code[:2]+'-*.js'))
+            row = json.loads(file.read_text(encoding='utf-8').split('=',1)[1][:-1])[role+'-'+code]
+            self.assertEqual(row[0],name)
+            self.assertIn('映画A',row[1])
         article = self.read(self.article(p).route)
         self.assertIn("すべての出演者（4人）", article)
         self.assertIn(site.digest("出演者4"), article)

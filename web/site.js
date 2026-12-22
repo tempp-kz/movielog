@@ -145,6 +145,7 @@
   });
   mobile.addEventListener('change', closeSidebar);
 
+  window.initPeopleIndex = indexController;
   for (const root of document.querySelectorAll('.sortable-index')) indexController(root);
 
   const articles = window.movieLogArticles || [];
